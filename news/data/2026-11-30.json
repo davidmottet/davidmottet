@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-30",
+  "title": "La boîte mail à 1 € que l'Europe rend impossible, la rumeur crypto d'Anthropic et une planète naine trouvée avec Claude",
+  "intro": "Journée dominée par la méfiance envers les géants et les institutions : un développeur explique pourquoi NIS2 l'empêche de vendre une simple boîte mail à 1 €, un site recense les bannissements arbitraires de comptes Google, et quatre affaires fédérales retracent près d'un milliard de dollars de puces Nvidia passées en contrebande vers la Chine. Côté IA, une rumeur de percée d'Anthropic en cryptanalyse enflamme HN sans l'ombre d'une annonce officielle, pendant qu'un amateur raconte avoir identifié un candidat planète naine avec l'aide de Claude — deux fils où la communauté débat autant de la hype que des faits.",
+  "items": [
+    {
+      "title": "Pourquoi je ne peux pas vous vendre une boîte mail à 1 €",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "hn": "https://news.ycombinator.com/item?id=50690685",
+      "points": 718,
+      "comments": 328,
+      "summary": "Un développeur européen explique que vendre un simple service de boîte mail le qualifierait de « fournisseur de services de communications électroniques » au sens de la directive NIS2, avec enregistrement et obligations de conformité dans chaque État membre — un coût sans rapport avec un abonnement à 1 €. Les commentaires débattent de son interprétation juridique (un avocat IT présent dans le fil la juge solide) et du coût prohibitif d'une simple consultation d'avocat, estimée à 50 à 100 années-client de revenus. Le fil dérive sur la bureaucratie européenne qui pénalise les petits acteurs, avec comme échappatoires citées la Suisse ou des fournisseurs établis comme Posteo ou Infomaniak."
+    },
+    {
+      "title": "Banni de Google ?",
+      "url": "https://bannedfromgoogle.com/",
+      "hn": "https://news.ycombinator.com/item?id=50693315",
+      "points": 363,
+      "comments": 161,
+      "summary": "Un site recense les cas de comptes Google désactivés sans explication ni recours : développeurs exclus du Play Store, comptes Gmail anciens fermés pour « utilisation avec plusieurs autres comptes », appels traités par une IA qui ne répond jamais. Les commentaires regorgent de témoignages similaires et réclament un recours humain obligatoire, voire une régulation de Google comme service essentiel, avec au minimum un export des données garanti après bannissement. L'autre moitié du fil échange des recettes de dégoogulisation — domaine personnel pour l'email, Fastmail, Immich, Aegis — tout en reconnaissant que Maps, Android ou les connexions « Sign in with Google » restent difficiles à remplacer."
+    },
+    {
+      "title": "Pour qu'un failover fonctionne, utilisez-le souvent",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "hn": "https://news.ycombinator.com/item?id=50689816",
+      "points": 331,
+      "comments": 85,
+      "summary": "Un billet d'infrastructure défend une idée simple : un mécanisme de bascule qu'on ne déclenche jamais échouera le jour où on en a besoin, d'où l'intérêt de basculer régulièrement — rotations hebdomadaires de datacenters, exercices de reprise, tests RAID en retirant réellement un disque. Les commentaires partagent des pratiques concrètes mais débattent de la proportionnalité : tester en production fait courir un risque réel aux clients, et ces exercices relèvent du sur-ingénierie pour une petite application. Un point revient souvent : une procédure qui réussit 98 % du temps finit par être considérée comme fiable à 100 %, et c'est là que la vigilance tombe."
+    },
+    {
+      "title": "Les maths derrière le surf dans Counter-Strike",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "hn": "https://news.ycombinator.com/item?id=50665337",
+      "points": 316,
+      "comments": 50,
+      "summary": "Un article très illustré décortique la physique du « surf » dans Counter-Strike : comment le moteur Source, avec sa gravité à 800 unités/s et ses règles d'accélération en l'air, permet de gagner de la vitesse en glissant sur des rampes inclinées. Les visualisations animées sont saluées, et l'auteur a corrigé la valeur de gravité suite à une remarque du fil. Le débat porte sur une question d'histoire du jeu vidéo : ces mécaniques cultes (surf, bunny hop, strafe aérien) sont-elles un réglage intentionnel ou un effet de bord jamais prévu, parfois retiré puis réintroduit sous la pression des joueurs ?"
+    },
+    {
+      "title": "Rumeur d'une « percée majeure » d'Anthropic en cryptanalyse théorique",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "hn": "https://news.ycombinator.com/item?id=50691466",
+      "points": 306,
+      "comments": 264,
+      "summary": "Un tweet affirmant qu'Anthropic aurait réalisé une percée majeure en cryptanalyse théorique a atteint le sommet de HN — sans aucune annonce officielle de l'entreprise. Les seuls indices cités sont un atelier « Lattice Frontier » réunissant des spécialistes de cryptographie post-quantique et un billet antérieur d'Anthropic sur la découverte de faiblesses cryptographiques avec Claude. Le fil est largement sceptique : beaucoup dénoncent un tweet alarmiste vide de contenu et soupçonnent une hype entretenue autour de la valorisation d'Anthropic, tout en rappelant qu'une éventuelle faille toucherait surtout les signatures et l'échange de clés, bien moins le chiffrement symétrique."
+    },
+    {
+      "title": "Quatre affaires fédérales retracent 974 M$ de puces Nvidia vers la Chine",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "hn": "https://news.ycombinator.com/item?id=50690625",
+      "points": 261,
+      "comments": 108,
+      "summary": "Quatre procédures fédérales américaines documentent un réseau de contrebande ayant fait passer pour environ 974 millions de dollars de puces et serveurs Nvidia vers la Chine, via des sociétés écrans aux noms anodins et, dans l'affaire Supermicro, de faux serveurs présentés lors d'une inspection du Département du Commerce. Les commentaires soulignent que ce montant reste inférieur à 1 % d'un trimestre de chiffre d'affaires de Nvidia et qu'il s'agit probablement d'un plancher. Le débat porte sur la responsabilité de Nvidia — négligence ou aveuglement volontaire — et sur l'efficacité même des contrôles à l'export, que certains jugent contre-productifs car ils stimulent les puces chinoises."
+    },
+    {
+      "title": "« Ce message est affiché depuis presque deux heures »",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "hn": "https://news.ycombinator.com/item?id=50680841",
+      "points": 243,
+      "comments": 152,
+      "summary": "Un billet raconte l'histoire du message que Windows affiche quand on maintient le bouton d'alimentation : le système demande de relâcher le bouton pour laisser le noyau capturer un dump mémoire avant l'arrêt forcé — et chez un lecteur, ce message est resté affiché deux heures. Les commentaires expliquent pourquoi un dump complet peut être si long (des dizaines de Go de RAM vers un stockage parfois lent) et débattent de ce qu'est un bon compromis d'ingénierie : abandonner après trente secondes ou tenir bon sur une machine devenue imprévisible. Le fil s'élargit en procès plus général de Windows — mises à jour forcées à l'extinction, « modern standby » — face à des machines Linux qui s'éteignent en quelques secondes."
+    },
+    {
+      "title": "Claude et moi avons trouvé un candidat planète naine",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "hn": "https://news.ycombinator.com/item?id=50693649",
+      "points": 214,
+      "comments": 98,
+      "summary": "Un astronome amateur raconte avoir identifié, avec l'aide de Claude, un candidat planète naine d'environ 600 km de diamètre à partir des données publiques du télescope Subaru puis de l'observatoire Vera Rubin, en fouillant le plan galactique que les relevés automatiques écartaient à cause du bruit. Claude a notamment repéré un bug dans le code de calcul d'orbites qui faisait disparaître l'objet des relevés anciens ; après correction, 50 milliards d'orbites testées ont donné une seule concordance, vérifiée avec des astronomes professionnels. Les commentaires débattent moins de l'astronomie que de l'attribution : dire « Claude et moi », est-ce comme créditer Photoshop, ou l'IA agentique mérite-t-elle une vraie part du mérite ?"
+    },
+    {
+      "title": "Près de 2 milliards d'identifiants exposés dans une base accessible publiquement",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "hn": "https://news.ycombinator.com/item?id=50690043",
+      "points": 209,
+      "comments": 102,
+      "summary": "ExpressVPN annonce la découverte d'une base de données ouverte contenant près de 2 milliards d'identifiants, dont plus de 100 millions de comptes Google avec des détails sur leur MFA, des mots de passe en clair issus de malwares et des traces de revente via des canaux Telegram. Les commentaires doutent de la nouveauté réelle des données — probablement un agrégat de fuites anciennes recyclées — et notent l'intérêt marketing évident pour un vendeur de VPN. Le fil se transforme en guide pratique : vérifier son exposition sur Have I Been Pwned, mots de passe uniques, passkeys, et un débat de fond sur qui doit porter l'effort, l'utilisateur ou les entreprises qui stockent les données."
+    },
+    {
+      "title": "Les compilateurs DOS de Borland reconstruits à partir de leurs propres binaires",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "hn": "https://news.ycombinator.com/item?id=50687448",
+      "points": 208,
+      "comments": 81,
+      "summary": "Le projet « borland-reborn » publie du code source C reconstitué par rétro-ingénierie assistée par IA des compilateurs Borland C++ 2.0 et Turbo C 2.01, sans distribuer les binaires originaux. L'auteur rapporte un test parlant : sur Ultima 7, 922 compilations produisent des binaires identiques à ceux du Borland d'époque. Les commentaires se divisent entre admiration pour l'exploit technique et critiques sur le résultat — « de l'assembleur déguisé en C » pour certains, du « AI slop » au titre trompeur pour d'autres — sans oublier la question épineuse de la légalité d'un code dérivé de logiciels propriétaires."
+    },
+    {
+      "title": "TrojanMaxxing : implanter des backdoors dans les modèles vision-langage en un coup",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "hn": "https://news.ycombinator.com/item?id=50689903",
+      "points": 205,
+      "comments": 70,
+      "summary": "Un papier arXiv montre comment implanter une backdoor dans un modèle vision-langage en modifiant directement ses poids : un déclencheur visuel discret dans une image force la sortie choisie par l'attaquant, tandis que le comportement normal du modèle (OCR compris) est préservé. Les commentaires débattent du modèle de menace — l'attaque suppose de contrôler la chaîne d'approvisionnement du modèle, ce qui en fait de l'empoisonnement plutôt que de l'injection de prompt — et des contre-mesures possibles : signature des poids, comparaison avec le modèle de base, sandboxing. Le fil souligne un problème de fond : l'entraînement des modèles open source n'étant pas reproductible, la confiance repose entièrement sur l'éditeur."
+    },
+    {
+      "title": "Microplastiques dans la poussière domestique : une contamination généralisée",
+      "url": "https://idw-online.de/en/news881452",
+      "hn": "https://news.ycombinator.com/item?id=50690267",
+      "points": 158,
+      "comments": 171,
+      "summary": "Une étude menée sur 105 foyers néerlandais détecte des micro- et nanoplastiques dans la quasi-totalité des échantillons de poussière domestique : le PET est présent dans 99,5 % des cas et représente environ 80 % de la masse, avec les textiles synthétiques comme source probable principale. Un commentateur attentif relève une erreur de facteur 1000 dans le communiqué de presse (13 mg/m²/an, pas 13 g), ce qui alimente un débat sur la fiabilité de la communication scientifique. Le fil oppose ceux qui citent des études liant microplastiques, inflammation et perturbateurs endocriniens à ceux qui jugent les preuves de nocivité encore minces, tout en constatant qu'éviter le plastique au quotidien est à peu près impossible."
+    }
+  ]
+}
