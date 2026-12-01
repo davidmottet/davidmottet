@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-01",
+  "title": "Anthropic publie ses papiers crypto et la communauté souffle, un pilote Nvidia libre écrit en Rust, et les manifestes rivaux de Dario Amodei et d'OpenAI",
+  "intro": "Le feuilleton crypto d'Anthropic, qui n'était qu'une rumeur hier, trouve son dénouement : les quatre papiers sur les réseaux euclidiens sont publics, et le verdict des cryptographes est plutôt rassurant. La journée est aussi marquée par un élan open source spectaculaire — pilote Nvidia clean-room en Rust, le langage Roc après huit ans de gestation, une IA entraînée collaborativement — pendant que Dario Amodei et OpenAI publient des manifestes concurrents sur qui doit contrôler l'avenir de l'IA. En contrepoint, Best Buy remet des disques physiques en rayon.",
+  "items": [
+    {
+      "title": "Évaluation initiale des découvertes d'Anthropic en cryptographie à base de réseaux (CIRG)",
+      "url": "https://cirg.org/statements/1/",
+      "hn": "https://news.ycombinator.com/item?id=50707834",
+      "points": 395,
+      "comments": 245,
+      "summary": "Anthropic a publié quatre papiers découverts par un modèle Claude interne et formalisés en Lean 4, dont des algorithmes quantiques quasi-polynomiaux pour les réseaux intégraux et modules — des algorithmes « galactiques », impraticables pour les paramètres réels de ML-KEM et ML-DSA. Le CIRG n'y voit aucune menace immédiate, estime que d'autres résultats du lot renforcent même les fondations des réseaux non structurés, mais recommande au NIST de standardiser des cryptosystèmes de conceptions plus diverses. Sur HN, beaucoup parlent de « nothing-burger » après des semaines de tweets anxiogènes, tandis que d'autres rappellent le précédent HAWK, retiré du processus NIST cet été après une attaque trouvée par Claude."
+    },
+    {
+      "title": "Nvdriver : un pilote noyau Linux open source pour GPU Nvidia, écrit en Rust en clean-room",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "hn": "https://news.ycombinator.com/item?id=50698903",
+      "points": 833,
+      "comments": 415,
+      "summary": "Le plus gros score du jour : une réimplémentation libre, annoncée comme « clean-room », du pilote Nvidia pour Linux, écrite en Rust. Les commentateurs y voient un levier pour faire tomber les restrictions de licence qui interdisent les GPU grand public (RTX) dans les datacenters, et donc faire baisser le prix du calcul loué. Le débat porte sur la validité du terme clean-room quand des LLM — potentiellement entraînés sur du code propriétaire — ont participé à l'écriture, et beaucoup attendent des tests indépendants avant de crier victoire."
+    },
+    {
+      "title": "« We Must Pace the Frontier », partie 2 : Dario Amodei répond à ses critiques",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "hn": "https://news.ycombinator.com/item?id=50699609",
+      "points": 406,
+      "comments": 841,
+      "summary": "Le patron d'Anthropic publie la suite de son essai de septembre qui appelait l'industrie à « rythmer la frontière » : il y répond aux objections, défend une régulation domestique de l'IA combinée à des contrôles d'export stricts vers la Chine (puces, accès distant aux datacenters, poids des modèles), tout en prônant une coordination avec Pékin sur la sécurité. Avec 841 commentaires, le fil est l'un des plus animés du jour et largement hostile : conflits d'intérêts d'un CEO qui prêche la prudence en levant des milliards, lassitude face aux prédictions apocalyptiques répétées, mais aussi des voix qui préfèrent des labos auditables à une confiance aveugle."
+    },
+    {
+      "title": "Il a construit un LLM dont les poids initiaux ont été écrits sous forme de code par Gemini 4",
+      "url": "https://weights-as-code.pages.dev/",
+      "hn": "https://news.ycombinator.com/item?id=50699217",
+      "points": 492,
+      "comments": 164,
+      "summary": "Une expérience originale : au lieu d'initialiser aléatoirement un petit modèle de 103 millions de paramètres, l'auteur a fait écrire les poids de départ par Gemini 4 sous forme de code générant des features, avant l'entraînement classique par descente de gradient. Le gain annoncé est d'environ 11 % de perplexité par rapport au même modèle sans cette initialisation. HN apprécie le côté « code = données » très lispien, mais les sceptiques prédisent que l'avantage s'évaporera à plus grande échelle — la fameuse « bitter lesson » de l'apprentissage machine."
+    },
+    {
+      "title": "Roc version 0.1.0, huit ans de fabrication",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "hn": "https://news.ycombinator.com/item?id=50698834",
+      "points": 451,
+      "comments": 119,
+      "summary": "Richard Feldman annonce la première version numérotée de Roc, langage fonctionnel compilé en développement depuis huit ans. Les commentateurs saluent sa gestion d'erreurs, où chaque fonction propage automatiquement une union des erreurs possibles qu'on peut traiter sélectivement, et la promesse qu'un code naïf y soit rapide par défaut. Un développeur qui écrit un logiciel professionnel de scénarisation en Roc témoigne de la maturité surprenante de l'outil pour un 0.1 ; d'autres s'interrogent sur la coloration de fonctions que pourraient induire les effets et l'asynchrone."
+    },
+    {
+      "title": "CrowdGPT : une IA entraînée collaborativement",
+      "url": "https://www.crowdgpt.net/",
+      "hn": "https://news.ycombinator.com/item?id=50705136",
+      "points": 354,
+      "comments": 134,
+      "summary": "Un projet d'entraînement distribué de modèle de langage sur les GPU grand public des volontaires, dans l'esprit de SETI@home, Wikipedia ou Linux appliqué à l'IA. L'idée séduit une communauté qui ne veut pas laisser l'IA aux seules grandes entreprises, et plusieurs commentateurs annoncent avoir rejoint le réseau. Les critiques pointent l'argument écologique jugé fallacieux (distribuer l'entraînement consomme plus que le concentrer), l'absence de défense détaillée contre l'empoisonnement par des nœuds malveillants, et le flou sur l'équipe fondatrice."
+    },
+    {
+      "title": "Best Buy va officiellement revendre des supports physiques en magasin",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "hn": "https://news.ycombinator.com/item?id=50707866",
+      "points": 247,
+      "comments": 160,
+      "summary": "Trois ans après avoir abandonné les DVD et Blu-ray, Best Buy remet des disques en rayon : une sélection réduite d'une quinzaine de titres en 4K, portée par la sortie de The Odyssey et des classiques de Noël comme It's a Wonderful Life. HN y lit la frustration croissante envers le streaming (catalogues amputés, qualité variable) et rappelle que le vinyle vient de signer sa meilleure année en quarante ans, tout en doutant du modèle économique après la faillite de Redbox et en notant que rien ne garantit une extension du catalogue."
+    },
+    {
+      "title": "OpenAI : « Les humains doivent rester maîtres de l'avenir »",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "hn": "https://news.ycombinator.com/item?id=50704063",
+      "points": 174,
+      "comments": 277,
+      "summary": "Le même jour que Dario Amodei, OpenAI publie son propre manifeste proposant deux principes : des limites évolutives sur l'écart d'intelligence entre superintelligence et humains, et des seuils de capacités qu'on ne franchirait qu'après démonstration de garde-fous suffisants. HN relève la contradiction avec la volonté affichée de « continuer à construire des IA plus intelligentes » et y voit surtout la construction d'un fossé réglementaire au profit des acteurs installés — avec la question qui fâche : qui décide de ce qui est sûr, et pour qui ?"
+    },
+    {
+      "title": "Guide visuel des harnais d'agents",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "hn": "https://news.ycombinator.com/item?id=50702171",
+      "points": 204,
+      "comments": 37,
+      "summary": "Maarten Grootendorst compare en infographies les « harnais » d'agents IA — la couche d'outillage, de mémoire et de sous-agents autour du modèle — et leurs choix d'architecture. Le fil discute du poids réel de ces harnais (surprise devant les 100 000 lignes de code du « minimaliste » Pi), de leur impact parfois majeur sur la performance d'un même modèle, et du problème non résolu de la mémoire des agents, qui peinent à invalider des faits devenus obsolètes."
+    },
+    {
+      "title": "DoorDash a réduit de 98 % les coûts LLM de sa recherche sans perdre en précision",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "hn": "https://news.ycombinator.com/item?id=50703563",
+      "points": 187,
+      "comments": 163,
+      "summary": "Le blog d'ingénierie de DoorDash détaille comment l'entreprise a divisé par cinquante la facture des LLM dans son moteur de recherche. L'accueil est acide : beaucoup demandent en quoi cela diffère de ce que faisait déjà Lucene/ElasticSearch, d'autres jugent que « sans perdre en précision » n'est pas un exploit vu la qualité perçue de la recherche actuelle. Le fil note aussi la multiplication des billets corporate du type « on faisait quelque chose d'insensé, on a arrêté, c'est 400 % mieux »."
+    },
+    {
+      "title": "iOS sur iPod Nano",
+      "url": "https://github.com/nfzerox/iOSOniPodNano",
+      "hn": "https://news.ycombinator.com/item?id=50678290",
+      "points": 176,
+      "comments": 62,
+      "summary": "Un projet de rétro-ingénierie fait tourner iOS sur des iPod Nano, appareils qui n'ont jamais été prévus pour cela — Apple leur avait conçu un système maison sur du matériel très modeste. Les commentateurs s'étonnent que la puce encaisse le portage, réclament des vidéos de démonstration et ressortent leurs souvenirs d'iPod Touch, tout en regrettant au passage que Rockbox ne supporte toujours pas les Nano de 6e et 7e génération."
+    },
+    {
+      "title": "Usb2shell : root sur Linux en branchant une clé USB",
+      "url": "https://usb2shell.com/",
+      "hn": "https://news.ycombinator.com/item?id=50706614",
+      "points": 160,
+      "comments": 60,
+      "summary": "Une vulnérabilité permettant d'obtenir un shell root sur Linux via un périphérique USB malveillant exploitant le pilote de stockage de masse — déjà corrigée dans les noyaux récents, donc sans danger pour un système à jour selon le fil. La discussion porte sur le fond du problème : Linux considère le matériel physiquement branché comme digne de confiance, un choix difficilement évitable pour un noyau monolithique en C où les pilotes tournent en ring 0. On raille aussi la mode des failles à nom de domaine dédié."
+    }
+  ]
+}

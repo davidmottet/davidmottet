@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "title": "Anthropic publie ses papiers crypto et la communauté souffle, un pilote Nvidia libre écrit en Rust, et les manifestes rivaux de Dario Amodei et d'OpenAI",
+      "count": 12
+    },
+    {
       "date": "2026-11-30",
       "title": "La boîte mail à 1 € que l'Europe rend impossible, la rumeur crypto d'Anthropic et une planète naine trouvée avec Claude",
       "count": 12
