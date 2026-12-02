@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "title": "Warren Buffett et Michael Caine s'éteignent, Amazon dégaine son modèle ouvert Ergo, et ty 1.0 veut dépoussiérer le typage Python",
+      "count": 12
+    },
+    {
       "date": "2026-12-01",
       "title": "Anthropic publie ses papiers crypto et la communauté souffle, un pilote Nvidia libre écrit en Rust, et les manifestes rivaux de Dario Amodei et d'OpenAI",
       "count": 12

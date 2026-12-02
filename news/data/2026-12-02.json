@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-02",
+  "title": "Warren Buffett et Michael Caine s'éteignent, Amazon dégaine son modèle ouvert Ergo, et ty 1.0 veut dépoussiérer le typage Python",
+  "intro": "Journée de deuil en tête de page : Hacker News salue coup sur coup Warren Buffett, mort à 96 ans, et l'acteur Michael Caine. Côté tech, Amazon entre dans la course aux modèles open-weights avec Ergo — dont la licence fait autant parler que les benchmarks — pendant qu'Astral sort ty 1.0, son vérificateur de types Python ultra-rapide. Le feuilleton crypto d'Anthropic se poursuit avec un essai au vitriol sur la « Cryptopocalypse », et l'Advent of Code 2026 démarre sans leaderboard mondial, IA oblige.",
+  "items": [
+    {
+      "title": "Warren Buffett est mort à 96 ans",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "hn": "https://news.ycombinator.com/item?id=50722317",
+      "points": 1341,
+      "comments": 521,
+      "summary": "L'investisseur légendaire et bâtisseur de Berkshire Hathaway s'est éteint à 96 ans, moins d'un an après avoir passé le poste de CEO à Greg Abel tout en restant président du conseil. Plus gros score du jour, le fil HN s'écarte vite de l'hommage pour disséquer sa proposition de 2024 — faire payer l'impôt fédéral par 800 grandes entreprises à la place des particuliers — dont beaucoup contestent l'arithmétique. On y débat aussi de qui supporte réellement l'impôt sur les sociétés, et du contraste entre ses prises de position et les optimisations fiscales de Berkshire, comme l'échange Duracell/P&G qui avait économisé plus d'un milliard de dollars."
+    },
+    {
+      "title": "Amazon Ergo : un modèle open-weights rapide et bon marché",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn": "https://news.ycombinator.com/item?id=50718402",
+      "points": 1147,
+      "comments": 468,
+      "summary": "Amazon publie Ergo, un modèle à poids ouverts présenté comme rapide et très économique — les commentateurs rapportent plus de 400 tokens/s sur Bedrock et un prix agressif face aux options proches de la frontière. Le fil conteste surtout le qualificatif « ouvert » : la licence interdit de contourner les garde-fous et exclut les offres « model as a service », ce qui la disqualifie au regard de la définition de l'IA open source, et un long débat porte sur son applicabilité juridique réelle. L'architecture, un transformer volontairement classique surnommé « Toyota Corolla », est vue comme un choix de stabilité d'entraînement taillé pour les puces Trainium d'AWS."
+    },
+    {
+      "title": "L'acteur Michael Caine est mort",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "hn": "https://news.ycombinator.com/item?id=50717648",
+      "points": 620,
+      "comments": 166,
+      "summary": "Hacker News rend hommage à Sir Michael Caine, disparu à 93 ans après plus de sept décennies de carrière. Les commentaires égrènent Zulu, The Italian Job, Get Carter, L'homme qui voulut être roi et son Alfred des Batman de Nolan, avec en boucle la réplique culte « You were only supposed to blow the bloody doors off! ». On y débat de l'étendue réelle de son registre d'acteur, et une polémique vise ElevenLabs, qui commercialise un clone de sa voix."
+    },
+    {
+      "title": "Cryptopocalypse : retour sur la panique crypto",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "hn": "https://news.ycombinator.com/item?id=50716305",
+      "points": 529,
+      "comments": 295,
+      "summary": "Suite du feuilleton de la semaine : cet essai revient sur la panique autour d'une percée en cryptanalyse assistée par IA, et beaucoup de lecteurs y voient la confirmation qu'Anthropic et la presse ont survendu un résultat modeste — d'autres reprochent au billet de citer Scott Aaronson de façon sélective. Le fil dérive vers des questions plus anciennes : la NSA pourrait-elle garder secrète une vraie percée (les précédents de la cryptanalyse différentielle sont cités), RSA-4096 et AES sont-ils toujours sûrs, et que valent les prouesses mathématiques revendiquées par les labos d'IA. Un habitué du secteur public y décrit au passage les architectures de défense en profondeur utilisées quand on ne fait confiance à aucune primitive isolée."
+    },
+    {
+      "title": "ty 1.0 : le vérificateur de types Python d'Astral",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "hn": "https://news.ycombinator.com/item?id=50717444",
+      "points": 496,
+      "comments": 119,
+      "summary": "Après uv et ruff, Astral sort la version 1.0 de ty, vérificateur de types et serveur de langage pour Python, que beaucoup d'utilisateurs disent avoir adopté pour sa vitesse face à Pyright et mypy — le go-to-definition est jugé nettement plus réactif. Le gros point de friction reste Django et les ORM : relations inverses non comprises, pas de support DRF, et un débat sur le bien-fondé d'un support spécifique aux frameworks plutôt que de plugins. Le fil discute aussi du rachat d'Astral par OpenAI et de ce qu'il signifie pour la gouvernance de l'outillage Python."
+    },
+    {
+      "title": "L'Advent of Code 2026 est lancé — sans leaderboard mondial",
+      "url": "https://adventofcode.com/",
+      "hn": "https://news.ycombinator.com/item?id=50698717",
+      "points": 427,
+      "comments": 534,
+      "summary": "Le calendrier de l'avent des programmeurs repart pour une édition, mais le classement mondial a disparu : impossible d'y maintenir une compétition loyale à l'ère des LLM, un choix que la plupart des commentateurs saluent, les leaderboards privés entre collègues prenant le relais. Le débat dominant porte sur l'atrophie des compétences — plusieurs participants avouent avoir ramé sur le jour 1 après un an de code assisté par IA — entre ceux qui comparent l'exercice à une salle de sport pour le cerveau et ceux qui rappellent que le plaisir est de construire, pas de taper du code. Une anecdote fait bondir le fil : une entreprise a utilisé une fausse solution AoC comme appât dans un test de phishing interne."
+    },
+    {
+      "title": "« Les objectifs ne marchent pas. Appuyez-vous sur vos valeurs »",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "hn": "https://news.ycombinator.com/item?id=50713342",
+      "points": 446,
+      "comments": 170,
+      "summary": "Un billet de développement personnel qui soutient que les objectifs figés fonctionnent moins bien qu'une direction guidée par ses valeurs, avec planification légère le matin et réflexion le soir. HN confronte les expériences : certains racontent l'épuisement né de la planification quotidienne, d'autres citent Atomic Habits et le « goals vs systems » de Scott Adams (« être un coureur » plutôt que « courir un marathon »). La conclusion majoritaire est nuancée : objectifs et valeurs se complètent, et une phrase fait mouche — on sous-estime l'énergie que coûte le fait d'agir contre ses propres valeurs."
+    },
+    {
+      "title": "Cache de prompt : 5 minutes chez Claude contre 30 chez GPT, le coût des pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "hn": "https://news.ycombinator.com/item?id=50717029",
+      "points": 353,
+      "comments": 155,
+      "summary": "L'article calcule que le cache de prompt par défaut d'Anthropic expire au bout de 5 minutes contre environ 30 chez OpenAI : toute pause plus longue force une réécriture complète du cache, soit jusqu'à 23 % de surcoût pour un utilisateur qui s'interrompt souvent. Un employé d'Anthropic intervient dans le fil pour préciser que Claude Code utilise un TTL d'une heure pour la session principale et qu'une option 1 heure existe en API, moyennant un prix d'écriture plus élevé. Les commentateurs échangent leurs contournements — pings keep-alive, compactage du contexte avant la pause — tout en jugeant l'article verbeux et son chiffre de 23 % très dépendant du profil d'usage ; DeepSeek, qui cache plusieurs jours, est cité en contre-exemple."
+    },
+    {
+      "title": "ATProto : le protocole de données privées « Spaces » entre en beta publique",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "hn": "https://news.ycombinator.com/item?id=50719485",
+      "points": 263,
+      "comments": 119,
+      "summary": "L'équipe d'ATProto (le protocole derrière Bluesky) ouvre la beta de Spaces, sa couche de données privées : un « espace » peut aller du journal intime à une communauté de millions de membres, avec déjà des usages comme Colibri, un chat façon Discord, ou les dépôts privés de la forge git Tangled. Les partisans y voient la brique manquante pour construire de vraies applications ; les critiques répliquent que les protocoles sont « des idées en quête d'applications » et que Bluesky reste le seul usage réel — un chiffre de 52 % de baisse des utilisateurs quotidiens depuis 2024, avancé par TechCrunch, est d'ailleurs contesté dans le fil. Le débat rejoue aussi la question de la décentralisation réelle (relais, identités did:plc) face à ActivityPub et Nostr."
+    },
+    {
+      "title": "GTA 6 et le copyright comme arme",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "hn": "https://news.ycombinator.com/item?id=50720975",
+      "points": 250,
+      "comments": 191,
+      "summary": "Un développeur raconte comment son fork d'une couche de compatibilité permettant d'exécuter du code de l'ère Xbox sur PC a été retiré de GitHub après un takedown DMCA de Rockstar/Take-Two qui n'identifiait aucun fichier précis — un abus de copyright, selon lui, contre lequel un particulier n'a guère de recours. HN s'accorde sur la facilité d'abuser du DMCA, dont la clause de fausse déclaration (§ 512(f)) n'est presque jamais appliquée, mais se divise sur le fond : outil d'interopérabilité légitime façon Wine, ou outil de contournement bâti sur un build fuité ? Le fil glisse vers la préservation du code (auto-hébergement, Radicle, Software Heritage) et le deux poids deux mesures des entreprises qui entraînent leurs IA sur du contenu protégé."
+    },
+    {
+      "title": "Panne de la FAA : la cause identifiée, un « déni de service auto-infligé »",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "hn": "https://news.ycombinator.com/item?id=50710127",
+      "points": 209,
+      "comments": 194,
+      "summary": "Selon les témoignages au Congrès cités dans le fil, la panne qui avait cloué les avions au sol vient d'un routeur de bordure à El Dorado (Arkansas) : lors d'une seconde tentative d'installation, une liaison fibre défectueuse a déstabilisé sa configuration, provoqué une bascule sur l'ancien chemin cuivre et inondé le réseau — le patron de la FAA parle d'un déni de service « auto-infligé ». Les commentateurs, nombreux à flairer une banale erreur de configuration derrière le jargon, s'inquiètent surtout qu'un point de défaillance unique puisse paralyser l'espace aérien national, et pointent l'absence de tests, de supervision et la migration précipitée depuis des lignes cuivre T1 en fin de vie."
+    },
+    {
+      "title": "CellGemma : prédire la réponse des cellules pour accélérer la recherche contre le cancer",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "hn": "https://news.ycombinator.com/item?id=50717614",
+      "points": 208,
+      "comments": 51,
+      "summary": "Google DeepMind annonce CellGemma, un modèle compact travaillant sur des gènes « tokenisés » pour prédire la réponse des cellules à des perturbations, avec la recherche en oncologie en ligne de mire. Le fil crédite DeepMind d'une vraie constance en biologie depuis AlphaFold, certains estimant que Google fait plus pour la médecine que les autres labos d'IA, tandis que les sceptiques demandent où est la percée d'entraînement et si la baseline battue ne se contentait pas de prédire la réponse moyenne. En toile de fond, un débat plus philosophique oppose la promesse médicale de l'IA à la crainte d'une perte de sens du travail humain."
+    }
+  ]
+}
