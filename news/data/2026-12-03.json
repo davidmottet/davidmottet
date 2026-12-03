@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-03",
+  "title": "La NSA sonne l'alarme post-quantique, Nvidia et SpaceX visent l'orbite, et l'IA rebat les cartes du métier de développeur",
+  "intro": "Hacker News vit au rythme de la cryptographie post-quantique : l'avis de la NSA appelant à une transition immédiate écrase le classement, disséqué par Filippo Valsorda pendant que WireGuard annonce sa v2 post-quantique. Autre démesure du jour, Nvidia et SpaceX veulent mettre des datacenters en orbite, à coups de millions de satellites. Et l'IA continue de remodeler le métier : fin annoncée du freelancing web, politiques anti-IA des moteurs de jeu, Laravel porté en Go par des agents et la « factory » de Steve Yegge.",
+  "items": [
+    {
+      "title": "La NSA appelle à une transition immédiate vers la cryptographie post-quantique",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "hn": "https://news.ycombinator.com/item?id=50730738",
+      "points": 1763,
+      "comments": 904,
+      "summary": "La NSA, avec la CISA et l'ONCD, publie un avis pressant la transition vers la cryptographie post-quantique : TLS, IPsec, SSH, PKI, signature de code et Wi-Fi sont cités comme concernés, avec TLS 1.3 + PQC en configuration préférée. Le texte évoque des découvertes de laboratoires d'IA de pointe qui « impactent la sécurité de certains systèmes cryptographiques », tout en précisant qu'il n'y a pas de menace immédiate et généralisée. Les 900 commentaires oscillent entre exégèse de cette formulation ambiguë, rappel du « harvest now, decrypt later », délais de 10 à 20 ans pour renouveler le matériel embarqué, et méfiance historique envers la NSA (Dual_EC_DRBG en tête)."
+    },
+    {
+      "title": "Que penser de l'avis de la NSA ? L'analyse de Filippo Valsorda",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "hn": "https://news.ycombinator.com/item?id=50734452",
+      "points": 650,
+      "comments": 197,
+      "summary": "Le cryptographe Filippo Valsorda lit entre les lignes : l'avis exclut implicitement les courbes elliptiques 256 bits (P-256, Curve25519/Ed25519), ne garde que AES-256 et SHA-384/512, et avance le calendrier — plus de racines de confiance non post-quantiques dans les nouveaux produits dès 2027, abandon du RSA et des courbes non hybrides vers 2030. Selon lui, l'attaque redoutée serait classique et non quantique, vu l'absence de progrès matériel visible. En commentaires, on débat de ce qui a vraiment changé depuis CNSSP 15 (2016) et on recense la douleur pratique : ni GitHub, ni YubiKey, ni Let's Encrypt ne gèrent encore ML-DSA ou les certificats post-quantiques."
+    },
+    {
+      "title": "WireGuard post-quantique, WireGuard v2 et « découvertes IA »",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "hn": "https://news.ycombinator.com/item?id=50736464",
+      "points": 546,
+      "comments": 137,
+      "summary": "Jason Donenfeld annonce sur la mailing list l'arrivée d'un échange de clés post-quantique via une nouvelle version du protocole, WireGuard v2 — le projet ayant toujours préféré versionner le protocole plutôt que multiplier les algorithmes négociables. Il rappelle qu'avec une clé pré-partagée transmise hors ligne, la sécurité se ramène déjà à casser la clé ChaCha20 de 256 bits. Les commentaires saluent le ton mesuré du texte, vantent les PSK comme couche de défense (WireGuard ne répond pas aux paquets non authentifiés, contrairement à SSH), mais pointent la charge de gestion des clés par pair et des clients iOS/macOS peu maintenus."
+    },
+    {
+      "title": "Nvidia s'associe à SpaceX pour lancer des datacenters dans l'espace",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "hn": "https://news.ycombinator.com/item?id=50730556",
+      "points": 364,
+      "comments": 1071,
+      "summary": "Le projet évoqué donne le vertige : jusqu'à un million de satellites totalisant environ 250 GW, chacun étant un rack autonome avec panneaux solaires et radiateurs, reliés par laser, avec Starship comme lanceur à une cadence de milliers de vols par an. SpaceX avance 4 km² de solaire et 0,83 km² de radiateurs double face par gigawatt. Avec plus de 1 000 commentaires, le fil est un festival de physique appliquée : surface radiative jugée insuffisante par certains, radiations et débris (syndrome de Kessler), impossibilité de maintenance, et soupçons que l'annonce serve surtout la valorisation de SpaceX et des usages militaires."
+    },
+    {
+      "title": "Anthropic et OpenAI devraient publier leurs modèles internes secrets",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "hn": "https://news.ycombinator.com/item?id=50735572",
+      "points": 613,
+      "comments": 394,
+      "summary": "Dwarkesh Patel soutient que les laboratoires de pointe gardent leurs modèles les plus capables en interne et propose une règle : tout modèle utilisé pour accélérer la recherche en IA devrait d'abord être rendu public pendant un certain temps — à comparer à la proposition de Dario Amodei d'un moratoire interne de 60 à 90 jours vérifié par des auditeurs. L'idée est présentée comme une précaution peu coûteuse contre un décollage auto-entretenu discret. Les commentaires s'écharpent sur la réalité de l'auto-amélioration récursive, ses limites (données, énergie, domaines non vérifiables comme l'écriture) et la concentration de pouvoir chez les constructeurs de modèles."
+    },
+    {
+      "title": "La fin du développement web freelance",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "hn": "https://news.ycombinator.com/item?id=50732864",
+      "points": 409,
+      "comments": 367,
+      "summary": "Après 17 ans de freelancing, l'auteur envisage de fermer boutique : « le développement web freelance est devenu une chose du passé en quelques mois », ses clients obtenant mieux pour une fraction du prix avec quelques tokens. Le fil nuance : Squarespace et Wix avaient déjà mangé le bas du marché, et les clients allergiques à la technique continueront de payer quelqu'un qui assume la responsabilité — « Claude ne sera jamais tenu responsable », résume un commentateur. Beaucoup décrivent néanmoins une compression des tarifs bien réelle et un déplacement de la valeur vers la compréhension du métier du client plutôt que l'écriture de code."
+    },
+    {
+      "title": "GameMaker adopte la politique IA de Godot pour « établir une cohérence »",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "hn": "https://news.ycombinator.com/item?id=50729675",
+      "points": 212,
+      "comments": 220,
+      "summary": "GameMaker reprend la politique de contributions de Godot, qui décourage les gros blocs de code générés par IA au-delà de quelques lignes, espérant faire émerger un standard commun entre moteurs de jeu — Bevy étant cité comme plus permissif. Un contributeur Godot témoigne de PR générées par IA de qualité constamment médiocre, d'autres rétorquent que des ingénieurs aguerris produisent de meilleurs tests avec l'IA, kernel Linux à l'appui. Le débat de fond : la revue de code devient le goulot d'étranglement, et l'open source sert aussi à construire du consensus sur le design des API, ce qu'un agent ne remplace pas."
+    },
+    {
+      "title": "Laravel Go : le framework PHP officiellement porté en Go",
+      "url": "https://github.com/laravel/go",
+      "hn": "https://news.ycombinator.com/item?id=50733083",
+      "points": 179,
+      "comments": 138,
+      "summary": "L'équipe Laravel publie en bêta un portage officiel de son framework en Go, au lendemain d'un Laravel Rust — Taylor Otwell assume un développement massivement assisté par agents IA mais « soigneusement relu », pas un « slop fork ». Les commentaires comparent avec Goravel (portage non officiel plus ancien) et notent que la version Rust exploite les extracteurs d'Axum pour vérifier l'authentification à la compilation, là où la version Go s'appuie sur la réflexion à l'exécution. Question récurrente : un framework a-t-il encore un sens à l'ère des agents — certains disent que les conventions partagées économisent des tokens, d'autres que les LLM rendent le sur-mesure trivial."
+    },
+    {
+      "title": "Une « ferme à laptops » nord-coréenne présumée perquisitionnée en Colombie-Britannique",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "hn": "https://news.ycombinator.com/item?id=50731512",
+      "points": 167,
+      "comments": 172,
+      "summary": "La GRC a perquisitionné une maison de Surrey soupçonnée d'héberger des ordinateurs utilisés par des travailleurs informatiques nord-coréens sous fausses identités. Le résident dit avoir accepté, via un contact trouvé sur Fiverr, d'héberger les machines contre 20 % des revenus, « juste envoyer de la crypto et des identifiants » — l'un des faux employés aurait même obtenu une augmentation. Les commentaires élargissent au chaos du recrutement à distance (un manager cite 1 200 candidatures avec des IP incohérentes), aux sanctions contre Pyongyang et aux capacités limitées de la GRC, dont environ 30 % des postes cybercrime seraient vacants."
+    },
+    {
+      "title": "Amber Eye : un moteur de Slay the Spire qui approche le niveau des meilleurs joueurs",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "hn": "https://news.ycombinator.com/item?id=50733552",
+      "points": 205,
+      "comments": 94,
+      "summary": "Amber Eye est au roguelike Slay the Spire ce qu'un moteur d'échecs est aux échecs : entraîné sur un seul GPU, il gagnerait environ 90 % de ses parties en jouant une version « idéale » du jeu où l'aléatoire est vraiment aléatoire. Sa force est la stratégie macro — construction du deck, choix de reliques et d'itinéraire — alors que son jeu tactique en combat est jugé faible par les connaisseurs. Les commentaires savourent son verdict sur Searing Blow, classée pire carte du jeu, débattent de l'exploitation du RNG corrélé du jeu, et s'interrogent : l'optimisation parfaite tue-t-elle le plaisir de jouer ?"
+    },
+    {
+      "title": "Zig s'offre un parseur et formateur de flottants améliorés",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "hn": "https://news.ycombinator.com/item?id=50733624",
+      "points": 190,
+      "comments": 49,
+      "summary": "Une pull request réécrit le parsing et le formatage des nombres flottants de Zig en s'appuyant sur les travaux de Russ Cox, avec des gains surtout sensibles sur les flottants 128 bits et des performances comparables à zmij, considéré comme l'implémentation la plus rapide du genre. Le fil devient une ode aux écrits de Russ Cox et un cours d'histoire : le domaine a stagné vingt ans avant les algorithmes Grisu puis Ryū. Détour inattendu : Zig est-il menacé par la préférence des agents IA pour Rust ? Certains y voient une faiblesse (moins de données d'entraînement), d'autres une vertu qui attire ceux qui veulent encore programmer à la main."
+    },
+    {
+      "title": "Steve Yegge : « après un an de bricolage, ma factory tourne enfin »",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "hn": "https://news.ycombinator.com/item?id=50736864",
+      "points": 124,
+      "comments": 197,
+      "summary": "Steve Yegge décrit sa « software factory » : des nuées d'agents qui développent son jeu Wyvern et jusqu'à un agent qui gère ses finances, l'humain restant le goulot d'étranglement pour les tâches « needs-me » (comptes, identifiants, commandes). Il qualifie lui-même ces factories d'« échafaudage solide pour modèles faibles », destiné à disparaître quand les modèles progresseront. Les sceptiques pointent le décalage entre l'effort et le résultat — Wyvern n'aurait que 5 à 10 joueurs actifs — et beaucoup rapportent qu'au-delà de 3 à 5 agents en parallèle, l'attention humaine ne suit plus ; les pragmatiques défendent des workflows bien plus simples."
+    }
+  ]
+}
