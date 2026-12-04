@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-04",
+  "title": "L'Europe publie Prelude 9B intégralement ouvert, Cloudflare promet le post-quantique pour 2027 et Jensen Huang se cabre au Sénat",
+  "intro": "Journée dominée par les modèles ouverts : l'Europe sort Prelude 9B avec données et code d'entraînement sous Apache 2.0, pendant que Qwen4 et MiniMax-M4 relancent la course chinoise et que Sebastian Raschka chiffre l'écart entre open-weight et modèles propriétaires. Deuxième fil rouge, la migration post-quantique s'accélère au lendemain de l'avis de la NSA : Cloudflare avance son échéance à 2027 et Tailscale livre son échange de clés résistant au quantique. Côté politique, l'audition de Jensen Huang au Sénat sur les puces vendues à la Chine tourne à l'affrontement.",
+  "items": [
+    {
+      "title": "Prelude 9B, un modèle européen intégralement ouvert",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "hn": "https://news.ycombinator.com/item?id=50749376",
+      "points": 834,
+      "comments": 210,
+      "summary": "Le projet OpenEuroLLM publie Prelude, un modèle de base dense de 9 milliards de paramètres entraîné sur le supercalculateur Leonardo (CINECA) avec environ 10 000 milliards de tokens — 80 % d'anglais, code et maths, 20 % répartis sur 36 langues européennes — sur une architecture proche de Qwen3. La publication est inhabituellement complète : poids, checkpoints intermédiaires, données, code et configuration d'entraînement, logs et évaluations, le tout sous Apache 2.0. HN salue un modèle enfin « digne du mot open » et apprécie un pur modèle de base sans alignement ni instruction tuning, mais grince sur la comparaison flatteuse avec Llama 3.1 8B, vieux de deux ans et demi, et s'interroge sur ce que pèsent 1 024 GPU face aux moyens des grands labos."
+    },
+    {
+      "title": "Cloudflare sera intégralement post-quantique en 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "hn": "https://news.ycombinator.com/item?id=50744609",
+      "points": 786,
+      "comments": 415,
+      "summary": "Avec « Project Quantum Leap », Cloudflare s'engage à rendre toute sa plateforme post-quantique dès 2027, en avance sur sa feuille de route d'avril qui visait 2029 pour l'authentification ; plus de la moitié du trafic humain qu'il traite utilise déjà un échange de clés post-quantique. L'annonce tombe au lendemain de l'avis de la NSA pressant la transition, un timing que les 400 commentaires scrutent : certains soupçonnent que les labos d'IA ont trouvé quelque chose, d'autres rappellent qu'il ne faut pas céder à la panique marketing. Le débat porte aussi sur la centralisation — un acteur qui gère certificats, DNS et proxy devient le premier point de défaillance — et note que l'action a gagné 11 % en pré-marché."
+    },
+    {
+      "title": "Rex, le terminal de l'équipe Ghostty, est désormais ouvert à tous",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "hn": "https://news.ycombinator.com/item?id=50749139",
+      "points": 726,
+      "comments": 250,
+      "summary": "Superlogical sort Rex de sa bêta sur invitation : ce terminal-multiplexeur bâti sur libghostty est désormais téléchargeable gratuitement par tous, avec applications Mac et iOS et serveur Linux/FreeBSD auto-hébergeable sans compte. Les commentaires sont massivement enthousiastes — plusieurs en ont fait leur terminal principal, vantent la continuité des sessions SSH entre machines et mobile, et les « skills » qui laissent les agents de code créer et organiser des fenêtres. Les réserves portent sur l'absence d'application Android et Windows et sur le code propriétaire, que beaucoup aimeraient voir open source ; d'autres se demandent où va un terminal quand les agents poussent vers des interfaces graphiques."
+    },
+    {
+      "title": "Quel retard ont vraiment les modèles open-weight ?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "hn": "https://news.ycombinator.com/item?id=50748168",
+      "points": 574,
+      "comments": 459,
+      "summary": "Sebastian Raschka tente de chiffrer l'écart entre modèles open-weight et frontière propriétaire : selon sa mesure, les leaders ouverts chinois et américains ne sont séparés que d'environ trois mois, le gros du retard se jouant face aux modèles fermés les plus récents. Les 450 commentaires contestent la méthode dans les deux sens : certains estiment l'écart réel à six ou sept mois, d'autres rappellent que la distillation a largement nourri les modèles ouverts et qu'OpenAI affirme avoir fait tomber le taux de succès des attaques de distillation de 54 % à 0,2 %. Le fil débat aussi de l'avenir : mesures anti-distillation qui pourraient creuser l'écart, contre montée en puissance des puces Huawei Ascend côté chinois — et l'argument récurrent qu'un modèle ouvert « moins bon » mais non censuré gagne en pratique."
+    },
+    {
+      "title": "MiniMax-M4, un MoE open-weight nativement multimodal",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "hn": "https://news.ycombinator.com/item?id=50747624",
+      "points": 444,
+      "comments": 150,
+      "summary": "MiniMax annonce M4 : un Mixture-of-Experts de 2 740 milliards de paramètres dont 66 milliards actifs par token, nativement multimodal, avec 1 million de tokens de contexte, une attention creuse « MSA2 » et un déport du cache KV vers SSD (MFlashKV) — mais les poids ne sont pas encore publiés, seulement promis « bientôt ». Le dépôt revendique un débit d'inférence sur puces Huawei Ascend 950DT supérieur à celui de petits modèles ouverts sur GB300, ce que HN trouve plus marquant que les benchmarks eux-mêmes. Les sceptiques soupçonnent un modèle « benchmaxé » et ressortent l'alerte d'OpenRouter sur des requêtes envoyées aux modèles MiniMax qui auraient été lues par un tiers entre juillet et octobre."
+    },
+    {
+      "title": "NixOS 26.11 est disponible",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "hn": "https://news.ycombinator.com/item?id=50751083",
+      "points": 423,
+      "comments": 177,
+      "summary": "La nouvelle version semestrielle de NixOS arrive avec environ 8 000 paquets ajoutés, 25 000 mis à jour et 3 000 retirés — des chiffres qui impressionnent autant qu'ils inquiètent sur la qualité de maintenance d'un dépôt aussi vaste. Le fil est surtout une déclaration d'amour à la reproductibilité : plusieurs commentateurs décrivent NixOS comme « l'OS le plus prêt pour l'IA », puisque les rollbacks intégrés enlèvent la peur de laisser un agent casser le système, et d'autres racontent n'avoir vraiment appris Nix que grâce aux LLM. Un commentaire lance un pari : aucune autre distribution n'offrira d'équivalent dans les trois ans."
+    },
+    {
+      "title": "Laravel pour COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "hn": "https://news.ycombinator.com/item?id=50748433",
+      "points": 405,
+      "comments": 124,
+      "summary": "Un développeur publie un pont entre l'ergonomie de Laravel et COBOL, CLI « cobtisan » comprise, avec un argumentaire qui sent la satire de l'ère des agents : « vous vous concentrez sur vos idées, votre agent sur l'implémentation, quelqu'un d'autre sur la maintenance ». HN hésite entre le rire et la nostalgie : on convoque « Cobol on Cogs » et les clones de Rails d'antan, on réclame Laravel pour Fortran puis pour assembleur, et on trouve poétique que la création de Taylor Otwell boucle la boucle vers le mainframe. Quelques voix tentent, en vain, de ramener le fil au sérieux."
+    },
+    {
+      "title": "Échange de clés post-quantique dans Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "hn": "https://news.ycombinator.com/item?id=50750276",
+      "points": 355,
+      "comments": 61,
+      "summary": "Tailscale ajoute un échange de clés éphémère résistant au quantique par-dessus la poignée de main Noise de WireGuard : la confidentialité des tunnels est protégée contre le « harvest now, decrypt later », même si l'authentification reste sur courbes elliptiques classiques, comme le PQXDH de Signal. Les commentaires notent l'ironie du calendrier — « on dirait Y2K », tout l'écosystème migre d'un coup au lendemain de l'avis de la NSA — et soulignent un usage pratique : tunneler des applications non post-quantiques à travers une infrastructure qui ne l'est pas encore. Beaucoup en profitent pour redire leur affection pour Tailscale, OpenZiti et NetBird étant cités comme alternatives auto-hébergeables."
+    },
+    {
+      "title": "Qwen4-35B-A3B, premier modèle de la série Qwen4",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "hn": "https://news.ycombinator.com/item?id=50755448",
+      "points": 267,
+      "comments": 50,
+      "summary": "Alibaba ouvre la série Qwen4 avec un Mixture-of-Experts de 35 milliards de paramètres dont seulement 3 milliards actifs, complétés par environ 20 milliards d'« engrams » d'embeddings qui ne consomment pas de VRAM. Les premiers chiffres d'Artificial Analysis lui donnent 25 à l'Intelligence Index, juste derrière Mistral Large 4 (26), et les commentateurs rapportent qu'il dépasse Qwen3.8-27B et Flash-Next pour une fraction du calcul actif. HN salue surtout l'écosystème prêt dès la sortie — quantisations Unsloth et support llama.cpp jour un — et y voit le successeur naturel du 27B comme base de fine-tuning local."
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash (748B) non modifié sur une seule RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "hn": "https://news.ycombinator.com/item?id=50751970",
+      "points": 255,
+      "comments": 52,
+      "summary": "Axel Labs fait tourner le DeepSeek-v4.1-Flash complet — 748 milliards de paramètres, sans quantisation ni élagage — sur une machine équipée d'une unique RTX 4090, grâce à un moteur d'inférence maison qui déborde sur la RAM. HN tempère vite le titre : la carte est épaulée par un Epyc et environ 512 Go de DDR5, soit « une 4090 et 20 000 $ de RAM », et les retours d'expérience sur des projets similaires évoquent des vitesses à peine utilisables. Le fondateur précise dans le fil l'objectif réel : faire tourner leur agent « Axel » entièrement en local et en privé, sans rétrécir le modèle."
+    },
+    {
+      "title": "macOS 27.3 : le nouvel avertissement de la permission « Accessibilité » fait polémique",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "hn": "https://news.ycombinator.com/item?id=50752861",
+      "points": 242,
+      "comments": 177,
+      "summary": "Un développeur s'agace du nouveau dialogue de macOS 27.3 qui, à l'octroi de la permission Accessibilité ou Accès complet au disque, prévient que l'application pourra lire tous les fichiers et agir sur les sites où l'utilisateur est connecté — des formulations qu'il juge trompeuses et anxiogènes. Contre toute attente, une bonne partie de HN donne raison à Apple : techniquement, ces permissions permettent exactement cela, et peu importe « l'intention » de la permission si un malware peut en abuser. Le fil pointe le vrai public du dialogue — ceux qui installent une app de streaming douteuse plutôt que Raycast — et le contexte des agents IA qui réclament ces accès à tour de bras."
+    },
+    {
+      "title": "L'audition de défi de Jensen Huang devant la commission sénatoriale",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "hn": "https://news.ycombinator.com/item?id=50753804",
+      "points": 135,
+      "comments": 416,
+      "summary": "Après son entretien à huis clos à la Chambre, le patron de Nvidia a témoigné publiquement devant la commission bancaire du Sénat sur les ventes de puces à la Chine et sur sa relation non déclarée avec Alice Huang, dirigeante liée à Megaspeed ; Politico décrit une posture de défi, Huang affirmant n'avoir transmis aucune information sensible et invoquant l'avis de ses avocats sur l'absence d'obligation de déclaration. Les 400 commentaires sont sévères : contradictions avec ses déclarations antérieures, trous de mémoire opportuns, et débat sur la portée juridique d'une non-déclaration de ce type. Beaucoup doutent de toute conséquence réelle, certains évoquant une possible grâce présidentielle, d'autres regrettant que le vrai sujet — l'accès des particuliers à des cartes au prix raisonnable — soit absent."
+    }
+  ]
+}
