@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "title": "La crypto en alerte : une IA redécouvre une attaque ECC connue de la NSA, pendant qu'OpenAI réfute la conjecture de Poincaré lisse",
+      "count": 12
+    },
+    {
       "date": "2026-12-04",
       "title": "L'Europe publie Prelude 9B intégralement ouvert, Cloudflare promet le post-quantique pour 2027 et Jensen Huang se cabre au Sénat",
       "count": 12
