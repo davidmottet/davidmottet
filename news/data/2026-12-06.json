@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-06",
+  "title": "Anthropic et OpenAI confirment avoir fissuré la crypto, OpenSSH abandonne Ed25519, et la viralité s'achète 100 000 $",
+  "intro": "Le feuilleton cryptographique entre dans sa phase officielle : Anthropic et OpenAI confirment dans une déclaration commune que leurs modèles ont trouvé des faiblesses mathématiques dans la cryptographie qui protège Internet, pendant qu'OpenSSH change son type de clé par défaut et qu'un billet très discuté conclut que P-256 est « probablement cuite ». En parallèle, le billet le plus voté du jour documente le marché noir de l'attention sur X, où un lancement viral se facture jusqu'à 100 000 $. Entre les deux, Mistral rebaptise Le Chat en « Vibe », ESLint explique pourquoi il ne sera pas réécrit en Rust, et des chouettes dans des serviettes offrent une respiration bienvenue.",
+  "items": [
+    {
+      "title": "Déclaration commune d'Anthropic et OpenAI sur les avancées récentes en cryptographie",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "hn": "https://news.ycombinator.com/item?id=50775641",
+      "points": 976,
+      "comments": 694,
+      "summary": "Les deux laboratoires confirment que leurs chercheurs ont découvert, séparément et en testant des modèles non publiés, des faiblesses dans « une partie de la cryptographie qui protège Internet » — des faiblesses mathématiques qui ont toujours existé, signalées au gouvernement américain et évoquées dans son annonce du 2 décembre, mais qui n'affecteraient pas les standards post-quantiques du NIST. Les deux entreprises avancent la migration de leurs propres systèmes au premier semestre 2027, restreignent l'accès aux découvertes et ne publieront ni méthodes ni chronologie. Les 694 commentaires oscillent entre inquiétude réelle (le « harvest now, decrypt later » des agences de renseignement), exigence de transparence (« la réponse est : plus et plus vite ») et scepticisme face à une annonce un samedi, que certains réduisent à du marketing en pleine recherche de financements."
+    },
+    {
+      "title": "Votre attention coûte 100 000 $",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "hn": "https://news.ycombinator.com/item?id=50772169",
+      "points": 1089,
+      "comments": 456,
+      "summary": "Le billet le plus voté du jour remonte la piste des lancements « viraux » sur X et montre qu'ils sont en réalité fabriqués par des agences payantes — l'une d'elles promet de « manipuler l'algorithme de X pour mettre votre lancement dans tous les fils », pour des tarifs allant jusqu'à 100 000 $. Les commentateurs confirment la vieille règle (« sans 50 000 $ de marketing, ne lancez pas de produit ») et s'interrogent sur la contamination d'autres plateformes, y compris la page d'accueil de HN. Ironie relevée dans le fil : l'article sert involontairement de publicité à l'agence qu'il dénonce, tarifs et exemples de réussite à l'appui."
+    },
+    {
+      "title": "OpenSSH change son type de clé par défaut pour ECDSA NIST P-384",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "hn": "https://news.ycombinator.com/item?id=50772977",
+      "points": 581,
+      "comments": 291,
+      "summary": "Conséquence très concrète de la crise : ssh-keygen ne générera plus des clés Ed25519 par défaut mais des clés ECDSA sur la courbe NIST P-384, et le commit suivant ajoute un schéma composite ML-DSA-87 + ECDSA P-384 conforme à un draft IETF — signe que les courbes 256 bits, Curve25519 comprise, ne sont plus jugées sûres. Le fil mêle oraison funèbre pour Ed25519 (« tous les guides sur le meilleur type de clé SSH sont désormais faux, dans les deux sens »), questions pratiques sur WireGuard, GPG et la migration prudente des clés existantes, et inquiétudes pour Bitcoin, dont les vieux portefeuilles aux clés publiques exposées pourraient imposer un fork."
+    },
+    {
+      "title": "« Oui, P-256 est probablement cuite »",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "hn": "https://news.ycombinator.com/item?id=50775795",
+      "points": 255,
+      "comments": 139,
+      "summary": "En recoupant les signaux publics (la NSA qui garde RSA-2048 pour l'existant mais écarte les courbes 256 bits, les migrations précipitées), l'auteur conclut à une cassure « avec un petit c » spécifique aux courbes elliptiques de 128 bits de sécurité, P-384 restant sûre. Le fil s'étonne qu'une nouvelle mathématique tue ECC-256 sans toucher RSA-2048, mais convient que les réactions institutionnelles collent à ce scénario ; un pari populaire : une attaque théorique que les labos estiment pouvoir rendre pratique sous 6 à 12 mois. Gros point de douleur identifié : les passkeys, massivement en P-256, qu'il faudra réenregistrer — pendant que les sceptiques rappellent que tout cela reste de la spéculation appuyée sur un tweet supprimé du PDG de Cloudflare."
+    },
+    {
+      "title": "Mistral Vibe : l'agent de codage pour les très gros dépôts",
+      "url": "https://mistral.ai/products/vibe/",
+      "hn": "https://news.ycombinator.com/item?id=50774578",
+      "points": 350,
+      "comments": 123,
+      "summary": "Mistral rebaptise Le Chat en « Vibe » et le positionne comme agent de codage pour les codebases « chonky » (massives), avec une offre de fine-tuning sur le code du client ; conversations et abonnements existants sont transférés. Les commentaires jugent la page de lancement confuse — beaucoup n'ont compris le rebranding qu'en lisant la FAQ — et la relient à la décision récente de Mistral de couper l'accès aux harnais tiers. Les premiers retours comparatifs sont mesurés : équivalent de Claude pour le chat courant, recherche approfondie plus rapide mais moins fouillée, avec les modèles maison épaulés par GLM et DeepSeek."
+    },
+    {
+      "title": "DKIM est arrivé au mauvais moment, ou les 20 ans de CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "hn": "https://news.ycombinator.com/item?id=50776787",
+      "points": 188,
+      "comments": 31,
+      "summary": "Le standard DKIM a été publié en 2007, juste avant la découverte du bug Debian OpenSSL de 2008 qui rendait les clés prévisibles — et près de vingt ans plus tard, des clés DKIM vulnérables traînent toujours dans le DNS, dont 18 clés privées publiées telles quelles. Hanno Böck, auteur de l'outil badkeys, confirme dans le fil qu'il reste un nombre significatif de domaines affectés malgré ses divulgations de 2024. Constat le plus frappant relevé par les commentateurs : il y a aujourd'hui plus de clés DKIM en RSA-768 (cassable) qu'en RSA au-delà de 2048 bits ou en ECC — et l'inévitable boutade du jour, « le post-quantique est le Y2K de l'année : OpenSSH, OpenDKIM, et Postfix ensuite »."
+    },
+    {
+      "title": "Pourquoi ne pas réécrire ESLint en Rust ?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "hn": "https://news.ycombinator.com/item?id=50773224",
+      "points": 246,
+      "comments": 221,
+      "summary": "Le projet ESLint explique pourquoi il restera en JavaScript : la vraie question derrière « pourquoi pas Rust ? » est « pourquoi ESLint est-il lent ? », et la réponse passe par l'optimisation, pas par un langage — d'autant que l'écosystème de plugins est en JS et que l'équipe tient au dogfooding. Le fil est partagé : les uns saluent une position raisonnable et rappellent qu'oxlint existe déjà pour qui veut du Rust, les autres y voient des excuses au regard des 100 000 $ de dons annuels que reçoit le projet. L'argument le plus repris : ne pas réécrire ESLint a déjà produit plusieurs linters JavaScript en Rust, la réécriture n'en produirait qu'un."
+    },
+    {
+      "title": "Le RSS fonctionne toujours",
+      "url": "https://toolbox.rss.here.now/",
+      "hn": "https://news.ycombinator.com/item?id=50778105",
+      "points": 276,
+      "comments": 94,
+      "summary": "Un annuaire d'outils RSS — lecteurs web et auto-hébergés, convertisseurs, générateurs de flux — remis en avant au moment où Reddit vient de supprimer ses flux RSS. L'accueil est contrasté : beaucoup célèbrent « le vrai Internet » des sites personnels et des flux, loin des algorithmes ; d'autres démontent une liste « à la awesome-list générée par IA », 21 lecteurs web sans la moindre recommandation ni hiérarchie. Le fil regorge malgré tout d'usages concrets, de newsboat pour suivre YouTube sans compte Google aux regrets d'auteurs de blogs dont les photos haute résolution passent mal dans les lecteurs."
+    },
+    {
+      "title": "OpenBridge, un standard ouvert pour les interfaces industrielles",
+      "url": "https://www.openbridge.no",
+      "hn": "https://news.ycombinator.com/item?id=50778049",
+      "points": 225,
+      "comments": 41,
+      "summary": "OpenBridge est un système de design ouvert né du monde maritime (passerelles de navires) : composants, iconographie et surtout quatre niveaux de luminosité — nuit, sombre, clair, brillant — pensés pour les postes de commande réels, là où la plupart des interfaces s'arrêtent à clair/sombre. Les designers du fil sont admiratifs et y voient une leçon pour tout le logiciel industriel. Le débat de fond porte sur les écrans tactiles eux-mêmes : un commentateur rappelle l'enquête de l'US Navy après la collision d'un destroyer, où un levier à l'écran avait semé la confusion en pleine urgence — là où boutons et manettes physiques restent lisibles sous stress."
+    },
+    {
+      "title": "La « leçon amère » appliquée à la mémoire des agents",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "hn": "https://news.ycombinator.com/item?id=50779419",
+      "points": 171,
+      "comments": 56,
+      "summary": "Un benchmark de mémoire d'agents IA conclut que les architectures sophistiquées (résumés, compaction, graphes de connaissances) font moins bien que la méthode brute : conserver les journaux d'événements intacts et laisser l'agent les fouiller en recherche plein texte, complétée par des boucles de « rêve » à la Anthropic où l'agent relit ses logs pour en tirer des notes. Les commentaires demandent la comparaison manquante avec la recherche vectorielle et le code du benchmark. Le fil résonne avec le vécu des utilisateurs : plusieurs racontent désactiver entièrement les mémoires de leurs outils, l'un décrivant Claude injectant 50 Ko de souvenirs inutiles dans chaque session."
+    },
+    {
+      "title": "Le besoin d'au moins une troisième option d'OS mobile",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "hn": "https://news.ycombinator.com/item?id=50776982",
+      "points": 161,
+      "comments": 121,
+      "summary": "Un billet plaide pour une troisième plateforme mobile face au duopole iOS/Android — et le fil déplace immédiatement le problème : des OS alternatifs existent (les téléphones Linux), mais personne ne les achète faute d'applications, le vrai verrou étant le duopole App Store/Play Store et les services attachés. Les questions qui fâchent : qui financera et maintiendra un troisième écosystème, et comment résoudre l'enfer des pilotes matériels sans un grand constructeur. Un angle plus original : le téléphone est devenu la clé d'identité de tout le reste, et la confiance (banques, attestations d'intégrité) est une barrière plus haute encore que la technique."
+    },
+    {
+      "title": "Des chouettes dans des serviettes",
+      "url": "https://owlsintowels.org/",
+      "hn": "https://news.ycombinator.com/item?id=50761662",
+      "points": 302,
+      "comments": 34,
+      "summary": "Un site d'une seule idée : des photos de chouettes et hiboux emmaillotés dans des serviettes, comme le font les centres de soins pour manipuler les rapaces. Les 300 points disent surtout l'état de la communauté après une semaine de panique cryptographique — « merci, on en avait besoin après une semaine pareille » revient en boucle, avec une pointe d'inévitable : « ce sont des chouettes post-quantiques ? ». Plusieurs y voient l'esprit du web des débuts, exactement le genre de site que l'annuaire RSS du jour veut aider à retrouver."
+    }
+  ]
+}

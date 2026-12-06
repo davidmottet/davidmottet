@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-06",
+      "title": "Anthropic et OpenAI confirment avoir fissuré la crypto, OpenSSH abandonne Ed25519, et la viralité s'achète 100 000 $",
+      "count": 12
+    },
+    {
       "date": "2026-12-05",
       "title": "La crypto en alerte : une IA redécouvre une attaque ECC connue de la NSA, pendant qu'OpenAI réfute la conjecture de Poincaré lisse",
       "count": 12
