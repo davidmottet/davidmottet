@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-08",
+  "title": "TeamViewer en CVSS 10, deux failles du noyau Linux, et la fusion Tesla-SpaceX capote",
+  "intro": "Journée très sécurité : TeamViewer corrige une chaîne de vulnérabilités notée 10/10 pendant que deux failles du noyau Linux — un détournement de ports TCP présent depuis 2017 et un contournement de pare-feu IPv6 vieux de 21 ans — font remonter les vieux débats sur conntrack et la fragmentation. Côté business, Tesla et SpaceX enterrent leurs discussions de fusion, les actionnaires de SpaceX ayant refusé la prime demandée. Et en contrepoint des angoisses sur l'IA qui « vibecode sur le terrain », la communauté célèbre un développeur qui a décroché un master de mathématiques en six ans, déclenché par un simple commentaire HN.",
+  "items": [
+    {
+      "title": "Merci HN : six ans de mathématiques",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "hn": "https://news.ycombinator.com/item?id=50798828",
+      "points": 752,
+      "comments": 86,
+      "summary": "Le développeur susam raconte comment un commentaire HN l'a poussé, il y a six ans, à s'inscrire à un module de mathématiques de l'Open University alors qu'il travaillait à temps plein et n'avait pas étudié depuis quinze ans ; il vient d'obtenir son master « with Distinction », six modules allant de la théorie analytique des nombres à la théorie de Galois, payés au fil de l'eau. Il présente les maths comme un passe-temps, au même titre que le piano. Les commentaires, très émus, débattent de l'apprentissage pour le plaisir à 30, 40 ou 50 ans, de la valeur d'un savoir « qu'on ne peut pas perdre » à l'ère de l'IA, et du probable retour des examens en présentiel à cause des LLM."
+    },
+    {
+      "title": "Chaîne de vulnérabilités critiques dans les clients TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "hn": "https://news.ycombinator.com/item?id=50793983",
+      "points": 530,
+      "comments": 145,
+      "summary": "TeamViewer publie le bulletin TV-2026-1017 : une chaîne de vulnérabilités notée CVSS 10.0 permet l'exécution de code à distance via le réseau, avec correctifs disponibles sur toutes les plateformes supportées et détails techniques retenus le temps que le parc se mette à jour ; en attendant, les appareils vulnérables n'acceptent plus que les partenaires déjà connus. Aucune exploitation active n'est signalée, formulation dont plusieurs commentateurs doutent (« rien dans les logs » peut vouloir dire « rien n'était journalisé »). Le fil s'inquiète surtout des environnements OT/SCADA impossibles à mettre à jour, accuse le modèle de licence de figer les vieux clients, et recommande RustDesk, RDP ou Quick Assist en alternative."
+    },
+    {
+      "title": "Des utilisateurs non privilégiés peuvent détourner des ports TCP sur Linux depuis le noyau 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "hn": "https://news.ycombinator.com/item?id=50800677",
+      "points": 461,
+      "comments": 103,
+      "summary": "Une faille introduite en 2017 permet à un processus local non privilégié de se lier à un port TCP déjà occupé par un service écoutant sur 0.0.0.0 : en passant par un socket lié à une interface précise ou par SO_IPV6ONLY, le noyau ne détecte pas le conflit, et l'attaquant peut intercepter le trafic du port (le PoC fonctionne aussi dans l'autre sens contre un service IPv6 seul). Les ports sous 1024 restent protégés, mais un SSH sur port haut ou des backends HTTP internes sont exposés sur les machines partagées. Les commentaires relativisent la gravité faute de scénario d'attaque réaliste, listent les parades (écouter aussi en IPv6, SocketBindDeny de systemd, SELinux) et notent que désactiver IPv6 ne suffit pas."
+    },
+    {
+      "title": "Tesla et SpaceX mettent fin à leurs discussions de fusion",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "hn": "https://news.ycombinator.com/item?id=50794287",
+      "points": 329,
+      "comments": 540,
+      "summary": "Selon le Financial Times, Tesla et SpaceX ont abandonné leurs pourparlers de fusion, le blocage principal étant la prime : la hausse du cours de Tesla à l'annonce des discussions aurait porté le surcoût réel à environ 30 % au-dessus du marché, ce que les actionnaires de SpaceX ont refusé. Les commentaires avancent aussi la question du contrôle — Musk aurait voulu la majorité des droits de vote via des actions de classe B — et les craintes de gouvernance des deux conseils. Le fil, très fourni (540 commentaires), dérive sur la légitimité des actions à droits de vote multiples quand fonds indiciels et retraites les détiennent sans choix, et sur les valorisations jugées très spéculatives des deux entreprises."
+    },
+    {
+      "title": "Ils vibecodent sur le terrain",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "hn": "https://news.ycombinator.com/item?id=50797510",
+      "points": 478,
+      "comments": 274,
+      "summary": "Ce billet décrit des non-développeurs qui se fabriquent leurs propres outils avec l'IA, loin des équipes informatiques : un ingénieur mécanique qui remplace un formulaire papier de l'armée (signalements de tortues lors de dragages) par une application mobile, ou des agents de surveillance maritime dans des pays aux moyens limités. Les commentaires y voient la continuation du « shadow IT » de VBA, Access et Excel, en plus puissant. Le débat porte sur ces outils devenus critiques sans documentation ni support, sur la fiabilité comparée au papier, et sur les données d'entreprise verrouillées qui empêchent justement ce genre d'autonomie."
+    },
+    {
+      "title": "Pas d'Internet, pas de problème : LoRa pour un refuge alpin hors réseau",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "hn": "https://news.ycombinator.com/item?id=50793627",
+      "points": 522,
+      "comments": 169,
+      "summary": "L'auteur relie la cabane de montagne familiale, sans Internet, à la maison de ses parents via une liaison LoRa d'environ 3 km (ligne de visée vérifiée avec un script Python et un modèle numérique de terrain) : un module LoRa sur ESP32-C3 avec petit écran OLED remonte température, production solaire et état de batterie vers un broker MQTT. Les commentaires comparent LoRa au Wi-Fi directionnel, à HaLow, au NB-IoT et au satellite, et rappellent que le débit (de quelques centaines de bits/s à 100 kbit/s) cantonne LoRa à la télémétrie. On y débat aussi de Meshtastic/MeshCore et du paradoxe de truffer de capteurs une cabane censée être déconnectée — réponse de l'intéressé : c'est précisément pour éviter des allers-retours inutiles."
+    },
+    {
+      "title": "Ask HN : apprendre est-il une perte de temps ?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "hn": "https://news.ycombinator.com/item?id=50797973",
+      "points": 430,
+      "comments": 402,
+      "summary": "Après 3 100 heures passées sur son application de suivi du temps, l'auteur se demande à quoi bon apprendre si l'IA produira bientôt la même chose en quelques heures, et dans quelles compétences investir quand tout change si vite. Les 400 commentaires se répartissent entre l'apprentissage comme valeur en soi (avec mise en garde contre l'atrophie de l'esprit critique quand on délègue tout), la compréhension conceptuelle indispensable pour juger le travail de l'IA, et le pari sur le goût, la finition et la capacité à identifier ce qui mérite d'exister. Plusieurs notent que le malaise relève autant de l'ego blessé et de l'anxiété économique que de la technique."
+    },
+    {
+      "title": "Cohere Transcribe 2 : reconnaissance vocale à poids ouverts",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "hn": "https://news.ycombinator.com/item?id=50799662",
+      "points": 286,
+      "comments": 97,
+      "summary": "Cohere publie sous licence Apache 2.0 son modèle de transcription Transcribe 2, avec une déclinaison Nano environ quatre fois plus petite : sur le classement Hugging Face cité dans le fil, le grand modèle affiche 2,55 de WER moyen (derrière ElevenLabs Scribe v3 à 2,45) et le Nano 3,77, nettement devant Whisper large-v3 (4,50). Les commentaires se méfient du « benchmaxxing » : certains modèles récents produisent des transcriptions fluides mais inventées, là où Whisper échoue de manière plus détectable, et les retours terrain sont contrastés sur le vocabulaire métier. On regrette aussi l'absence de diarisation et de streaming, et la comparaison avec un MAI-Transcribe pas à jour."
+    },
+    {
+      "title": "Une faille de 21 ans du noyau Linux permet de contourner le pare-feu via des paquets IPv6 forgés",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "hn": "https://news.ycombinator.com/item?id=50800830",
+      "points": 193,
+      "comments": 54,
+      "summary": "Orca Security décrit un défaut vieux de 21 ans dans le réassemblage des fragments IPv6 du suivi de connexions Netfilter : conntrack peut voir un paquet différent de celui que traite le noyau, ce qui permet de faire passer des paquets à travers le pare-feu. Les commentateurs jugent l'impact réel incertain — l'attaquant devrait vraisemblablement usurper une connexion existante — mais rappellent que la fragmentation est une source inépuisable de contournements. Le fil ravive les débats classiques : désactiver IPv6 ou non, le NAT n'est pas un pare-feu, et les règles de Docker qui court-circuitent UFW."
+    },
+    {
+      "title": "Ask HN : la « compétence IA » existe-t-elle vraiment ?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "hn": "https://news.ycombinator.com/item?id=50796504",
+      "points": 226,
+      "comments": 215,
+      "summary": "L'auteur soutient que la qualité de ce qu'on obtient d'une IA dépend surtout de l'expertise métier de l'utilisateur et des capacités du modèle, les wikis, graphes de connaissances et frameworks d'agents ne changeant pas grand-chose au résultat. Le fil penche dans son sens — exemple marquant d'un prêtre anglican qui a construit un missel en ligne grâce à sa connaissance de la liturgie plus qu'à la technique — tout en défendant un vrai savoir-faire résiduel : cadrer les tâches, repérer les erreurs, penser l'architecture. Beaucoup invoquent la « bitter lesson » : les astuces propres à un modèle se périment à chaque génération, et les harnais récents font déjà ce que demandaient hier des workflows élaborés."
+    },
+    {
+      "title": "Show HN : il trouve une URL Microsoft morte sur un t-shirt à 3 $ et enregistre le domaine",
+      "url": "https://defyallchallenges.com/",
+      "hn": "https://news.ycombinator.com/item?id=50799160",
+      "points": 199,
+      "comments": 49,
+      "summary": "L'auteur a déniché en friperie un t-shirt Visual Studio 2008 à 3 $ portant au dos defyallchallenges.com, l'adresse d'une campagne marketing Microsoft de 2007 passée depuis par le spam de domaines expirés avant de retomber dans le domaine public ; il l'a enregistrée et en a fait un site à défilement unique au style PlayStation 1, en three.js, où le t-shirt est le personnage principal. Environ 45 sites pointent encore vers l'ancienne adresse. Les commentaires saluent un projet « unhinged » au scroll très fluide, chipotent sur le détournement du défilement et l'ergonomie, et partent en nostalgie sur d'autres domaines Microsoft abandonnés comme scroogled.com."
+    },
+    {
+      "title": "Les petits gestes de gentillesse comptent plus qu'on ne le croit (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "hn": "https://news.ycombinator.com/item?id=50797321",
+      "points": 310,
+      "comments": 184,
+      "summary": "Cet article de Vox sur le « liking gap » — on sous-estime systématiquement à quel point nos gestes et notre compagnie sont appréciés — déclenche un fil inhabituel pour HN, rempli d'anecdotes : journal remonté sur le perron d'une voisine âgée, cafés payés à des inconnus, phares signalés. Les commentaires citent le ratio de Gottman (cinq interactions positives pour une négative) et le biais de négativité pour expliquer pourquoi on n'ose pas. Le débat porte sur la frontière entre gentillesse et intrusion — payer anonymement le repas d'inconnus est jugé « creepy » par certains, charmant par d'autres — avec de nettes différences culturelles entre États-Unis et Europe."
+    }
+  ]
+}
