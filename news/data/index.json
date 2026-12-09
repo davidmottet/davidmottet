@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-09",
+      "title": "Nano Banana 3, CI de HashiCorp compromis, Knuth face à Claude et retour de Chat Control",
+      "count": 12
+    },
+    {
       "date": "2026-12-08",
       "title": "TeamViewer en CVSS 10, deux failles du noyau Linux, et la fusion Tesla-SpaceX capote",
       "count": 12
