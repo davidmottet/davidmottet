@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-10",
+  "title": "Chiffrement sans la NSA, procès Anthropic–LibGen, HCP Terraform suspendu et l'Europe qui passe à LibreOffice",
+  "intro": "Journée placée sous le signe de la confiance : un plaidoyer pour des standards de chiffrement hors de portée de la NSA domine la page d'accueil, pendant que HashiCorp suspend HCP Terraform après un accès non autorisé et qu'une RCE non authentifiée frappe le vieux .NET Framework. L'IA est sur le banc des accusés : de nouvelles pièces du procès contre Anthropic mettent en cause Dario Amodei sur le torrenting de LibGen, l'institut britannique AISI trouve un modèle chinois open-weight au niveau de Claude Mythos 5 en cyberattaque, et OpenAI publie ses chiffres de consommation d'eau et d'électricité. En contrepoint, l'Europe fait bondir les téléchargements de LibreOffice et un développeur solo dévoile Olo, un bureau Linux à la BeOS écrit en Rust.",
+  "items": [
+    {
+      "title": "Internet a besoin de nouvelles serrures — ne laissons pas la NSA les choisir",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "hn": "https://news.ycombinator.com/item?id=50826306",
+      "points": 850,
+      "comments": 323,
+      "summary": "Sur son blog, le chercheur en vie privée Christopher Soghoian soutient que la prochaine génération de standards de chiffrement ne doit pas être conçue ni verrouillée par la NSA, au vu de son historique. Le fil ressort les précédents : la clé DES limitée à 56 bits et la porte dérobée Dual_EC_DRBG, ainsi que le limogeage récent de dirigeants de l'agence après une campagne politique, qui mine encore sa crédibilité. Les commentateurs débattent de la bonne parade — plusieurs standards concurrents plutôt qu'un seul — et de ce qu'une éventuelle casse de secp256k1 (Bitcoin) dirait vraiment de la sécurité du reste d'Internet."
+    },
+    {
+      "title": "Des pièces d'un procès affirment que Dario Amodei a approuvé le torrenting de 5 millions de livres sur LibGen",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "hn": "https://news.ycombinator.com/item?id=50826766",
+      "points": 756,
+      "comments": 422,
+      "summary": "De nouvelles pièces d'une plainte visant Anthropic, Dario Amodei et Benjamin Mann affirment que Mann a commencé à télécharger LibGen en torrent en juin 2021 après en avoir parlé à Amodei et Jared Kaplan, alors que la politique interne exigeait l'aval de la direction pour tout nouveau jeu de données. Les extraits cités évoquent « des millions » de livres piratés, le chiffre de 5 millions ne figurant que dans le titre, et rappellent qu'Anthropic a déjà payé plus d'un milliard de dollars pour solder une affaire similaire. Le fil, très animé, oppose le traitement judiciaire des pirates individuels à celui des entreprises d'IA, et débat du bien-fondé même du copyright à l'ère de l'entraînement des modèles."
+    },
+    {
+      "title": "Theta : un modèle de fondation entraîné directement sur des poids de réseaux de neurones",
+      "url": "https://weightspacelabs.ai/theta/",
+      "hn": "https://news.ycombinator.com/item?id=50823377",
+      "points": 505,
+      "comments": 168,
+      "summary": "Weight Space Labs présente Theta, un modèle entraîné non pas sur du texte ou des images mais sur les poids d'autres réseaux de neurones, avec l'ambition de générer ou d'initialiser des modèles depuis un espace latent compressé. HN est partagé : certains y voient une piste vers des entraînements plus rapides et de l'édition de modèles dans l'espace latent, d'autres doutent qu'un latent moitié moins grand que l'entrée capture la vraie variété de l'espace des poids — un testeur rapporte n'avoir constaté aucun gain face à une initialisation aléatoire. On se dispute aussi sur l'étiquette « foundation model » appliquée à ce qui ressemble à un autoencodeur variationnel."
+    },
+    {
+      "title": "Après l'installation de purificateurs d'air dans les classes d'Oakland, les élèves ont moins manqué l'école",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "hn": "https://news.ycombinator.com/item?id=50828982",
+      "points": 460,
+      "comments": 237,
+      "summary": "Selon l'article, l'absentéisme a reculé dans des écoles d'Oakland après l'équipement des salles de classe en purificateurs d'air. Le fil tempère fortement : l'étude aurait été facturée 100 000 $ par le fournisseur lui-même (contrat d'environ 912 000 $), et des commentateurs l'accusent de choisir ses années de comparaison. Le débat porte sur la fiabilité des études financées par les vendeurs, la part réelle de la transmission aérienne des infections chez les enfants, et les alternatives bon marché type caisson ventilé à filtres (boîte de Corsi-Rosenthal) face aux rénovations coûteuses."
+    },
+    {
+      "title": "Téléchargements et dons de LibreOffice s'envolent, l'Europe se méfiant de la tech américaine",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "hn": "https://news.ycombinator.com/item?id=50827884",
+      "points": 452,
+      "comments": 161,
+      "summary": "D'après la fondation, les téléchargements mensuels de LibreOffice sont passés d'environ 4 millions cet été à près de 6 millions en novembre, portés par le mouvement de souveraineté numérique européen, et les dons suivent. Les commentateurs relativisent les chiffres (six versions en 120 jours gonflent les compteurs, les installations Linux ne sont pas comptées) et rappellent que le vrai verrou n'est pas la parité fonctionnelle mais les effets de réseau d'Office 365 et SharePoint en entreprise. Restent des lacunes reconnues : gros fichiers, import CSV et allers-retours de documents avec Excel."
+    },
+    {
+      "title": "HashiCorp a identifié un accès non autorisé à HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "hn": "https://news.ycombinator.com/item?id=50825254",
+      "points": 432,
+      "comments": 147,
+      "summary": "Suite de la compromission de ses systèmes CI révélée la semaine dernière : HashiCorp a détecté un accès non autorisé dans l'environnement HCP Terraform (ex-Terraform Cloud) et a suspendu le service une bonne partie de la journée pour contenir l'incident. L'entreprise dit n'avoir aucune preuve d'exfiltration, ce que beaucoup mettent en doute, d'autant que nombre de clients disent avoir appris la panne par HN plutôt que par une notification. Le fil tourne aux travaux pratiques : rotation des identifiants et révocation des trusts OIDC, dangers des secrets dans le state Terraform, et grande discussion sur l'exode vers Spacelift, Scalr, OpenTofu ou l'auto-hébergement."
+    },
+    {
+      "title": "L'AISI britannique : Kimi K3.1 Pro rivalise avec Claude Mythos 5 sur ses nouveaux cyber-polygones",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "hn": "https://news.ycombinator.com/item?id=50826435",
+      "points": 364,
+      "comments": 128,
+      "summary": "L'AI Security Institute britannique rapporte que Kimi K3.1 Pro, un modèle open-weight, fait jeu égal avec Claude Mythos 5 sur ses nouveaux environnements d'évaluation de cyberattaque : agent standard outillé Kali Linux, environnements isolés d'Internet, 10 à 12 tentatives par scénario — et le modèle n'a refusé aucune tâche, sans jailbreak ni modification des poids. Le fil débat de la portée réelle du risque (la comparaison avec le nucléaire est moquée par certains, défendue par d'autres) et de la valeur de l'évaluation : benchmarks potentiellement « gamés », financement public de l'AISI, et inutilité des retraits de données d'entraînement cyber puisqu'un fine-tuning peut restaurer ces capacités."
+    },
+    {
+      "title": "Ask HN : quelles sont les meilleures ressources pour bien écrire ?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "hn": "https://news.ycombinator.com/item?id=50820868",
+      "points": 295,
+      "comments": 202,
+      "summary": "Grand fil de recommandations où reviennent sans cesse « On Writing Well » de Zinsser, « The Elements of Style » de Strunk et White, le « On Writing » de Stephen King, « The Sense of Style » de Pinker et le « Style » de Joseph Williams — plus quelques choix décalés comme les livres de cuisine de Julia Child ou les notices IKEA et Lego. Le conseil le plus répété : écrire beaucoup, puis couper sans pitié, en pensant d'abord au lecteur. Débat en toile de fond sur la rigidité des guides de style et sur l'idée qu'il vaut mieux éviter de confier ses relectures à une IA si l'on veut progresser."
+    },
+    {
+      "title": "Olo : un bureau Linux complet dans l'esprit de BeOS",
+      "url": "https://olo-desktop.com/",
+      "hn": "https://news.ycombinator.com/item?id=50829167",
+      "points": 284,
+      "comments": 151,
+      "summary": "Un développeur solo présente Olo, environnement de bureau inspiré de BeOS bâti sur Fedora : serveur d'affichage Wayland et environ deux douzaines d'applications, le tout écrit en Rust sur un kit commun, avec onglets de fenêtres jaunes, Deskbar et une « Agent view » qui permet à des agents IA de lire l'écran. L'auteur l'utilise au quotidien et assume l'avoir largement construit avec des agents IA, ce qui nourrit l'essentiel du débat : pérennité d'un projet « vibe-codé » par une seule personne, risques de sécurité d'un bureau lisible par des agents, et comparaison avec Haiku, qui interdit justement le code issu de LLM."
+    },
+    {
+      "title": "OpenAI publie ses chiffres : combien d'eau et d'électricité consomme l'IA ?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "hn": "https://news.ycombinator.com/item?id=50828791",
+      "points": 211,
+      "comments": 237,
+      "summary": "OpenAI avance environ 2,9 Wh d'électricité et 11 mL d'eau (indirecte) par requête — 5,7 mL en comptabilité marginale — avec des équivalences parlantes : une douche vaut à peu près 30 millions de requêtes, un cycle de sèche-linge environ 9 700. Les commentateurs contestent la méthode (moyenne contre marginal, traitement de l'hydroélectricité) et surtout le cadrage : des chiffres par requête sans totaux agrégés déplaceraient la responsabilité vers l'utilisateur tout en masquant la charge globale. La comparaison avec les golfs, souvent invoquée pour relativiser l'eau, est elle-même dénoncée comme une diversion — pour beaucoup, le vrai sujet est l'électricité et son effet sur les prix."
+    },
+    {
+      "title": "Un client de Backblaze découvre un pixel espion qui envoyait des noms de fichiers à LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "hn": "https://news.ycombinator.com/item?id=50828924",
+      "points": 214,
+      "comments": 59,
+      "summary": "Un utilisateur a constaté qu'un pixel de tracking sur le site de Backblaze transmettait des noms de fichiers d'utilisateurs à LinkedIn. Le PDG a d'abord assuré que l'entreprise « ne vend pas les données stockées », puis annoncé le retrait de l'outil tiers, tout en plaidant que la définition de « vendre » est nuancée — une défense qui passe mal. Le fil explique qu'il s'agit d'un classique pixel de conversion publicitaire, mais y voit le symptôme du capitalisme de surveillance ordinaire, et beaucoup envisagent de migrer vers des solutions comme restic sur B2."
+    },
+    {
+      "title": "Une faille du .NET Framework permet à des attaquants non authentifiés d'exécuter du code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "hn": "https://news.ycombinator.com/item?id=50828804",
+      "points": 134,
+      "comments": 54,
+      "summary": "Cloudflare documente une exécution de code à distance non authentifiée visant les applications ASP.NET sous IIS, liée au pipeline de compilation à la volée du vieux .NET Framework — le .NET moderne ne serait pas affecté. Microsoft dit n'avoir observé aucune exploitation, mais un commentateur cite le NCSC britannique évoquant au contraire une exploitation active ; en attendant les correctifs : WAF, listes d'IP autorisées, reverse proxy authentifié. Le fil se transforme en lamentation collective sur la difficulté et le coût de migrer les applications legacy (WCF, Razor) hors du .NET Framework."
+    }
+  ]
+}
