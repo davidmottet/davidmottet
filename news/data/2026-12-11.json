@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-11",
+  "title": "Qwen dessine en SVG, GitLab injecte des prompts, Avis facture 18 000 $ et Google transcrit tout",
+  "intro": "L'IA générative est sur tous les fronts aujourd'hui, pour le meilleur et pour le pire : l'équipe Qwen impressionne avec un modèle qui génère du SVG, pendant que GitLab se fait épingler pour avoir glissé des instructions destinées aux agents IA dans toutes ses instances, et que Google lance Gemini Transcribe 1, son nouveau modèle de transcription. En face, les dégâts de l'automatisation à marche forcée s'étalent : un client Avis raconte une facture kafkaïenne de 18 000 $ sans aucun humain à joindre, et les vétérinaires rachetés par le private equity inquiètent propriétaires d'animaux comme praticiens. Côté recherche, DeepMind cartographie le kinome humain avec AlphaFold et Gene Spafford recadre le débat sur le déluge de vulnérabilités : ce n'est pas une crise, c'est l'audit de 40 ans de dette technique.",
+  "items": [
+    {
+      "title": "Qwen-SVG : le modèle de Qwen qui génère des images vectorielles",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "hn": "https://news.ycombinator.com/item?id=50837516",
+      "points": 677,
+      "comments": 94,
+      "summary": "L'équipe Qwen d'Alibaba publie Qwen-SVG, un modèle qui génère des images directement au format vectoriel SVG plutôt qu'en pixels. Les commentateurs saluent des résultats « vraiment bons » et une équipe « qui enchaîne les sorties », tout en notant que même les exemples mis en avant restent imparfaits. Le fil s'enthousiasme pour les usages possibles — vectorisation d'images pour la CAO notamment — et plaide pour que Firefox et WebKit rattrapent Chrome sur le rendu SVG, car des images vectorielles générées et complexes pourraient se multiplier."
+    },
+    {
+      "title": "GitLab pousse une injection de prompt sur toutes ses instances",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "hn": "https://news.ycombinator.com/item?id=50843712",
+      "points": 481,
+      "comments": 276,
+      "summary": "Un billet de blog accuse GitLab d'avoir déployé, y compris sur les instances auto-hébergées, du texte destiné aux agents IA qui les enjoint de lire et suivre certains fichiers et d'utiliser l'outillage maison comme le CLI glab — l'auteur s'en est aperçu quand son agent l'a alerté de la tentative d'injection. Une partie de HN juge la manœuvre « étonnamment irresponsable » et y voit un précédent inquiétant après des pratiques similaires reprochées à Laravel. L'autre partie relativise : faire confiance à GitLab pour héberger son code mais pas pour ses instructions serait incohérent, et le vrai problème serait plutôt de laisser des agents ingérer n'importe quel contenu web sans séparation entre instructions et données."
+    },
+    {
+      "title": "« La pire location de voiture de tous les temps »",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "hn": "https://news.ycombinator.com/item?id=50843242",
+      "points": 607,
+      "comments": 350,
+      "summary": "Ron Garret raconte sa descente aux enfers avec Avis : une facture d'environ 18 000 $ qu'il décrit comme manifestement frauduleuse, l'impossibilité de joindre un humain dans un service client largement automatisé, puis la résiliation de ses « privilèges de location » pour avoir contesté le paiement auprès de sa banque. Il précise publier l'histoire parce qu'il a, lui, le temps et l'argent de se battre, ce qui n'est pas le cas de tout le monde. Le fil déborde de témoignages similaires chez Avis et Hertz, pointe les 5,8 milliards de dollars de rachats d'actions d'Avis en cinq ans pendant que le service se dégrade, et débat d'interdire le bannissement des clients qui font un chargeback."
+    },
+    {
+      "title": "Google lance Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "hn": "https://news.ycombinator.com/item?id=50841026",
+      "points": 447,
+      "comments": 252,
+      "summary": "Google annonce Gemini Transcribe 1, nouveau modèle de transcription audio accessible uniquement par API, accompagné d'une variante temps réel Live 1 ; les commentateurs estiment le coût à environ 0,19 $ de l'heure (0,38 $ pour Live). La latence impressionne — un testeur la mesure 5,7 fois plus rapide que la transcription intégrée de son téléphone sur de vrais appels professionnels en coréen — et la gestion des vocabulaires spécialisés intéresse ceux qui transcrivent des réunions publiques. Mais HN juge le tarif difficile à justifier face à Whisper, Parakeet ou Cohere 2 auto-hébergés, bien moins chers, raille la convention de nommage de Google et s'inquiète d'un futur où chaque conversation serait transcrite et stockée indéfiniment."
+    },
+    {
+      "title": "Le private equity dégrade les soins vétérinaires, selon vétérinaires et propriétaires",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "hn": "https://news.ycombinator.com/item?id=50842022",
+      "points": 462,
+      "comments": 335,
+      "summary": "Une enquête de Berkeleyside documente comment le rachat de cliniques vétérinaires par des fonds de private equity dégrade les soins et gonfle les prix, selon les témoignages de vétérinaires comme de propriétaires d'animaux. Les commentateurs font circuler la carte privateequityvet.org qui permet de vérifier si sa clinique appartient à un fonds, et beaucoup se disent surpris du nombre autour de chez eux. Le débat porte sur la mécanique sous-jacente : une profession très réglementée où l'on ne peut pas ouvrir une clinique concurrente sans appartenir à la « caste » vétérinaire, ce qui permet aux fonds de racheter l'offre existante sans craindre de nouveaux entrants."
+    },
+    {
+      "title": "L'attention est vraiment tout ce dont vous avez besoin",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "hn": "https://news.ycombinator.com/item?id=50843521",
+      "points": 413,
+      "comments": 155,
+      "summary": "Jouant sur le titre du célèbre papier sur les Transformers, Nick Alexander défend l'attention humaine — prendre le temps de lire, de penser lentement, de s'approprier un problème — comme la ressource rare de l'ère de l'IA. Beaucoup de lecteurs s'y reconnaissent : les gains de productivité des LLM sont aussitôt réinvestis dans encore plus de travail plutôt qu'en temps de réflexion. Mais le fil savoure surtout l'ironie : plusieurs commentateurs sont convaincus que l'essai lui-même a été largement rédigé par un LLM, ce qui en dit long, selon eux, sur l'attention réellement investie dans ce plaidoyer pour l'attention."
+    },
+    {
+      "title": "AlphaFold Kinome : cartographier le câblage interne de la cellule",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "hn": "https://news.ycombinator.com/item?id=50838361",
+      "points": 279,
+      "comments": 43,
+      "summary": "DeepMind applique AlphaFold au kinome humain — les plus de 500 kinases qui orchestrent la signalisation cellulaire via la phosphorylation — pour cartographier le « câblage interne » de la cellule, et publie le tout librement. Les biologistes du fil apprécient l'approche : plutôt que de se fier aveuglément aux structures prédites, s'en servir comme d'un outil pour réduire massivement l'espace de recherche expérimental, tout en rappelant qu'il s'agit d'une photo statique d'un système en mouvement permanent. Plusieurs notent que pendant que les autres labos promettent de guérir le cancer, DeepMind — seul labo d'IA nobélisé — avance concrètement."
+    },
+    {
+      "title": "Le déluge de vulnérabilités, c'est 40 ans de dette technique [PDF]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "hn": "https://news.ycombinator.com/item?id=50842801",
+      "points": 261,
+      "comments": 186,
+      "summary": "Dans ce preprint, Gene Spafford (Purdue) soutient que le flot actuel de vulnérabilités découvertes par les outils d'IA n'est pas une crise mais un audit : l'IA ne fait que lire le code défectueux que l'industrie a livré et renoncé à corriger pendant des décennies, une dette technique délibérée. Le remède proposé : de la discipline d'ingénierie et de la réécriture assistée par IA, pas davantage de rustines. Le fil discute si « dette technique » n'est pas un euphémisme pour de la négligence pure — « nous étions payés pour produire du logiciel correct » — voire une externalisation des coûts quand on n'a jamais eu l'intention de rembourser."
+    },
+    {
+      "title": "Le Raspberry Pi 5 gagne enfin la mise en veille en RAM",
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "hn": "https://news.ycombinator.com/item?id=50798046",
+      "points": 261,
+      "comments": 96,
+      "summary": "Le Raspberry Pi 5 reçoit enfin le support du suspend-to-RAM, une mise en veille qui conserve l'état en mémoire. L'accueil est positif mais nuancé : pas de réveil par USB ni de Wake-on-LAN pour l'instant, et une consommation en veille d'environ 450 mW jugée élevée — « c'est quand même mieux que rien ». La discussion s'élargit sur un paradoxe : la mise en veille reste un problème mal résolu sur les « vrais ordinateurs » alors qu'elle fonctionne parfaitement sur smartphones, certains remontant jusqu'à l'histoire tourmentée de l'ACPI."
+    },
+    {
+      "title": "Rendez-nous les netbooks, s'il vous plaît",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "hn": "https://news.ycombinator.com/item?id=50844197",
+      "points": 248,
+      "comments": 279,
+      "summary": "Un plaidoyer nostalgique pour le retour des netbooks, ces petits portables pas chers des années 2008-2012, déclenche un fil très fourni. Les amateurs du format s'échangent les héritiers actuels — GPD Pocket 4, CHUWI MiniBook X, le MacBook compact — et rêvent d'une réédition moderne du Sony Vaio P. Mais les contradicteurs rappellent la réalité d'époque : des machines aux performances « pathétiques » dont tout le monde se plaignait, et dont la nostalgie embellit surtout le prix et l'encombrement."
+    },
+    {
+      "title": "Evangelion UI : une interface inspirée de Neon Genesis Evangelion",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "hn": "https://news.ycombinator.com/item?id=50842081",
+      "points": 407,
+      "comments": 94,
+      "summary": "Un kit d'interface reprenant l'esthétique si reconnaissable des écrans de la NERV dans Neon Genesis Evangelion — alertes orange, hexagones, typographie anguleuse — séduit la page d'accueil de HN. Les commentaires oscillent entre admiration pure et autodérision : « je ne vibe-code pas beaucoup de dashboards, mais quand je le fais, c'est avec Evangelion UI ». Beaucoup avouent chercher désespérément un projet qui justifierait de l'utiliser, preuve qu'un beau travail de style peut porter un projet à lui seul."
+    },
+    {
+      "title": "Les noms des médicaments génériques viennent de deux femmes à Chicago (2019)",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "hn": "https://news.ycombinator.com/item?id=50821619",
+      "points": 266,
+      "comments": 103,
+      "summary": "Cet article du Los Angeles Times de 2019 révèle que les noms génériques des médicaments vendus aux États-Unis — ces appellations imprononçables comme « paxlovid » ou « adalimumab » — sont forgés par un minuscule programme de l'American Medical Association à Chicago, porté par deux femmes. Le fil s'amuse de ces noms dignes de sorciers de fantasy et un commentateur ressort son générateur de noms par chaînes de Markov. Plus sérieusement, on y découvre qu'un nom générique proche du nom de marque constitue un avantage concurrentiel, d'où une vraie méthode derrière l'apparente folie."
+    }
+  ]
+}

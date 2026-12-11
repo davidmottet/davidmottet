@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "title": "Qwen dessine en SVG, GitLab injecte des prompts, Avis facture 18 000 $ et Google transcrit tout",
+      "count": 12
+    },
+    {
       "date": "2026-12-10",
       "title": "Chiffrement sans la NSA, procès Anthropic–LibGen, HCP Terraform suspendu et l'Europe qui passe à LibreOffice",
       "count": 12
