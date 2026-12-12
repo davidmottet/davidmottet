@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "title": "GPT-6.3 Astra débarque, et la communauté se crispe autour du contrôle des modèles d'IA",
+      "count": 12
+    },
+    {
       "date": "2026-12-11",
       "title": "Qwen dessine en SVG, GitLab injecte des prompts, Avis facture 18 000 $ et Google transcrit tout",
       "count": 12
