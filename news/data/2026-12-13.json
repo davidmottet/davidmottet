@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-13",
+  "title": "OpenAI s'offre la conjecture abc et Riemann étendu, pendant que la sécurité des routeurs et du chiffrement vacille",
+  "intro": "Journée exceptionnelle pour les mathématiques assistées par IA : OpenAI publie coup sur coup des preuves de la conjecture abc et de l'hypothèse de Riemann étendue, vérifiées en Lean, et Hacker News oscille entre émerveillement et interrogation sur ce que valent des preuves que peu d'humains comprennent. En parallèle, la sécurité occupe le terrain : le cryptographe Matthew Green sonne l'alarme contre le STOP CSAM Act, les pilotes Wi-Fi MediaTek accumulent les failles critiques et Home Assistant pousse un correctif urgent. On retient aussi la disparition de Chris Curry, cofondateur d'Acorn, et une chasse aux images dupliquées dans la recherche sur Alzheimer.",
+  "items": [
+    {
+      "title": "Stop au STOP CSAM Act : le cri d'alarme de Matthew Green",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "hn": "https://news.ycombinator.com/item?id=50854703",
+      "points": 943,
+      "comments": 296,
+      "summary": "Le cryptographe Matthew Green (Johns Hopkins) appelle à s'opposer au STOP CSAM Act, un projet de loi américain de lutte contre les contenus pédocriminels qu'il juge dangereux pour le chiffrement de bout en bout. Le fil HN, très fourni, est plus partagé qu'on pourrait le croire : plusieurs commentateurs qui ont lu le texte du projet soulignent que la responsabilité exigerait une « connaissance effective » des contenus et que des clauses protègent explicitement le chiffrement. Le débat porte au fond sur la confiance : ces garde-fous tiendront-ils face à la tentation d'étendre la surveillance, et qui surveille le législateur ?"
+    },
+    {
+      "title": "OpenAI publie une preuve de la conjecture abc",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "hn": "https://news.ycombinator.com/item?id=50867875",
+      "points": 508,
+      "comments": 487,
+      "summary": "Un préprint déposé dans le dépôt openai/math revendique une preuve de la conjecture abc, l'un des problèmes ouverts les plus célèbres de la théorie des nombres ; selon les commentaires, le lot du jour comprend aussi la conjecture de Schanuel, avec environ 100 000 lignes de Lean au total (27 000 pour abc). La discussion, massive, s'interroge sur le cas du mathématicien Levent Alpöge, qui avait annoncé une preuve sans jamais la publier et se fait « griller » par OpenAI. Beaucoup débattent de l'intérêt pratique de ces résultats, du coût énergétique de leur production, et du fait que ni les labos chinois ni les européens ne semblent présents dans cette course."
+    },
+    {
+      "title": "La preuve par OpenAI de l'hypothèse de Riemann étendue passe la vérification Lean",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "hn": "https://news.ycombinator.com/item?id=50870672",
+      "points": 237,
+      "comments": 136,
+      "summary": "Une page hébergée au MIT rapporte que la preuve de l'hypothèse de Riemann étendue produite par OpenAI a passé les vérifications du système formel Lean, ce qui écarte l'objection classique des preuves non relues. Les commentateurs comparent ce « vibe-mathing » aux débuts du vibe coding, en pariant sur une lisibilité croissante des preuves générées. Le fil s'interroge surtout sur ce qui se perd : une preuve apportait auparavant des couches de compréhension humaine, et certains appellent à une base de connaissances commune aux labos autour de mathlib plutôt qu'une course aux annonces."
+    },
+    {
+      "title": "Comment les diplomates voient le monde",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "hn": "https://news.ycombinator.com/item?id=50861500",
+      "points": 695,
+      "comments": 175,
+      "summary": "Un long article d'Asterisk Magazine décrit la manière dont le corps diplomatique américain produit sa vision du monde : rotation des postes tous les deux à trois ans pour éviter l'enracinement, et une information « optimisée » différemment de celle des journalistes ou des ONG. Les lecteurs retiennent notamment l'exemple des salaires de Samasource au Kenya, environ 9 dollars par jour, soit quatre fois le salaire minimum local mais scandaleux aux yeux américains. La discussion dérive sur la fragilité de cette institution, indépendante du jeu politique mais vulnérable aux purges, avec en toile de fond le démantèlement du département d'État sous Trump."
+    },
+    {
+      "title": "Des images réutilisées débusquées dans des papiers sur Alzheimer",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "hn": "https://news.ycombinator.com/item?id=50870018",
+      "points": 377,
+      "comments": 170,
+      "summary": "Casey Handmer rapporte avoir trouvé des images dupliquées entre des publications de recherche sur la maladie d'Alzheimer, ravivant le dossier des fraudes qui ont entaché ce champ. Dans les commentaires, un chercheur du domaine (h-index 35) tient à corriger une idée reçue : quelques papiers falsifiés n'ont pas à eux seuls fourvoyé le champ dans la voie de l'amyloïde, dont les preuves sont plus larges. Beaucoup y voient surtout un avant-goût d'un grand audit de la littérature scientifique par IA, qui devrait inquiéter tous les auteurs de résultats douteux."
+    },
+    {
+      "title": "Pilotes Wi-Fi MediaTek : contournement d'authentification WPA2/WPA3, récupération de clés SAE et DoS",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "hn": "https://news.ycombinator.com/item?id=50867581",
+      "points": 294,
+      "comments": 90,
+      "summary": "Un avis publié sur oss-security détaille une série de failles dans les pilotes de points d'accès MediaTek : contournement d'authentification WPA2/WPA3, récupération de clés SAE et déni de service avant authentification. L'inquiétude vient de l'omniprésence de ces SoC, « fournisseur standard » d'innombrables routeurs et points d'accès, y compris chez les utilisateurs d'OpenWRT. Le fil critique le firmware fermé des puces Wi-Fi, certains plaidant pour des cartes « bêtes » laissant la crypto à l'OS, et débat de la divulgation sans délai choisie ici, jugée irresponsable par une partie des commentateurs."
+    },
+    {
+      "title": "Mise à jour de sécurité critique dans Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "hn": "https://news.ycombinator.com/item?id=50867211",
+      "points": 191,
+      "comments": 141,
+      "summary": "Home Assistant publie la version 2026.12.2 pour corriger une faille qualifiée de critique ; des commentateurs précisent que la vulnérabilité se situe en réalité dans une dépendance utilisée par de nombreux projets. Comme souvent, le fil se transforme en procès du logiciel de domotique : architecture de plugins jugée bancale, changements cassants à répétition et OIDC réclamé depuis des années. D'autres défendent au contraire l'une des expériences de mise à jour les plus simples qui soient, avec sauvegarde automatique avant chaque montée de version."
+    },
+    {
+      "title": "Chris Curry, cofondateur d'Acorn Computers, est mort à 80 ans",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "hn": "https://news.ycombinator.com/item?id=50861722",
+      "points": 175,
+      "comments": 38,
+      "summary": "La BBC annonce la disparition de Chris Curry, cofondateur avec Hermann Hauser d'Acorn Computers, l'entreprise du BBC Micro qui a initié des générations de Britanniques à l'informatique. Les commentaires rappellent qu'Acorn a aussi donné naissance aux premières puces ARM, qui équipent aujourd'hui l'essentiel des téléphones et appareils portables. Le fil déborde de souvenirs d'Atom, de BBC Model B et d'Archimedes, et recommande le téléfilm « Micro Men » (2009), où Curry est incarné par Martin Freeman."
+    },
+    {
+      "title": "Seagate a vendu toute sa production de disques durs de l'an prochain et continue de monter les prix",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "hn": "https://news.ycombinator.com/item?id=50871734",
+      "points": 86,
+      "comments": 54,
+      "summary": "Selon Tom's Hardware, Seagate a déjà écoulé l'intégralité de sa capacité de production de disques durs pour l'année à venir et augmente ses prix pour tester le plafond de la demande, ses marges passant de 20 % à 60 % sur fond de pénurie qui dure depuis quatorze trimestres. Les commentateurs y voient un épisode de plus dans la flambée du matériel, qui met l'auto-hébergement hors de portée du grand public. Le fil se demande quelle part de ces ventes part réellement en centres de données et quelle part relève du stockage spéculatif chez les revendeurs, le tout assaisonné d'anecdotes de disques Seagate morts prématurément."
+    },
+    {
+      "title": "TableTop-Beamer : du projection mapping d'ambiance pour les jeux de plateau",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "hn": "https://news.ycombinator.com/item?id=50867196",
+      "points": 300,
+      "comments": 59,
+      "summary": "Un projet open source sur GitHub utilise un vidéoprojecteur pour projeter effets et ambiances directement sur la table de jeu de plateau ou de jeu de rôle. L'accueil est enthousiaste sur la forme, plus réservé sur le fond : des maîtres de jeu redoutent que cette surenchère d'assets et d'effets spéciaux alourdisse encore la préparation des parties et tue le « théâtre de l'esprit ». D'autres demandent pourquoi ne pas simplement encastrer un grand téléviseur dans la table, relançant un débat classique du jeu de rôle augmenté."
+    },
+    {
+      "title": "Ask HN : quels sont vos livres de niche préférés ?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "hn": "https://news.ycombinator.com/item?id=50865757",
+      "points": 290,
+      "comments": 360,
+      "summary": "Un fil Ask HN récolte des centaines de recommandations de livres pointus et méconnus, avec pour seul critère d'être « négligé et extrêmement intéressant ». Parmi les favoris : « Salt » de Mark Kurlansky, « Longitude » de Dava Sobel, « A Pattern Language » de Christopher Alexander, « On Food and Cooking » de Harold McGee, jusqu'à « The Physics of Blown Sand and Desert Dunes », traité de physique des dunes écrit par un vétéran des opérations désertiques de la Seconde Guerre mondiale. Une mine pour les listes de lecture de fin d'année."
+    },
+    {
+      "title": "Où nous vivons, et où nous ne vivons pas",
+      "url": "https://wherewelive.bogachev.fr/",
+      "hn": "https://news.ycombinator.com/item?id=50866224",
+      "points": 169,
+      "comments": 66,
+      "summary": "Une visualisation interactive montre la répartition réelle de la population mondiale, avec une fonction de comparaison à la capitale et des exemples frappants, comme le contraste entre l'Islande quasi vide et la Corée du Sud ultra-dense, ou la densité de Mira Road près de Bombay. Les commentateurs saluent l'exécution, signalent quelques accrocs (l'infobulle qui refuse d'apparaître sur l'Islande ou le Groenland) et en tirent des lectures politiques, par exemple sur les États américains presque vides qui pèsent autant au Sénat que les plus peuplés."
+    }
+  ]
+}
