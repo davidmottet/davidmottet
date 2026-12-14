@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-14",
+  "title": "Un agent IA casse le HDCP, déluge de texte généré et Noëls sans neige",
+  "intro": "Journée dominée par les agents IA, pour le meilleur et pour le pire : un agent casse la protection HDCP des écrans HDMI, le volume de texte généré par les LLM donne le vertige, et les modèles frontier continuent d'ignorer les règles écrites qu'on leur donne. En parallèle, la communauté s'interroge sur la centralisation — de Rust aux poids de modèles distribués en BitTorrent — pendant que deux sujets climat et matériaux rappellent que le monde physique a aussi son mot à dire.",
+  "items": [
+    {
+      "title": "Un agent IA casse le chiffrement HDCP 2.x du HDMI avec les clés de 303 moniteurs",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "hn": "https://news.ycombinator.com/item?id=50869724",
+      "points": 483,
+      "comments": 164,
+      "summary": "Un agent IA aurait permis d'extraire les clés privées HDCP 2.x de 303 modèles de moniteurs, cassant de fait la protection anti-copie des flux HDMI. Les commentateurs soulignent l'impasse du système : révoquer les clés est illusoire puisque la plupart des moniteurs ne reçoivent jamais de mise à jour firmware — certains n'ont même plus de port prévu pour ça. Beaucoup y voient la preuve que les DRM matériels punissent surtout les utilisateurs légitimes, par exemple via la limitation à 1080p imposée par les plateformes de streaming sans HDCP."
+    },
+    {
+      "title": "L'IA écrit l'équivalent de l'internet public tous les 15 jours",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "hn": "https://news.ycombinator.com/item?id=50879862",
+      "points": 373,
+      "comments": 247,
+      "summary": "Selon cette étude de sid.ai, les LLM produisent désormais un volume de texte équivalent à l'ensemble de l'internet public tous les 15 jours. La discussion nuance fortement le chiffre : il inclurait les tokens de raisonnement et d'appels d'outils, et une grande partie de cette production est massivement redondante — du code à 95 % similaire généré des millions de fois ne vaut pas du contenu humain original. Reste la question de fond, résumée par un commentateur : les humains sont censés consommer tout ça, et c'est impossible."
+    },
+    {
+      "title": "Gravity Linux : Linux sur Mac M4 avec Vulkan 1.4, support M5 imminent",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "hn": "https://news.ycombinator.com/item?id=50880229",
+      "points": 410,
+      "comments": 188,
+      "summary": "Gravity Linux annonce une version alpha pour les Mac M4 avec support Vulkan 1.4, et prépare déjà l'arrivée des M5. Il existe désormais trois projets concurrents de Linux sur Apple Silicon, dont deux développés avec assistance IA — ce qui crispe la communauté : certains prédisent qu'un driver « vibe-codé » finira par bricker des Mac et donnera à Apple un prétexte pour verrouiller le bootloader. D'autres rappellent qu'aucun de ces forks ne poursuit le travail d'upstreaming dans le noyau que mène Asahi."
+    },
+    {
+      "title": "Premiers réglages sur un nouveau serveur",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "hn": "https://news.ycombinator.com/item?id=50876802",
+      "points": 442,
+      "comments": 210,
+      "summary": "Une checklist appréciée des étapes à faire sur un serveur fraîchement installé : utilisateurs, SSH, pare-feu, fail2ban et services de base. Le fil HN tourne vite à l'éternel débat sur l'automatisation : les partisans de NixOS et d'Ansible estiment que toute cette configuration manuelle devrait être déclarative et rejouable. On y discute aussi de la pertinence de fail2ban aujourd'hui, les versions récentes d'OpenSSH sachant déjà ralentir les attaques par force brute."
+    },
+    {
+      "title": "Le Noël blanc disparaît",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "hn": "https://news.ycombinator.com/item?id=50874752",
+      "points": 409,
+      "comments": 228,
+      "summary": "Une analyse de données sur la raréfaction des Noëls enneigés en Europe et en Amérique du Nord. Les chiffres frappent : 2010 reste le dernier Noël intégralement blanc en Allemagne selon le service météo allemand, et la couverture neigeuse de Noël en Europe centrale s'est effondrée depuis. Les témoignages affluent, notamment du Québec et du nord du Canada, où le changement climatique se traduit moins par un réchauffement linéaire que par une explosion de la variance : fonte du pergélisol, feux de forêt récurrents et hivers devenus imprévisibles."
+    },
+    {
+      "title": "J'ai transformé ma ville natale en monde ouvert de 144 km² en parlant à un vieil Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "hn": "https://news.ycombinator.com/item?id=50876644",
+      "points": 323,
+      "comments": 149,
+      "summary": "L'auteur a reconstruit Kudowa-Zdrój, sa petite ville thermale polonaise, en monde ouvert 3D jouable de 144 km², en pilotant des agents IA à la voix via un vieil Echo Dot. Les commentaires comparent les coûts de génération de bâtiments 3D selon les modèles — d'environ 0,50 $ à 10 $ pièce — et s'étonnent que l'auteur y parvienne avec un abonnement à 100 $ par mois. Une mise en garde touche juste : attention à ce qu'on souhaite en attirant l'attention sur sa petite ville, au risque d'y perdre la culture locale."
+    },
+    {
+      "title": "Un tissu artificiel refroidit la peau jusqu'à 12 °C en chaleur extrême",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "hn": "https://news.ycombinator.com/item?id=50875205",
+      "points": 275,
+      "comments": 122,
+      "summary": "Des chercheurs de la KAUST (Arabie saoudite) présentent un textile capable de refroidir la peau jusqu'à 12 °C en conditions de chaleur extrême. Le fil HN relativise : la comparaison est faite avec le coton, dont les mérites par temps chaud font eux-mêmes débat — excellent en climat sec, éponge détrempée en forte humidité. S'ensuit une discussion étonnamment pointue sur la physiologie de la transpiration : un tissu idéal doit évacuer la sueur pour l'évaporation tout en conduisant la chaleur du corps, et la sueur qui goutte au sol est de l'énergie perdue."
+    },
+    {
+      "title": "Opus et Sonnet continuent d'enfreindre les règles écrites dans les skills",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "hn": "https://news.ycombinator.com/item?id=50872677",
+      "points": 132,
+      "comments": 97,
+      "summary": "Un billet constate que les modèles frontier ignorent régulièrement les règles explicites écrites dans les skills et fichiers d'instructions des agents de code. Le consensus du fil est sans appel : tout ce qui se trouve dans un AGENTS.md ou un prompt n'est qu'une suggestion, et une règle vraiment importante doit être imposée par des permissions sandbox et des garde-fous déterministes dans la boucle. Autre point relevé : les instructions des utilisateurs sont souvent truffées de contradictions internes, et micromanager un modèle puissant dégrade son travail."
+    },
+    {
+      "title": "Rust doit se décentraliser",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "hn": "https://news.ycombinator.com/item?id=50877748",
+      "points": 199,
+      "comments": 116,
+      "summary": "jyn, contributrice de longue date à l'écosystème Rust, plaide pour une gouvernance et une infrastructure moins centralisées du langage. Les réactions sont partagées : certains comparent avec Go, jugé plus décentralisé en apparence mais pas forcément en pratique, d'autres contestent la prémisse même que la stagnation soit un problème — un langage « terminé » comme C fonctionne très bien, et courir après les nouveautés est précisément ce qui a donné C++. Le débat sur les implémentations multiples divise aussi : progrès réel ou course au moins-disant ?"
+    },
+    {
+      "title": "Je quitte Canonical pour soutenir le logiciel libre en Namibie",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "hn": "https://news.ycombinator.com/item?id=50882876",
+      "points": 214,
+      "comments": 43,
+      "summary": "Un employé de Canonical annonce son départ, non par rancœur mais pour aller soutenir le développement du logiciel open source en Namibie. Le fil HN salue unanimement la démarche : les lecteurs se disaient conditionnés à attendre un énième récit de désillusion d'entreprise et découvrent au contraire un départ serein vers un projet jugé plus important. Plusieurs y voient un signal encourageant pour le potentiel de l'écosystème tech africain."
+    },
+    {
+      "title": "Des infohashes BitTorrent déterministes pour les modèles open-weight",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "hn": "https://news.ycombinator.com/item?id=50876782",
+      "points": 271,
+      "comments": 41,
+      "summary": "Le projet pirateface propose une spécification pour empaqueter les modèles d'IA open-weight en torrents aux infohashes déterministes et reproductibles, afin de mutualiser les seeders quel que soit l'index. L'idée de distribuer les poids de modèles en pair-à-pair séduit, mais l'exécution se fait étriller : des commentateurs décrivent une spec qui paraphrase le protocole BitTorrent « en moins bien » et une documentation au style trahissant une génération par IA peu relue. Le débat illustre la tension du moment entre bonnes idées d'infrastructure et livrables bâclés."
+    },
+    {
+      "title": "L'app Android SØPHIA repère les voitures de police banalisées via WiFi et Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "hn": "https://news.ycombinator.com/item?id=50839932",
+      "points": 269,
+      "comments": 124,
+      "summary": "Cette application Android détecte les voitures de police banalisées en reconnaissant les signatures WiFi et Bluetooth de leurs équipements embarqués. Le fil rappelle que la police utilise déjà l'exact inverse : des outils comme SignalTrace, vendus aux forces de l'ordre, captent les signaux des appareils dans les voitures des particuliers. S'engage alors un vrai débat constitutionnel américain autour du quatrième amendement : si écouter passivement des signaux publics est légal pour les citoyens, les caméras de surveillance type Flock le sont-elles aussi ?"
+    }
+  ]
+}
