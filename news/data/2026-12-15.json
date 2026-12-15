@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-15",
+  "title": "DeepSeek frappe encore, OpenAI fait parler les ordinateurs et Bercy se fait pirater",
+  "intro": "Journée écrasée par l'IA : DeepSeek publie une nouvelle itération de son modèle Flash en poids ouverts qui domine la page d'accueil, OpenAI dévoile Skydive, un agent de bureau piloté à la voix, et Google répond avec Gemini Agent — pendant qu'un Ask HN sur l'anxiété face à l'IA récolte près de 700 commentaires. Côté infrastructure et sécurité, la panne de HCP Terraform entre dans sa cinquième journée, et la France annonce un accès illégitime au système d'information de la Direction générale du Trésor.",
+  "items": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 : nouvelle itération en poids ouverts",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "hn": "https://news.ycombinator.com/item?id=50889013",
+      "points": 1965,
+      "comments": 841,
+      "summary": "DeepSeek publie une mise à jour datée (1214) de son modèle V4.1-Flash, avec les poids disponibles sur Hugging Face et des graphiques de comparaison qui le placent tout près des modèles frontière pour une fraction du coût. Les commentateurs racontent avoir déjà largement basculé dessus via OpenRouter depuis l'itération 1017 d'octobre, pour un rapport qualité-prix jugé imbattable. Le fil dérive vite vers le fond du débat : des modèles ouverts « suffisamment bons » qu'on ne peut plus retirer du marché, la pression concurrentielle sur les acteurs fermés comme Anthropic, et la souveraineté qu'offre un modèle exécutable sur sa propre infrastructure."
+    },
+    {
+      "title": "Skydive : l'agent vocal d'OpenAI qui pilote votre ordinateur",
+      "url": "https://openai.com/index/meet-skydive/",
+      "hn": "https://news.ycombinator.com/item?id=50895017",
+      "points": 1177,
+      "comments": 1057,
+      "summary": "OpenAI présente Skydive, un agent qui exécute du vrai travail de bureau en continu pendant qu'on lui parle, avec une vitesse qui impressionne même les sceptiques — certains soupçonnent des modèles de décision spécialisés sous le capot. La démo « un type qui travaille en parlant à son écran » est copieusement moquée, comparée à la série Silicon Valley, et les usages réels questionnés face au confort du clavier. Surtout, la tarification à l'usage fait grincer : les commentateurs calculent environ 20 $ l'heure d'utilisation, et notent qu'à 500 $ par mois pour quelques dizaines d'heures par semaine, on se rapproche du coût d'un salarié."
+    },
+    {
+      "title": "Gemini Agent : Google lance son assistant proactif, sans l'Europe",
+      "url": "https://gemini.google/overview/agent/",
+      "hn": "https://news.ycombinator.com/item?id=50893169",
+      "points": 455,
+      "comments": 228,
+      "summary": "Google dévoile Gemini Agent, un assistant qui agit de lui-même : des utilisateurs racontent qu'il leur envoie spontanément des messages pertinents — nouvelles boutiques dans le quartier, choses oubliées — en se montrant « effroyablement bon » pour cerner ce qui les intéresse. Le lancement exclut l'Union européenne : le lien redirige les Européens vers la page d'accueil classique de Gemini, ce qui alimente le fil. Entre enthousiasme pour cet agent « pour les masses » et refus net (« je ne touche pas à ça, même avec une perche »), la discussion illustre le malaise sur la quantité de données personnelles qu'un tel agent suppose."
+    },
+    {
+      "title": "Accès illégitime au système d'information de la Direction générale du Trésor",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "hn": "https://news.ycombinator.com/item?id=50897197",
+      "points": 155,
+      "comments": 39,
+      "summary": "Bercy annonce par communiqué un accès non autorisé au système d'information de la Direction générale du Trésor. Les commentateurs spéculent sur la cible réelle : plusieurs parient sur les données d'identification des détenteurs de cryptomonnaies, la France ayant connu une série d'enlèvements et de braquages violents visant des investisseurs crypto — d'où le sarcasme « KYC = Kill Your Customer ». D'autres pointent, sans confirmation officielle, la dépendance des administrations européennes aux logiciels Microsoft comme facteur de risque récurrent."
+    },
+    {
+      "title": "HCP Terraform toujours en panne après le week-end : cinq jours d'affilée",
+      "url": "https://status.hashicorp.com",
+      "hn": "https://news.ycombinator.com/item?id=50889233",
+      "points": 588,
+      "comments": 357,
+      "summary": "La panne de HCP Terraform (ex-Terraform Cloud), entamée la semaine dernière après la compromission de la chaîne CI de HashiCorp, a franchi lundi le cap des cinq jours consécutifs d'indisponibilité. Les clients décrivent une situation kafkaïenne : certains ne peuvent même pas migrer ailleurs car leurs configurations et leur état Terraform sont enfermés dans la plateforme inaccessible. Le fil est un procès en règle de l'acquisition par IBM — « HashiCorp est effectivement mort » — et beaucoup jugent qu'une interruption pareille est existentielle pour une entreprise d'infrastructure, signe probable d'une compromission bien plus grave qu'annoncé."
+    },
+    {
+      "title": "Ask HN : comment gérez-vous l'anxiété liée à l'IA ?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "hn": "https://news.ycombinator.com/item?id=50890747",
+      "points": 581,
+      "comments": 679,
+      "summary": "Un développeur épuisé par deux ans d'oscillation entre « le battage est en partie fabriqué » et « une apocalypse de l'emploi arrive » demande comment les autres tiennent le coup, et près de 700 réponses affluent. Les conseils vont du pragmatique (agir sur ce qu'on contrôle, se méfier du battage médiatique conçu pour capter l'attention, thérapie cognitive) au politique (contacter ses élus, se syndiquer, militer) en passant par l'humour noir (« du whisky »). Le clivage du fil : ceux pour qui un monde sans travail contraint serait une libération, contre ceux qui rappellent que la question est de savoir qui possédera les modèles et l'infrastructure."
+    },
+    {
+      "title": "Google Antigravity CLI : 287 Go écrits en 3 h 30 pour un journal de 25 Mo",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "hn": "https://news.ycombinator.com/item?id=50888073",
+      "points": 518,
+      "comments": 213,
+      "summary": "Un ticket GitHub documente que le CLI Antigravity de Google a écrit 287 Go sur disque en environ 3 h 30 pour maintenir un simple journal de tâche de fond de 25 Mo — de quoi user prématurément un SSD. Les commentateurs y voient le symptôme d'outils « vibe-codés » expédiés sans profilage ni tests sérieux, et notent que Google n'est pas seul : un ticket similaire sur Codex d'OpenAI chiffrait déjà l'usure SSD induite. L'ironie d'un outil d'IA défaillant que personne ne corrige automatiquement avec de l'IA n'échappe à personne."
+    },
+    {
+      "title": "Arm autorise officiellement le site communautaire de documentation à continuer",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "hn": "https://news.ycombinator.com/item?id=50894458",
+      "points": 739,
+      "comments": 86,
+      "summary": "Épilogue heureux d'une affaire qui avait indigné HN le mois dernier : Arm, qui avait envoyé une demande de retrait au site communautaire de documentation de son jeu d'instructions, accorde finalement la permission explicite de le maintenir en ligne. L'auteur raconte dans le fil que quelqu'un chez Arm l'a contacté, que des appels ont suivi et que le service juridique a réglé les détails, la page affichant désormais les mentions de copyright convenues. Les commentateurs saluent une solution gagnant-gagnant tout en espérant qu'Arm s'interroge sur les raisons qui poussent tant de développeurs à préférer ce site à la documentation officielle."
+    },
+    {
+      "title": "Une entreprise américaine de cybersécurité a fourni du code au logiciel espion Predator",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "hn": "https://news.ycombinator.com/item?id=50893491",
+      "points": 228,
+      "comments": 25,
+      "summary": "Une enquête de Lighthouse Reports révèle que Kryptos Logic, société américaine de cybersécurité, a fourni du code d'exploitation qui a alimenté le logiciel espion Predator d'Intellexa, avec un rapport technique d'Amnesty International à l'appui. L'enquête note aussi qu'un groupe d'investissement américain a pris le contrôle du groupe israélien NSO, pourtant sur liste noire du Commerce américain depuis 2021, en installant David Friedman, ex-ambassadeur de Trump en Israël, à sa tête. Les commentateurs s'interrogent sur le flou juridique du commerce des zero-days aux États-Unis et craignent que la démocratisation des modèles d'IA offensifs ne mette « des bazookas entre les mains des script kiddies »."
+    },
+    {
+      "title": "Les MacBook sentent ce que vous tapez : lire les frappes via le capteur de mouvement",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "hn": "https://news.ycombinator.com/item?id=50896804",
+      "points": 227,
+      "comments": 75,
+      "summary": "Le projet keytremor démontre, à partir d'un article de recherche publié sur arXiv, qu'on peut reconstituer des frappes clavier sur MacBook en exploitant le capteur de mouvement intégré, accessible sans permission particulière. Les commentateurs rappellent que les attaques acoustiques par micro font encore mieux depuis des années, et qu'on peut probablement passer à une approche non supervisée si l'on connaît la langue de la victime — l'un d'eux raconte avoir obtenu de bons résultats sur un vocabulaire restreint en modélisant les distances entre doigts et les temps de frappe. Entre fascination technique et lassitude, le fil résume : « je veux de la tech futuriste cool, pas de la tech futuriste flippante »."
+    },
+    {
+      "title": "GPT-6.3 Astra, une bête en création vidéo et modélisation 3D selon Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "hn": "https://news.ycombinator.com/item?id=50899404",
+      "points": 265,
+      "comments": 126,
+      "summary": "Simon Willison continue d'explorer GPT-6.3 Astra et le trouve redoutable en vidéo et en 3D : pour une vidéo de 30 secondes, le modèle a généré six images puis écrit un moteur d'animation C++ sur mesure. Ce réflexe fascine les commentateurs : le code étant devenu jetable et quasi gratuit, il devient la solution à tout, même quand c'est absurde. Certains notent qu'Astra est le premier modèle qui semble préférer le C++, et spéculent qu'OpenAI aurait obtenu d'énormes bases de code de studios de jeux vidéo pour l'entraînement — pendant qu'un fil parallèle rappelle qu'Astra talonne Claude Fable 5.2 pour un coût par tâche environ quatre fois moindre."
+    },
+    {
+      "title": "No home : le ras-le-bol de devoir se méfier de son propre ordinateur",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "hn": "https://news.ycombinator.com/item?id=50894248",
+      "points": 364,
+      "comments": 127,
+      "summary": "Ethan Marcotte, figure du web design, raconte la « triangulation permanente » qu'exige l'informatique moderne : lire les CGU, deviner où partent ses données, désactiver des IA qu'on lui impose, se demander si une app écoute vraiment son micro. Les commentaires débordent du même épuisement : vols de focus intempestifs, bannières de consentement, popups et chatbots qui ensevelissent le contenu. Le point le plus débattu : l'auteur a illustré son propos avec une maquette plutôt que la vraie boîte de dialogue incriminée — délicatesse pour les uns, occasion manquée de « name and shame » pour les autres, sans quoi rien ne change."
+    }
+  ]
+}
