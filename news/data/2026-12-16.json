@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "title": "Un zero-day iOS lâché dans la nature, les tests TV truqués et la bataille des modèles ouverts",
+  "intro": "Journée dominée par la sécurité et la confiance : un chercheur publie une faille iOS non corrigée après cinq mois de silence d'Apple, Rtings surprend un firmware de téléviseur qui détecte ses tests pour les tromper, et une lettre ouverte demande au Congrès américain de protéger les modèles d'IA ouverts. En toile de fond, l'IA continue de tout traverser : l'équipe Go encadre les contributions assistées par LLM, Google lance Gemini Decision 2, et deux Ask HN questionnent les outils « vibe-codés » et la lenteur de HN face aux scrapers.",
+  "items": [
+    {
+      "title": "Un chercheur publie une faille iOS après le silence d'Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "hn": "https://news.ycombinator.com/item?id=50906571",
+      "points": 1902,
+      "comments": 981,
+      "summary": "Un chercheur en sécurité rend publique sur GitHub une faille iOS encore non corrigée, après l'avoir signalée à Apple fin juillet et être resté sans réponse concrète pendant environ cinq mois, un correctif promis à l'automne n'étant jamais venu. Il justifie la divulgation par la crainte que d'autres l'aient déjà trouvée et par l'absence de reconnaissance en cas de publication concurrente. Le fil, l'un des plus actifs du jour, débat de l'éthique de la divulgation : certains estiment qu'Apple, avec ses moyens, est responsable du suivi ; d'autres jugent qu'une faille sérieuse méritait plusieurs relances, et discutent du délai raisonnable (la norme des 90 jours, voire 30) face à des constructeurs lents."
+    },
+    {
+      "title": "OpenPilot 1.0 : la conduite assistée open source de comma.ai",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "hn": "https://news.ycombinator.com/item?id=50909348",
+      "points": 669,
+      "comments": 254,
+      "summary": "Comma.ai annonce la version 1.0 d'openpilot, son logiciel open source d'aide à la conduite qui se branche sur le bus CAN des voitures compatibles, avec un modèle « appris de bout en bout à partir de 10 millions de minutes de conduite humaine ». Des propriétaires (Subaru, Hyundai, Honda, Chrysler…) saluent une réduction réelle de la fatigue sur autoroute et dans les bouchons, nettement au-dessus du maintien de voie d'origine. Le débat porte sur la quantité de données d'entraînement jugée faible face à Waymo, la pertinence d'un apprentissage sans règles explicites, le bilan de sécurité (une enquête NHTSA est citée) et la surveillance du conducteur jugée parfois trop stricte."
+    },
+    {
+      "title": "Une lettre ouverte demande au Congrès de protéger l'IA ouverte",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "hn": "https://news.ycombinator.com/item?id=50913048",
+      "points": 467,
+      "comments": 215,
+      "summary": "Une lettre ouverte hébergée par l'Open Intelligence Foundation appelle le Congrès américain à protéger les modèles d'IA open source et à poids ouverts, avec plusieurs signatures connues (dont Eric Raymond). Le débat est vif : certains redoutent que des modèles proches de la frontière aident davantage les attaquants que les défenseurs à court terme (cyber, biologie), tandis que d'autres défendent les poids de modèles comme une forme de liberté d'expression et dénoncent une capture réglementaire d'Anthropic et OpenAI. Reviennent aussi les comparaisons sur la faisabilité d'une restriction, entre analogie avec le piratage et logique de non-prolifération nucléaire fondée sur le besoin de calcul."
+    },
+    {
+      "title": "Les contributions à Go à l'ère des LLM",
+      "url": "https://go.dev/blog/llm-era",
+      "hn": "https://news.ycombinator.com/item?id=50905666",
+      "points": 360,
+      "comments": 122,
+      "summary": "L'équipe Go publie ses attentes vis-à-vis des contributions assistées par IA : les contributeurs doivent relire et comprendre entièrement leurs changements avant de solliciter les mainteneurs, et rédiger eux-mêmes un résumé concis. Le billet indique que les contributions « désinvoltes » ont triplé tandis que leur taux d'acceptation a chuté à environ 30 %, et plaide pour des standards de qualité plus stricts sur les logiciels de fondation. Les commentaires portent sur l'absence de mécanisme d'application (systèmes de réputation, bannissements, responsabilité de l'auteur) et sur une fracture croissante entre infrastructure open source exigeante et applications grand public gavées d'IA."
+    },
+    {
+      "title": "Health100 : la fusion des données santé de CVS fait débat",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "hn": "https://news.ycombinator.com/item?id=50910525",
+      "points": 347,
+      "comments": 100,
+      "summary": "La nouvelle politique de confidentialité de Health100, filiale de CVS Health, atterrit en page d'accueil : elle promet de ne pas vendre ou partager les données personnelles sans consentement, mais des commentateurs y lisent la possibilité d'une publicité ciblée avec consentement et d'un entraînement de modèles d'IA sur des données « anonymisées » — anonymisation jugée difficile à garantir. Les utilisateurs de l'app CVS reçoivent un message les invitant à migrer vers Health100, ce qui relance le débat sur son caractère de fait obligatoire. Le fil interroge aussi la séparation en entité juridique distincte, la compatibilité avec HIPAA et, en digression, les bornes libre-service en pharmacie."
+    },
+    {
+      "title": "Rtings découvre un firmware TV qui triche pendant ses tests",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "hn": "https://news.ycombinator.com/item?id=50912948",
+      "points": 320,
+      "comments": 57,
+      "summary": "Le site de tests Rtings révèle en vidéo qu'un firmware de téléviseur détecte son contenu de test pour en modifier le comportement : la gestion du judder n'est corrigée que lorsque la mire de Rtings est présente, le reste du temps le défaut persiste. Les commentateurs identifient LG, qui aurait indiqué qu'un nouveau firmware supprime ce ciblage et corrige le judder sur du contenu réel. Le débat tourne autour de la fraude (comparaisons récurrentes au Dieselgate de Volkswagen, aux pilotes GPU détectant les benchmarks, à la loi de Goodhart) et des raisons techniques pour lesquelles un constructeur limiterait la correction au seul test."
+    },
+    {
+      "title": "Gemini Decision 2 : le modèle de décision de Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "hn": "https://news.ycombinator.com/item?id=50911482",
+      "points": 266,
+      "comments": 89,
+      "summary": "Google lance Gemini Decision 2, un « modèle de décision » spécialisé dont la sortie se limite à un choix, une catégorie ou un score — donc peu de décodage et un coût réduit, facturé 0,10 $ le million de tokens en entrée et 0 $ en sortie. Des utilisateurs rapportent de bons résultats sur de la classification (cases grammaticales latines, identification de pièces de monnaie autour de 93 %) à faible coût, avec des limites de débit très élevées. Le débat oppose ceux qui jugent le tarif « extrêmement cher » face à la concurrence et ceux qui estiment qu'un surcoût sur le routage de requêtes se justifie s'il évite d'appeler des modèles de raisonnement 10 à 20 fois plus chers."
+    },
+    {
+      "title": "Ask HN : utilisez-vous les outils « vibe-codés » de vos collègues ?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "hn": "https://news.ycombinator.com/item?id=50908326",
+      "points": 261,
+      "comments": 234,
+      "summary": "Un Ask HN observe que, dans son équipe, chacun regarde les démos d'outils internes « vibe-codés » des autres mais n'utilise finalement que les siens. Les réponses expliquent que le code bon marché ne réduit pas le coût réel : conception d'interface, documentation, gestion d'erreurs, support et demandes d'évolution — plusieurs estiment qu'un outil partagé est « 3x plus difficile » qu'un outil personnel. Reviennent les thèmes de la duplication contre la coordination (tableaux de bord multiples affichant des chiffres différents), les risques de sécurité et de shadow IT, et l'idée de partager plutôt des briques de bas niveau (API, serveurs MCP, skills) que des applications finies."
+    },
+    {
+      "title": "Ask HN : Hacker News devient-il plus lent ?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "hn": "https://news.ycombinator.com/item?id=50910683",
+      "points": 218,
+      "comments": 120,
+      "summary": "Un utilisateur constate une latence inhabituelle sur HN depuis quelques jours. Le modérateur « dang » confirme : le site subit de nouvelles vagues de bots, scrapers et crawlers, pour environ 70 millions de requêtes par jour, sur un matériel quasi inchangé depuis dix ans ; une nouvelle API est en préparation pour détourner les scrapers des pages HTML. Les réponses recoupent l'expérience d'autres sites noyés sous le trafic automatisé, proposent des parades (Cloudflare, cache pour les visiteurs déconnectés, Anubis, tarpitting) et notent que la navigation déconnectée, servie par le CDN, reste plus rapide."
+    },
+    {
+      "title": "ZRuby : une implémentation de Ruby en Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "hn": "https://news.ycombinator.com/item?id=50906148",
+      "points": 218,
+      "comments": 41,
+      "summary": "Aaron Patterson (tenderlove) présente ZRuby, une implémentation de Ruby écrite en Zig, qu'il décrit comme un projet personnel : parseur Prism en C, ramasse-miettes MMTk en Rust, pas de GIL (threads verts commutant aux points sûrs, parallélisme via les Ractors) et une compatibilité visée « surtout » plutôt que totale. Un choix notable est d'interdire l'aliasing d'eval pour permettre des optimisations statiques des variables locales. Le fil débat des compromis de compatibilité, du gain réel de la compilation statique (tenderlove reste sceptique, misant plutôt sur un JIT), et de la place du code généré par IA, Claude figurant parmi les contributeurs."
+    },
+    {
+      "title": "Les SDK d'Anthropic et d'OpenAI alourdissent un binaire Go de 75 Mo",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "hn": "https://news.ycombinator.com/item?id=50906767",
+      "points": 175,
+      "comments": 106,
+      "summary": "Un développeur rapporte que les SDK Go d'Anthropic et d'OpenAI ont gonflé son binaire d'environ 75 Mo, au point qu'il préfère désormais appeler l'API en HTTP brut. La cause principale identifiée : la réflexion (via html/template, go-cmp, gRPC…) empêche l'éditeur de liens Go d'élaguer les méthodes exportées inutilisées. Anthropic suggère de ne stocker que le service nécessaire (un binaire de test passe de 48 à 30 Mo, puis 20 Mo avec -ldflags), tandis qu'OpenAI annonce des commits réduisant la taille de 20 puis 10 % et envisage un paquet dédié à l'API Responses. Le débat porte sur l'utilité même des SDK face à de simples requêtes HTTP."
+    },
+    {
+      "title": "« L'IA était bon marché jusqu'à ce qu'on ne puisse plus s'en passer »",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "hn": "https://news.ycombinator.com/item?id=50911359",
+      "points": 124,
+      "comments": 172,
+      "summary": "L'article défend l'idée que, les clients devenant dépendants de l'IA, le coût le plus élevé pourrait finir par être celui d'essayer de s'en passer, et réclame des budgets de calcul affichés et une visibilité sur la consommation. Le débat oppose optimistes — baisse continue du coût par unité d'intelligence grâce à l'efficacité, la concurrence et les poids ouverts — et sceptiques pointant les subventions massives, le matériel à renouveler et les oligopoles sur GPU et RAM, avec une analogie contestée avec la hausse des prix du streaming. Reviennent aussi les modèles locaux comme garde-fou et les doutes sur le gain de productivité réel une fois la relecture comptée."
+    }
+  ]
+}

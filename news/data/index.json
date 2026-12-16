@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-16",
+      "title": "Un zero-day iOS lâché dans la nature, les tests TV truqués et la bataille des modèles ouverts",
+      "count": 12
+    },
+    {
       "date": "2026-12-15",
       "title": "DeepSeek frappe encore, OpenAI fait parler les ordinateurs et Bercy se fait pirater",
       "count": 12
