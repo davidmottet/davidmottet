@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "title": "Anna's Archive s'éteint, l'IA attaque et défend, et le ras-le-bol du texte généré monte d'un cran",
+  "intro": "Journée lourde sur Hacker News : Anna's Archive annonce sa fin probable après une action coercitive, pendant que le Canada adopte une loi de surveillance qui fait fuir les entreprises. Côté IA, Google dégaine un modèle frontière de cyberdéfense au moment même où l'assureur Allstate dit subir des attaques quasi continues menées par des outils d'IA. Et la communauté exprime une fatigue croissante face aux pavés de texte générés par IA qu'on lui demande de vérifier.",
+  "items": [
+    {
+      "title": "La fin d'Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "hn": "https://news.ycombinator.com/item?id=50924202",
+      "points": 2578,
+      "comments": 634,
+      "summary": "La plus grande bibliothèque de l'ombre annonce être verrouillée hors de ses serveurs « à la suite de ce qui semble être une action coercitive » et juge que c'est probablement la fin de ses opérations ; l'équipe serait saine et sauve et les données en grande partie sauvegardées par des volontaires et quelques entreprises. L'annonce arrive après des mois de pression judiciaire (jugements, saisies de domaines en série). Les commentaires oscillent entre deuil, reproches sur l'ajout « imprudent » du catalogue Spotify qui aurait aggravé la riposte, et regrets que le projet n'ait pas été conçu de façon plus décentralisée."
+    },
+    {
+      "title": "« Je ne veux pas de ta fichue sortie Claude »",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "hn": "https://news.ycombinator.com/item?id=50927814",
+      "points": 1163,
+      "comments": 528,
+      "summary": "Un coup de gueule devenu viral : l'auteur dit crouler sous les murs de texte générés par Claude que des collègues lui envoient avec un simple « est-ce que ça a du sens ? », lui déléguant de fait la vérification de pages entières qu'ils n'ont pas comprises eux-mêmes. Les commentaires parlent d'« asymétrie d'effort » — pourquoi lire ce que personne n'a pris la peine d'écrire — et appellent à une étiquette sociale du contenu généré. Un fil qui prolonge le malaise grandissant autour du « workslop » dans les équipes."
+    },
+    {
+      "title": "Own Your Phone : campagne pour reprendre le contrôle de nos téléphones",
+      "url": "https://www.ownyourphone.org/",
+      "hn": "https://news.ycombinator.com/item?id=50925154",
+      "points": 817,
+      "comments": 247,
+      "summary": "Une campagne réclame par la régulation le droit de vraiment posséder son téléphone : bootloaders déverrouillables, OS alternatifs, et interdiction des attestations matérielles fermées comme Play Integrity. Le point chaud des commentaires : ces attestations deviennent obligatoires pour la vie courante (banque, transports, identité numérique), excluant même GrapheneOS qui préserve pourtant le démarrage vérifié. En face, certains défendent l'attestation comme protection indispensable contre la fraude et demandent par quoi la remplacer."
+    },
+    {
+      "title": "Le Canada adopte la loi C-22, jugée destructrice de la vie privée — des entreprises partent",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "hn": "https://news.ycombinator.com/item?id=50927980",
+      "points": 689,
+      "comments": 276,
+      "summary": "Selon la Canadian Civil Liberties Association, la loi permet d'ordonner en secret, sans autorisation judiciaire, à tout service numérique d'intégrer des capacités de surveillance et de conserver jusqu'à six mois la localisation, les contacts et l'usage des applications de chacun. Le fournisseur VPN Windscribe refuse de se conformer et quitte le pays ; le texte a été adopté malgré l'opposition de tous les partis d'opposition. Les commentaires, où gauche et droite se rejoignent pour une fois, attendent un recours devant la Cour suprême et s'inquiètent pour Apple, Meta ou Tailscale."
+    },
+    {
+      "title": "Gemini Titanium : le modèle frontière de Google dédié à la cyberdéfense",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "hn": "https://news.ycombinator.com/item?id=50921547",
+      "points": 662,
+      "comments": 308,
+      "summary": "Google annonce un modèle frontière spécialisé en cyberdéfense, qu'il dit vouloir ouvrir « progressivement et prudemment » à des défenseurs de confiance. Les commentaires relèvent un score de 63,5 % sur ExploitBench PLUS à partir de bugs Chrome connus et plus d'une centaine de zero-days issus du triage. Le débat porte surtout sur l'accès verrouillé : qui sont ces « partenaires de confiance », et faut-il des modèles ouverts comme autodéfense face aux organisations qui disposeront de ces capacités ?"
+    },
+    {
+      "title": "Allstate dit être attaqué presque en continu par des outils d'IA",
+      "url": "https://www.allstate.com/serviceupdate",
+      "hn": "https://news.ycombinator.com/item?id=50921788",
+      "points": 450,
+      "comments": 343,
+      "summary": "L'assureur américain publie un avis de service inhabituel de franchise : ses systèmes subissent des attaques quasi continues menées par des outils d'IA. Il annonce annuler les frais de retard, réactiver les polices expirées pendant les perturbations et dédommager les clients affectés, tout en promettant de plaider pour une régulation « appropriée » de l'IA. Les commentaires saluent une transparence rare là où d'autres parlent de « mise à niveau des systèmes », mais raillent l'appel à la régulation et rappellent que les défenseurs ont accès aux mêmes outils."
+    },
+    {
+      "title": "Opensky : une alternative open source à OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "hn": "https://news.ycombinator.com/item?id=50920909",
+      "points": 460,
+      "comments": 120,
+      "summary": "Un projet open source se pose en alternative à Skydive, l'agent de contrôle d'ordinateur d'OpenAI. Les commentaires s'étonnent du rythme — environ 356 commits substantiels en deux jours, à plusieurs contributeurs, signe d'un développement massivement assisté par IA — et épinglent une démo accélérée (73 secondes réelles montrées en 33, voix doublée). Le fil s'interroge sur la durabilité de ces projets éclair et sur ce qu'il reste du vieux marché de la RPA à l'ère des agents."
+    },
+    {
+      "title": "Micron et Apple étendent leur partenariat autour de mémoire fabriquée aux États-Unis",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "hn": "https://news.ycombinator.com/item?id=50920167",
+      "points": 447,
+      "comments": 207,
+      "summary": "Apple annonce de la LPDDR5X gravée par Micron en process 1-alpha aux États-Unis pour les modems cellulaires de ses appareils — une première production domestique de ce type, attendue à partir de 2028. Les commentaires dégonflent le communiqué : seule la mémoire des modems est concernée, loin de la « chaîne d'approvisionnement de bout en bout » vantée, et certains notent qu'Apple s'attribue surtout l'investissement de Micron. D'autres y voient malgré tout une bonne nouvelle pour la capacité mémoire américaine en pleine pénurie."
+    },
+    {
+      "title": "L'IA sape des décennies de recherche sur la résolution efficace de problèmes",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "hn": "https://news.ycombinator.com/item?id=50921804",
+      "points": 411,
+      "comments": 185,
+      "summary": "Un essai de fast.ai soutient que l'IA, optimisée pour résoudre des problèmes déjà bien posés, court-circuite la phase de « problem finding » — identifier le bon problème — que la recherche désigne depuis des décennies comme le cœur du travail efficace. Les commentaires sont partagés : pour les uns c'est un procès de l'usage plutôt que de l'outil, et l'IA excelle justement à critiquer et explorer des alternatives quand on la pilote ainsi. Des consultants confirment que la découverte et le cadrage du problème occupent désormais l'essentiel de leur temps, le développement s'étant contracté."
+    },
+    {
+      "title": "Sur iOS, « Refuser » n'empêchait pas une app d'accéder à la caméra",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "hn": "https://news.ycombinator.com/item?id=50924548",
+      "points": 378,
+      "comments": 103,
+      "summary": "Un chercheur montre (CVE-2026-86990) qu'une app iOS sandboxée sans aucune permission pouvait recevoir le flux caméra en direct : en présentant au daemon caméra le sourceToken d'une source créée pour l'app Mesure d'Apple, elle héritait de la permission de celle-ci, malgré le « Refuser » de l'utilisateur. Apple a corrigé fin octobre dans iOS/iPadOS 27.2, 26.7.2 et 18.7.11, macOS 27.2 et visionOS 27.2. Les commentaires s'agacent surtout que l'indicateur vert ait pu être contourné, et demandent un témoin caméra câblé au matériel, hors de portée du logiciel."
+    },
+    {
+      "title": "Redis confirme une fuite : 8,4 Mo de sauvegardes de 26 bases clients dérobés",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "hn": "https://news.ycombinator.com/item?id=50923985",
+      "points": 300,
+      "comments": 79,
+      "summary": "Redis confirme qu'un attaquant a exfiltré 8,4 Mo de sauvegardes provenant de 26 bases de données clients via ses systèmes de développement. L'entreprise a remplacé sa clé de signature de paquets, créé des clés séparées pour APT et RPM, et déplace la génération des signatures vers AWS KMS pour les sortir de GitHub Actions. Les commentaires jugent l'impact limité mais pointent, une fois de plus, GitHub Actions comme maillon faible récurrent de la chaîne d'approvisionnement logicielle."
+    },
+    {
+      "title": "Gemini Live 1 et Gemini Live Duplex 1 : la voix temps réel selon Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "hn": "https://news.ycombinator.com/item?id=50925298",
+      "points": 259,
+      "comments": 103,
+      "summary": "Google complète sa salve du jour avec deux modèles vocaux temps réel, dont une version « duplex » capable de parler et d'écouter simultanément, déjà testables dans AI Studio. Les commentaires soulignent un coût annoncé nettement inférieur aux offres vocales d'OpenAI et imaginent des usages pour robots sociaux et lunettes connectées. Combiné à Titanium, le fil y voit le signe d'un Google « géant endormi » bien réveillé."
+    }
+  ]
+}
