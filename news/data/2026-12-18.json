@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-18",
+  "title": "Nostalgie du web des amis, Mistral 5 lâché en torrents et Claude se met à conjecturer la biologie",
+  "intro": "Hacker News est en plein spleen : le strip xkcd « Internet Friends » règne sur la page d'accueil depuis deux jours et ravive le rêve d'un web de la confiance, pendant que Google verrouille un peu plus la recherche et qu'un compte banni sans recours ruine une entreprise. Côté IA, Mistral publie ses modèles 5 par simples liens torrent et Anthropic ouvre un catalogue de « conjectures » biologiques doté de 100 millions de dollars de bourses. La sécurité n'est pas en reste : fuite dans l'autofill de 1Password et contournement d'authentification critique dans Keycloak.",
+  "items": [
+    {
+      "title": "« Internet Friends » : le xkcd qui fait pleurer le web",
+      "url": "https://xkcd.com/3338/",
+      "hn": "https://news.ycombinator.com/item?id=50924121",
+      "points": 2171,
+      "comments": 440,
+      "summary": "Le strip de Randall Munroe sur les amitiés nées en ligne — et sur ce que les bots et plateformes en ont fait — trône en tête de HN depuis deux jours, et un billet de réflexion qui le prolonge a lui-même atteint la page d'accueil (472 points). Les commentaires mêlent témoignages émus de ceux qui ont grandi sur IRC et les forums, et débat très concret : comment « se porter garant » d'un humain en ligne à l'ère des IA ? Beaucoup ressortent l'idée d'un web de confiance façon PGP, avec échanges de clés en personne, eux qui trouvaient ça excessif il y a vingt ans."
+    },
+    {
+      "title": "Loi C-22 au Canada : « une erreur générationnelle » selon OpenMedia",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "hn": "https://news.ycombinator.com/item?id=50936183",
+      "points": 1346,
+      "comments": 371,
+      "summary": "Suite du feuilleton d'hier : après l'adoption définitive de la loi « d'accès légal » C-22 — qui permet d'ordonner en secret aux fournisseurs de conserver des métadonnées, dont la localisation sur six mois glissants — l'ONG OpenMedia parle d'erreur générationnelle. Les commentaires se disputent sur les responsables (les élus plus que « la loi ») et comparent avec l'Allemagne, où des lois voisines n'auraient pas eu d'équivalent aussi intrusif. Plusieurs alertent déjà sur le texte suivant, C-34, dont la définition très large de « service de chatbot » pourrait imposer des obligations de rétention incompatibles avec les offres IA « zéro conservation »."
+    },
+    {
+      "title": "Mistral 5 : les modèles Nano et Flash lâchés en liens torrent",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "hn": "https://news.ycombinator.com/item?id=50940325",
+      "points": 1089,
+      "comments": 304,
+      "summary": "Mistral publie la génération 5 avec deux modèles ouverts, Nano et Flash, d'abord diffusés par simples liens torrent, sans billet de blog ni benchmarks officiels au moment du fil. D'après les fiches repérées par les commentateurs, Nano serait un mixture-of-experts d'environ 95 milliards de paramètres (7 milliards actifs) revendiquant 1 million de tokens de contexte, avec des choix d'architecture scrutés de près (Gated DeltaNet, sparse attention façon DeepSeek, prédiction multi-tokens). La discussion salue le geste « open weights » au moment où de grands labos poussent à restreindre les modèles ouverts, et compare fiévreusement avec Qwen."
+    },
+    {
+      "title": "opencode abandonne Electron pour une pile native baptisée Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "hn": "https://news.ycombinator.com/item?id=50936753",
+      "points": 857,
+      "comments": 493,
+      "summary": "L'outil de codage agentique opencode annonce dans sa version 2.6.0 le remplacement d'Electron par Rune, une pile native couvrant bureau et web. Le fil y voit le signe d'une vague de fond anti-Electron, portée par un argument d'époque : si les agents IA écrivent le gros du code, l'avantage « facilité d'écriture » des langages dynamiques s'érode face à Rust. Les sceptiques rappellent que la majorité des utilisateurs d'opencode vivent dans le terminal, et préviennent que du Rust « vibe-codé » sans contrainte peut devenir aussi obèse qu'Electron."
+    },
+    {
+      "title": "Ask HN : Google a désactivé sans prévenir le compte de facturation de mon entreprise",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "hn": "https://news.ycombinator.com/item?id=50936177",
+      "points": 656,
+      "comments": 254,
+      "summary": "Un entrepreneur raconte que l'adresse Gmail où atterrissent toutes les factures et tous les abonnements de sa société a été désactivée du jour au lendemain, avec une boucle de récupération par SMS cassée qui rend tout appel impossible — et avec elle l'accès aux comptes tiers liés en OAuth. Les commentaires sont unanimes et glaçants : un compte Google banni est irrécupérable, il n'existe pas de service client, même payant. Le fil se transforme en manuel de survie : domaine à soi pour l'email, jamais d'OAuth Google pour les comptes critiques, et méfiance envers les promotions « nouveau client » qui déclenchent des bannissements automatiques."
+    },
+    {
+      "title": "Claude Conjectures : Anthropic publie des centaines d'hypothèses biologiques et 100 M$ de bourses",
+      "url": "https://www.anthropic.com/conjectures",
+      "hn": "https://news.ycombinator.com/item?id=50938868",
+      "points": 532,
+      "comments": 312,
+      "summary": "Les équipes d'Anthropic ont fait tourner des agents Claude sur des données génomiques publiques et en ont tiré des dizaines de milliers de « découvertes candidates », dont plusieurs centaines, triées par des scientifiques humains, sont publiées en catalogue ouvert : codes génétiques lus par huit lettres, gène inédit actif dans le cerveau humain, éditeurs de gènes naturels, piste sur l'odorat des requins. Un programme de bourses allant jusqu'à 100 millions de dollars doit financer leur vérification expérimentale. Le fil oscille entre enthousiasme pour ce modèle « l'IA propose, les paillasses disposent », doutes de biologistes sur certaines conjectures, et crainte d'une science que seuls les labos frontière pourraient encore pratiquer."
+    },
+    {
+      "title": "Reconstituer les documents déchiquetés du dossier Epstein",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "hn": "https://news.ycombinator.com/item?id=50930817",
+      "points": 504,
+      "comments": 185,
+      "summary": "Deux jours après la mort de Jeffrey Epstein, le FBI avait trouvé des documents passés à la déchiqueteuse sur son île ; le DOJ a publié 109 pages de photos des fragments. Un développeur du projet Jmail les a réassemblés numériquement, en s'aidant d'outils d'IA, et publie le résultat en ligne. Les commentaires saluent la prouesse mais pointent des raccords douteux — des lignes vides au milieu de mots — suggérant que certains assemblages ne tiennent qu'au hasard, et notent que les reconstructions censurées par le FBI ont été laissées censurées."
+    },
+    {
+      "title": "Google Search exige désormais une connexion après 30 résultats",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "hn": "https://news.ycombinator.com/item?id=50928360",
+      "points": 410,
+      "comments": 233,
+      "summary": "Au-delà d'une trentaine de résultats, Google Search réclame maintenant de se connecter à un compte, ce qui enterre de fait la recherche approfondie en navigation privée. Les commentaires y voient surtout un durcissement anti-scraping à l'heure des IA — et un cran de plus dans la surveillance des utilisateurs non connectés. Certains relativisent : une limite de pagination existait depuis des années, mais l'obligation de compte, elle, est nouvelle ; d'autres estiment que la vraie concurrence de Google n'est plus la recherche mais les chatbots."
+    },
+    {
+      "title": "1Password : l'autofill exposait nom, emails et bouts de numéros de carte",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "hn": "https://news.ycombinator.com/item?id=50939439",
+      "points": 383,
+      "comments": 185,
+      "summary": "Des chercheurs de Terra Security décrivent une fuite dans le menu d'autofill de l'extension 1Password : vault déverrouillé, n'importe quelle page visitée pouvait récupérer le nom, les adresses email et les quatre premiers et derniers chiffres de chaque carte enregistrée. Le fil relance le procès des extensions navigateur de gestionnaires de mots de passe — « on injecte son coffre-fort dans un bac à sable non fiable » — face aux défenseurs de l'autofill, qui rappellent qu'il protège du phishing en vérifiant l'URL. Les adeptes de KeePass et des fichiers KDBX locaux savourent leur revanche."
+    },
+    {
+      "title": "Keycloak : contournement d'authentification et prise de contrôle de comptes",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "hn": "https://news.ycombinator.com/item?id=50942394",
+      "points": 308,
+      "comments": 85,
+      "summary": "La CVE-2026-127227, notée 9.6, permet un contournement d'authentification pouvant mener à la prise de contrôle de comptes dans Keycloak, pour les realms utilisant l'identity brokering (connexion via Google, Entra ID, Apple…). Pas de contournement connu : il faut passer à la version 26.8.3, publiée le 15 décembre. Les commentaires s'agacent surtout d'avisories illisibles — des listes de « produits affectés » marqués « non affectés » — qui rendent difficile de savoir quelles versions patcher, et rappellent qu'une brique d'authentification centrale mérite une communication plus claire."
+    },
+    {
+      "title": "Royaume-Uni : le plan Burnham prévoit la suppression de la Chambre des lords",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "hn": "https://news.ycombinator.com/item?id=50934614",
+      "points": 306,
+      "comments": 318,
+      "summary": "Le plan décennal d'Andy Burnham prévoit de supprimer la Chambre des lords au profit d'une seconde chambre élue, de type sénat — dont le rôle serait seulement consultatif d'après la presse citée dans le fil. Débat étonnamment riche pour HN : les uns défendent les Lords comme rare organe capable de penser au-delà du cycle électoral, avec de vrais experts ; les autres rappellent une assemblée de 874 membres à la moyenne d'âge de 70 ans, remplie par les Premiers ministres sortants. L'idée d'assemblées de citoyens tirés au sort fait une percée remarquée."
+    },
+    {
+      "title": "Magnolia : une autorité de certification post-quantique gratuite opérée en Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "hn": "https://news.ycombinator.com/item?id=50942178",
+      "points": 203,
+      "comments": 29,
+      "summary": "Magnolia se lance comme autorité de certification gratuite, opérée en Europe et conçue pour la cryptographie post-quantique, autour des Merkle Tree Certificates ; le fil l'attribue à l'équipe Geomys, qui gravite autour de Filippo Valsorda et d'autres pointures de la crypto. Les commentaires saluent la qualité de l'équipe et y voient une réponse à la dépendance envers Let's Encrypt, avec des idées comme déléguer des certificats intermédiaires aux registres de ccTLD pour distribuer charge et souveraineté. Les questions techniques portent sur l'intégration d'ACME avec l'émission par lots des arbres de Merkle."
+    }
+  ]
+}
