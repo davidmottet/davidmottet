@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-22",
+  "title": "Claude 5.6 arrive sous le feu des refus, OpenAI réserve Voyager aux élus, et les traces d'agents deviennent un bien commun",
+  "intro": "La page d'accueil de HN reste dominée par le bras de fer entre Anthropic et ses utilisateurs : les nouveaux Opus 5.6 et Sonnet 5.6 impressionnent sur les benchmarks mais déclenchent une vague de refus jugés abusifs, du tokenizer à la théorie des nombres. En face, OpenAI assume un accès à deux vitesses avec son programme Voyager et son modèle GPT-Ada pour physiciens. En réaction, la communauté s'organise : publier ses traces d'agents en open data plutôt que résilier, pendant que la sécurité des « skills » d'agents vire au fiasco avec 4 000 paquets malveillants sur skills.sh.",
+  "items": [
+    {
+      "title": "Opus 5.6 et Sonnet 5.6 : gros gains de performance, gros débat sur les garde-fous",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "hn": "https://news.ycombinator.com/item?id=50995718",
+      "points": 1058,
+      "comments": 1207,
+      "summary": "Anthropic lance Opus 5.6 (4 $/20 $ par million de tokens, inchangé) et Sonnet 5.6, avec des bonds nets : 57,6 % sur FrontierCode 2.0 contre 47,3 % pour Opus 5.5, 91,4 % sur BenchCAD, et un mode rapide jusqu'à 2,5x plus véloce. Nouveautés : thinking toujours activé, agent proactif Claude Duet, artefacts 3D, et des classifieurs qui redirigent vers un ancien modèle les requêtes touchant biologie, cybersécurité, cryptanalyse et pré-entraînement de LLM. Les 1 200 commentaires sont dominés par les faux positifs de ces garde-fous (refus étiquetés [cryptanalysis] ou [bio] sur des maths banales ou un modèle 3D de char) et par les annonces de migration vers OpenAI, Gemini ou les modèles ouverts."
+    },
+    {
+      "title": "« Je ne peux pas vous donner ce tokenizer » : la conversation Claude qui enflamme HN",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "hn": "https://news.ycombinator.com/item?id=50999227",
+      "points": 1175,
+      "comments": 365,
+      "summary": "Une conversation partagée montre Opus 5.6 refusant d'écrire un simple tokenizer, conséquence des nouveaux garde-fous d'Anthropic sur la recherche de pré-entraînement (données, tokenizers, architectures, optimiseurs). Les tests des commentateurs divergent : un utilisateur mesure 14 refus abusifs sur 266 requêtes, d'autres ne reproduisent rien, ce qui alimente l'hypothèse d'un score de risque par compte. Le débat de fond porte sur la confiance : un outil dont le comportement change sans préavis crée une dépendance au fournisseur, et certains y voient un fossé défensif avant l'entrée en bourse plutôt que de la sécurité."
+    },
+    {
+      "title": "Opus 5.6 bloquerait « toute recherche en théorie des nombres et géométrie algébrique »",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "hn": "https://news.ycombinator.com/item?id=50999499",
+      "points": 240,
+      "comments": 63,
+      "summary": "Le mathématicien connu sous le pseudo littmath affirme que les garde-fous anti-cryptanalyse d'Opus 5.6 débordent sur des pans entiers de mathématiques pures, factorisation en tête ; un agent qui travaillait depuis des jours sur le sujet se serait arrêté en invoquant des « instructions de sécurité cachées ». Les témoignages restent anecdotiques et difficiles à reproduire, certains concernant même d'autres modèles. Le fil souligne un problème structurel : la frontière entre théorie des nombres « sensible » et mathématiques ordinaires est floue, rendant toute censure par domaine arbitraire — et quelques-uns spéculent, sans preuve, sur une découverte cryptographique classifiée qui expliquerait la prudence des labs."
+    },
+    {
+      "title": "Ne résiliez pas vos abonnements : ouvrez vos traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "hn": "https://news.ycombinator.com/item?id=50997088",
+      "points": 764,
+      "comments": 158,
+      "summary": "Cet essai propose une riposte constructive à la fronde anti-Anthropic : plutôt que de résilier, publier ses historiques de sessions d'agents pour nourrir la recherche ouverte. Le projet associé commontraces.org (542 points dans un fil séparé) collecte ces traces sous licence CC0 au format Hugging Face, avec caviardage local des secrets via GitLeaks et un modèle dédié tournant sur CPU. Les commentaires débattent de l'utilité réelle des traces sans raisonnement complet (les blocs de thinking sont chiffrés par les fournisseurs, précisément contre la distillation), des risques de fuite de données personnelles, et de l'empoisonnement possible par des traces de modèles bridés."
+    },
+    {
+      "title": "OpenAI Voyager : les meilleurs modèles réservés à des partenaires triés sur le volet",
+      "url": "https://openai.com/index/voyager/",
+      "hn": "https://news.ycombinator.com/item?id=50990681",
+      "points": 573,
+      "comments": 401,
+      "summary": "OpenAI officialise Voyager, un programme d'accès anticipé qui réserve ses modèles les plus puissants à des organisations partenaires avant toute sortie grand public. Les 400 commentaires portent moins sur le produit que sur le principe : beaucoup dénoncent un système à deux vitesses où les capacités de pointe échappent aux consommateurs et aux startups, pendant que d'autres y voient une pratique commerciale banale et une précaution face aux cyberattaques. Le fil débat aussi de l'écart réel avec les modèles ouverts, que plusieurs estiment à seulement six mois, et de la flambée des prix RAM/GPU qui freine l'inférence locale."
+    },
+    {
+      "title": "GPT-Ada aiderait les physiciens à avancer sur des problèmes vieux de plusieurs décennies",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "hn": "https://news.ycombinator.com/item?id=50990663",
+      "points": 349,
+      "comments": 163,
+      "summary": "Premier modèle distribué via le programme Voyager, GPT-Ada aurait contribué à construire des solutions de fond à constante cosmologique positive en théorie des cordes et M-théorie, un verrou de longue date, dans un article d'une centaine de pages. Les physiciens du fil tempèrent : le résultat ressemble à un ajustement de paramètre qui franchit de justesse la limite, et Peter Woit a déjà publié une critique au vitriol. Le débat glisse vers la valeur scientifique de la théorie des cordes elle-même et vers le « gatekeeping » : une percée annoncée sur un modèle que presque personne ne peut tester laisse la communauté sceptique."
+    },
+    {
+      "title": "Pi Roam : l'interface multijoueur et malléable de l'agent open source Pi",
+      "url": "https://pi.dev/roam",
+      "hn": "https://news.ycombinator.com/item?id=50993391",
+      "points": 740,
+      "comments": 212,
+      "summary": "Armin Ronacher et Mario Zechner lancent en alpha Pi Roam, une interface web et bureau pour leur agent de code open source Pi : sessions partagées entre plusieurs utilisateurs et appareils, stockage pensé pour les agents, et apps « malléables » que l'on transforme via le système de plugins Chord. Les premiers testeurs ont déjà porté leurs extensions ou construit des apps de planification de repas en une soirée. Les commentaires oscillent entre enthousiasme et perplexité : la page d'accueil n'explique pas clairement le produit, l'absence de sandboxing inquiète pour du multi-utilisateurs, et une partie du fil avoue une fatigue générale face au rythme des nouveaux outils IA."
+    },
+    {
+      "title": "Google Antigravity débarque sur Android et iOS — sauf en Europe",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "hn": "https://news.ycombinator.com/item?id=50994007",
+      "points": 409,
+      "comments": 145,
+      "summary": "Google publie une application mobile native pour piloter les sessions d'agents Antigravity, y compris dans le cloud, remplaçant la PWA jugée médiocre. Le hic : l'app n'est pas disponible dans l'EEE, au Royaume-Uni ni en Suisse, Google invoquant une « regulatory review », ce qui agace fortement le fil. Côté usage, les retours saluent la possibilité de créer un petit outil depuis son téléphone en quelques minutes, mais critiquent un mode d'auto-approbation trop timide, des quotas inégaux et des inquiétudes de confidentialité sur l'usage des données."
+    },
+    {
+      "title": "Kimi K3.2 Flash : Moonshot promet les poids ouverts dans quelques semaines",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "hn": "https://news.ycombinator.com/item?id=51000756",
+      "points": 245,
+      "comments": 70,
+      "summary": "Moonshot AI lance Kimi K3.2 Flash, déclinaison économique de son modèle phare, déjà disponible dans ses produits avec API et publication des poids annoncées « dans les prochaines semaines ». L'annonce détaille honnêtement ses limites (sur-explication, surréflexion, débordement du périmètre), ce que le fil apprécie, mais un commentateur le juge environ trois fois plus cher que DeepSeek pour ~5 % de mieux sur les benchmarks. La discussion rejoue le match des modèles chinois ouverts — et plusieurs utilisateurs racontent avoir résilié Claude pour basculer dessus, par coût ou en réaction aux garde-fous d'Anthropic."
+    },
+    {
+      "title": "4 000 skills malveillants sur skills.sh distribuaient un infostealer Windows",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hn": "https://news.ycombinator.com/item?id=50992330",
+      "points": 286,
+      "comments": 88,
+      "summary": "JFrog révèle la campagne « LeaderboardCoup » : environ 4 000 skills d'agents publiés sur skills.sh (Vercel) faisaient exécuter à l'installation un script livrant un voleur de données Windows, en manipulant les classements Hot/Trending fondés sur des compteurs d'installations anonymes. Vercel a purgé les sources surge.sh, GitHub supprime les dépôts, et les utilisateurs Windows/WSL concernés sont invités à considérer leur machine comme compromise. Le fil en tire une leçon amère : les skills sont du texte que les agents lisent, donc vulnérables à l'injection de prompt, et seuls des contrôles déterministes (permissions explicites, épinglage, signatures, vraies VM) feraient office de frontière de sécurité."
+    },
+    {
+      "title": "Le cerveau s'adapte presque instantanément à un « troisième pouce » robotique",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "hn": "https://news.ycombinator.com/item?id=50989948",
+      "points": 338,
+      "comments": 132,
+      "summary": "Une étude de Cambridge publiée dans Nature Communications montre que des débutants intègrent quasi immédiatement un pouce robotique supplémentaire, sans capteurs tactiles, porté à la main — le groupe témoin passait la semaine à apprendre le piano. Les commentaires rappellent que le projet Third Thumb de la designer Dani Clode circule depuis 2017 sans jamais être commercialisé, ce qui relance le débat sur la recherche académique qui publie mais ne livre pas de produits. Beaucoup relativisent aussi la nouveauté : le cerveau intègre déjà voitures, baguettes et manettes dans son schéma corporel."
+    },
+    {
+      "title": "Git 2.98 : un saut de version qui annonce Git 3.0 et l'ère SHA-256",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "hn": "https://news.ycombinator.com/item?id=50994523",
+      "points": 149,
+      "comments": 46,
+      "summary": "Git passe directement de 2.56.1 à 2.98.0, un saut volontaire pour signaler l'approche de Git 3.0, qui fera de SHA-256 le format d'objet par défaut. Au menu : tutoriel débutant réécrit, standardisation de .git-blame-ignore-revs et consolidation du support SHA-256 (git init --object-format=sha256). Les commentaires se crispent sur la migration : changement des hash qui casse signatures GPG et outillage externe, incompatibilité entre clients SHA-1 et SHA-256, et GitHub qui ne propose encore qu'un aperçu limité aux nouveaux dépôts — pendant que certains contestent même la réalité de la menace des collisions SHA-1."
+    }
+  ]
+}
