@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-23",
+  "title": "SpaceX réussit la double récupération de Starship, Mistral met l'IA de frontière au service des scientifiques, et la confiance dans les clouds IA se joue à l'audit",
+  "intro": "Journée dense sur HN : SpaceX signe une première historique en récupérant d'un coup le booster et le vaisseau de Starship, pendant que Mistral s'offre la tête de page avec un programme scientifique aux côtés du CNRS, d'INRIA et du CERN. En toile de fond, la question de la confiance revient partout : OpenRouter fait auditer ses promesses de non-rétention, Cloudflare efface discrètement sa promesse de ne pas entraîner de LLM, et deux projets (Aurora Silicon, le langage Blood) relancent le débat sur le code massivement généré par IA. La communauté salue aussi la mémoire de Clint Eastwood, disparu à 96 ans.",
+  "items": [
+    {
+      "title": "Starship vol 16 : SpaceX récupère le booster et le vaisseau, une première historique",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "hn": "https://news.ycombinator.com/item?id=51012156",
+      "points": 1191,
+      "comments": 635,
+      "summary": "Pour la première fois, SpaceX a récupéré à la fois le booster Super Heavy et l'étage supérieur de Starship sur le même vol, après un précédent essai raté faute de marge de carburant : la charge utile avait été réduite de 26 à 24 satellites Starlink pour garder des réserves. Les commentateurs évoquent environ 47 tonnes de charge utile et un coût en ergols d'environ 1 M$ par lancement, soit ~17 $/kg en carburant seul. Le débat porte sur la portée historique (comparaisons aux frères Wright contestées) et sur la vraie inconnue : la réutilisation rapide sans remise à neuf coûteuse, bouclier thermique en tête, là où la navette spatiale avait échoué."
+    },
+    {
+      "title": "Mistral Discovery : l'IA de frontière entre les mains des scientifiques",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn": "https://news.ycombinator.com/item?id=51008586",
+      "points": 1373,
+      "comments": 273,
+      "summary": "Mistral lance un programme pour mettre ses modèles de pointe au service de la recherche, avec le CNRS, INRIA, des universités, le CERN, mais aussi ASML et Samsung, et promet de publier méthodologies, jeux de données et traces de raisonnement, dont un corpus mathématique ouvert construit avec des mathématiciens. L'annonce arrive la semaine de la sortie de Mistral 5 (Nano et Flash), jugés compétitifs face à Qwen et DeepSeek par une partie des testeurs. Les commentaires oscillent entre enthousiasme pour une option européenne « à la Airbus », scepticisme sur une souveraineté réelle (dépendance à TSMC, ASML, la propriété intellectuelle américaine) et débats sur les poids ouverts comme vrai différenciateur face aux laboratoires fermés."
+    },
+    {
+      "title": "Aurora Silicon : Linux sur les Mac Apple Silicon, du M1 au M6",
+      "url": "https://aurorasilicon.org/",
+      "hn": "https://news.ycombinator.com/item?id=51006486",
+      "points": 791,
+      "comments": 658,
+      "summary": "Ce projet en bêta, qui s'appuie sur les travaux d'Asahi Linux, propose des installateurs Arch, Fedora et Debian pour les Mac M1 à M6 ; des testeurs rapportent une bonne autonomie, la veille profonde fonctionnelle et un usage quotidien viable, avec un support quasi complet du Mac mini M6. Le projet n'a que quatre mois et assume un développement massivement assisté par LLM, à rebours de la politique anti-IA d'Asahi, ce qui alimente l'essentiel du débat : vitesse de couverture matérielle contre qualité et maintenabilité du code. Plusieurs commentateurs reprochent aussi au site de survendre des fonctions non testées, un utilisateur de MacBook Pro M5 n'ayant par exemple pas réussi à faire marcher ses écrans externes."
+    },
+    {
+      "title": "Tell HN : votez pour les bonnes histoires sur /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "hn": "https://news.ycombinator.com/item?id=51008888",
+      "points": 596,
+      "comments": 67,
+      "summary": "Un simple rappel communautaire — la page /newest est le meilleur endroit pour repérer les bonnes soumissions avant tout le monde — a pris la tête de HN. Dans les commentaires, beaucoup découvrent la page /pool, un « second repêchage » d'articles déjà jugés intéressants, et dang explique que la curation repose sur les modérateurs, des contributeurs de confiance et les liens envoyés par e-mail. Le fil débat aussi de l'invasion de contenus générés par IA sur /newest, vite signalés, et d'idées comme un flux RSS ou un fil personnalisé, avec la crainte classique des bulles de filtre."
+    },
+    {
+      "title": "L'endométriose, un phénomène « de type cancéreux »",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "hn": "https://news.ycombinator.com/item?id=51006911",
+      "points": 512,
+      "comments": 169,
+      "summary": "Un chapitre scientifique décrit l'endométriose, qui touche environ 10 % des femmes en âge de procréer, comme une maladie aux lésions d'apparence bénigne mais partageant plusieurs caractéristiques avec les tumeurs malignes, mutations typiques du cancer comprises. Le fil est dominé par des témoignages d'errance diagnostique : des années de douleurs balayées comme de « simples règles douloureuses », la cœlioscopie restant le seul diagnostic fiable, et la chirurgie d'exérèse n'étant ni accessible ni curative partout. On y débat du sexisme médical, du sous-financement de la recherche sur cette maladie, et de la pertinence du cadrage « cancer » pour une pathologie non métastatique."
+    },
+    {
+      "title": "OpenRouter lance le « Verified ZDR » : la non-rétention des données passe à l'audit",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "hn": "https://news.ycombinator.com/item?id=51012951",
+      "points": 394,
+      "comments": 174,
+      "summary": "OpenRouter crée un niveau « Zero Data Retention vérifié » : les fournisseurs d'inférence doivent se faire ré-auditer tous les trois mois, toute exception (comme la rétention légale liée aux contenus illégaux) étant affichée sur l'endpoint, et un niveau TEE (enclaves matérielles sécurisées) fait son apparition. Les commentaires saluent un progrès face aux promesses invérifiables, mais beaucoup y voient encore du « trust me bro » : un auditeur payé par l'audité ne prouve pas qu'aucune donnée n'est conservée. Le fil oppose audits contractuels et garanties cryptographiques (attestation matérielle façon Tinfoil, chiffrement de bout en bout), et rappelle qu'OpenRouter lui-même voit transiter les requêtes en clair."
+    },
+    {
+      "title": "Blood, un nouveau langage système « stupidement rapide » écrit en grande partie par IA",
+      "url": "https://github.com/anomalyco/blood",
+      "hn": "https://news.ycombinator.com/item?id=51013015",
+      "points": 377,
+      "comments": 192,
+      "summary": "Blood, publié par l'organisation anomalyco, compile en natif et en WebAssembly, vérifie la propriété mémoire à la compilation sans ramasse-miettes ni annotations de durée de vie, et fait déclarer aux fonctions les services qu'elles utilisent (système de fichiers, horloge) pour faciliter les tests. Ses auteurs revendiquent des outils spectaculairement légers, comme une version de l'agent OpenCode en 5 Mo démarrant en 10 ms contre 111 Mo et 267 ms pour la version Bun. Les commentaires doutent des benchmarks (burntsushi en tête), s'inquiètent de millions de lignes « vibe-codées » que personne n'a relues, et se divisent sur le nom du langage, jugé tantôt amusant, tantôt sectaire."
+    },
+    {
+      "title": "New York : la gouverneure Hochul met son veto à une loi menaçant le web ouvert",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "hn": "https://news.ycombinator.com/item?id=50998293",
+      "points": 356,
+      "comments": 93,
+      "summary": "Kathy Hochul a opposé son veto à une loi sur les « crawlers furtifs » qui aurait exigé des robots d'indexation un user-agent « valide et exact », un texte que l'EFF et l'Internet Archive jugeaient trop large et dangereux pour l'archivage du web. Les commentateurs doutent de toute façon de son applicabilité (proxys résidentiels, identités empruntées) et craignent surtout son usage contre les chercheurs en sécurité. Le fil nuance la « victoire » : la même gouverneure a aussi retoqué des textes sur les prix personnalisés par surveillance, le droit à la réparation ou le solaire de balcon, ce qui relance le débat sur le jeu politique entre législature et exécutif à Albany."
+    },
+    {
+      "title": "Clint Eastwood est mort à 96 ans",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "hn": "https://news.ycombinator.com/item?id=51017091",
+      "points": 316,
+      "comments": 80,
+      "summary": "L'acteur et réalisateur s'est éteint à 96 ans, après une carrière menée presque sans pause jusqu'à Juré n°2 en 2024, entre les westerns de Sergio Leone, la mairie de Carmel et des musiques de film composées par ses soins. Les commentaires célèbrent surtout Impitoyable, lu comme le western qui fait payer chaque mort de son poids moral, et discutent la rédemption de Gran Torino. Le fil débat aussi de son héritage politique, du discours à la chaise vide de 2012 aux accusations de jingoïsme, certains rappelant que filmer un raciste n'est pas endosser le racisme."
+    },
+    {
+      "title": "Comment Google a ramené Gemini « à la frontière »",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "hn": "https://news.ycombinator.com/item?id=51012173",
+      "points": 307,
+      "comments": 129,
+      "summary": "Dans un entretien maison, Melvin Johnson (VP DeepMind) raconte comment Google a comblé les lacunes agentiques de Gemini 3 en reconstruisant ses données de code, sa recette de post-entraînement et ses pipelines d'évaluation, avec plus de 100 000 ingénieurs Google passés à un flux de travail « agent-first » et des tests à l'aveugle quotidiens. Les commentaires se divisent : certains trouvent les derniers modèles au niveau des meilleurs pour le code à moindre coût, d'autres jugent la concurrence toujours devant sur l'agentique. Beaucoup y voient surtout un exercice de communication qui n'explique ni le retard initial ni ce qui a changé — un commentateur affirme même que l'outil Pangram classe le texte comme probablement écrit par IA."
+    },
+    {
+      "title": "Cloudflare ne promet plus de ne pas entraîner de LLM sur vos données",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "hn": "https://news.ycombinator.com/item?id=51016411",
+      "points": 249,
+      "comments": 26,
+      "summary": "Entre deux instantanés archive.org du 8 et du 15 décembre, la page « Responsible AI » de Cloudflare a perdu la phrase assurant que l'entreprise n'entraîne pas elle-même de grands modèles de langage, gage que les données clients ne serviraient jamais à cet usage. Les commentateurs notent que la phrase était devenue fausse de toute façon : Cloudflare a sorti en octobre ses propres modèles Clef, décrits comme des Qwen affinés. Reste la vraie question, non tranchée : quelles données (trafic AI Gateway, WAF, résolveur 1.1.1.1) nourrissent ces modèles — plusieurs rappellent qu'une page marketing n'engage à rien et que seules les conditions contractuelles B2B comptent."
+    },
+    {
+      "title": "Ask HN : le meilleur livre que vous ayez lu en 2026 ?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "hn": "https://news.ycombinator.com/item?id=51008021",
+      "points": 266,
+      "comments": 409,
+      "summary": "Le traditionnel fil de fin d'année a réuni plus de 400 recommandations, avec en tête There Is No Antimemetics Division de qntm, le très clivant Dungeon Crawler Carl de Matt Dinniman, et les valeurs sûres que sont le cycle de la Culture de Iain M. Banks, Vonnegut et Murakami. Côté non-fiction, The Soul of a New Machine de Tracy Kidder, Apple in China de Patrick McGee et The Power Broker de Robert Caro reviennent souvent. De quoi remplir la hotte de dernière minute, entre Lonesome Dove, Hyperion et Flowers for Algernon."
+    }
+  ]
+}
