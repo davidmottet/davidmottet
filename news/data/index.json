@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "title": "L'IA open source se mobilise à Washington, les lunettes Meta bannies aux Pays-Bas, et une backdoor façon xz dans anacron",
+      "count": 12
+    },
+    {
       "date": "2026-12-24",
       "title": "Un shell dans une police de caractères, OpenAI rattrapé par les refus, et la « singularité logicielle » divise HN",
       "count": 12
