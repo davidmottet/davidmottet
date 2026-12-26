@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "title": "Freenet 1.0 renaît, une backdoor découverte sur un laptop NixOS, et la confiance envers Anthropic questionnée",
+      "count": 12
+    },
+    {
       "date": "2026-12-25",
       "title": "L'IA open source se mobilise à Washington, les lunettes Meta bannies aux Pays-Bas, et une backdoor façon xz dans anacron",
       "count": 12
