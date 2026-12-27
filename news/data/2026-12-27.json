@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-27",
+  "title": "« Tout le monde construit, personne n'utilise » : HN face au trop-plein de logiciels, pendant que l'IA frontière tient sur un laptop",
+  "intro": "Entre Noël et le Nouvel An, HN s'offre une introspection massive : un Tell HN à 1 400 points constate que l'ère des agents fait exploser l'offre de logiciels sans que personne ne les installe. En écho, Epoch AI mesure à onze mois le retard des modèles ouverts « format laptop » sur la frontière, et la biologie vient rappeler que le compute ne gagne pas toujours. Côté systèmes, une alternative à Nix fait débat, Bazel entame sa migration vers Rust et une faille Proxmox donne root sur l'hôte.",
+  "items": [
+    {
+      "title": "Tell HN : tout le monde construit quelque chose, personne n'utilise rien",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "hn": "https://news.ycombinator.com/item?id=51061881",
+      "points": 1451,
+      "comments": 1037,
+      "summary": "Un développeur constate un problème d'offre et de demande : des milliers de projets « non jetables » sortent chaque jour, mais plus personne ne les installe, car les membres des communautés de niche passent désormais leur temps à construire leurs propres outils au lieu d'être le public des autres. Les plus de 1 000 commentaires en font le grand débat du jour : certains comparent la phase actuelle aux premiers phonographes où chacun enregistrait « test 1-2-3 », d'autres avancent que les gains de productivité généralisés profitent aux consommateurs et non aux producteurs, ou que la vraie valeur vient des boucles de retour avec de vrais utilisateurs. Beaucoup assument : un outil personnel n'a besoin ni d'audience ni de preuve, pendant que d'autres décrivent des communautés noyées sous le flot et une perte de goût pour la programmation."
+    },
+    {
+      "title": "L'IA frontière arrive dans des modèles ouverts « format laptop » environ onze mois plus tard",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hn": "https://news.ycombinator.com/item?id=51062875",
+      "points": 857,
+      "comments": 360,
+      "summary": "Selon Epoch AI et son indice composite ECI, un modèle ouvert exécutable sur un laptop atteint le niveau de la frontière propriétaire avec environ onze mois de décalage ; un modèle 30B récent y est placé au niveau de modèles frontière de février 2026. Les commentaires contestent la méthodologie : agréger des benchmarks aux protocoles différents masquerait les écarts de fiabilité, de contexte long et de capacités larges, et le « benchmaxxing » gonflerait les scores des petits modèles. Le fil débat aussi des vrais goulots du local — bande passante mémoire plus que capacité, pénurie de RAM attribuée aux datacenters, et importance décisive du harnais d'inférence."
+    },
+    {
+      "title": "nami : une alternative à Nix qui se veut plus simple et plus rapide",
+      "url": "https://namios.dev/",
+      "hn": "https://news.ycombinator.com/item?id=51060641",
+      "points": 340,
+      "comments": 175,
+      "summary": "nami est un gestionnaire de paquets en Rust avec son propre langage de configuration, capable de piocher dans nixpkgs (sans dépendre de Nix), Flathub, Homebrew, l'AUR et les registres de langages, avec historique des changements et rollback — le tout adossé à « namiOS », une distribution Linux « agent-first ». Le projet, en alpha depuis environ un mois, se fait surtout demander ce qu'il remplace exactement : pour beaucoup, la valeur de Nix tient à son packaging reproductible de bout en bout, que nami ne reproduit pas. Le fil soupçonne du vibe-coding, discute si les LLM rendent Nix enfin abordable, et liste les alternatives (mise, chezmoi, Guix, Flox, Ansible)."
+    },
+    {
+      "title": "La leçon amère de la biologie : le compute ne gagne pas toujours",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "hn": "https://news.ycombinator.com/item?id=51061657",
+      "points": 314,
+      "comments": 343,
+      "summary": "L'article interroge la « bitter lesson » de Sutton — les méthodes générales qui passent à l'échelle battent le savoir métier — appliquée à la biologie, où rien ne coopère : pas d'interfaces propres entre composants, stochasticité omniprésente (95 % de fiabilité y est « un miracle ») et exceptions à toutes les règles, jusqu'au code génétique qui varie selon les organismes. Les commentateurs issus de la bio opposent aux optimistes du RL le coût et la lenteur de chaque expérience, des données nécessaires estimées à 5 ou 6 ordres de grandeur au-dessus du disponible, et quelque 20 000 milliards de molécules par cellule. L'argument le plus repris : les essais cliniques de phase 2 et 3, où tout échoue, restent le goulot — automatiser l'amont n'y change presque rien."
+    },
+    {
+      "title": "Une pilule conçue pour éliminer les métaux radioactifs bien tolérée en premier essai humain",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "hn": "https://news.ycombinator.com/item?id=51055663",
+      "points": 277,
+      "comments": 68,
+      "summary": "Michigan Medicine rapporte qu'un chélateur oral conçu pour éliminer des métaux radioactifs de l'organisme, déjà testé chez l'animal, a passé son premier essai humain de tolérance sans encombre. Les commentaires tempèrent la portée : la molécule cible les actinides et non les principaux produits de fission, ne ferait rien contre le polonium ou le radon, et la chélation perd beaucoup d'efficacité une fois les métaux fixés dans les os. Plusieurs y voient surtout un intérêt plus quotidien — elle lie aussi le mercure et le plomb, des intoxications bien plus courantes qu'un accident nucléaire."
+    },
+    {
+      "title": "Roughly Here : vous localiser uniquement par les délais réseau",
+      "url": "https://roughlyhere.com/",
+      "hn": "https://news.ycombinator.com/item?id=51053815",
+      "points": 252,
+      "comments": 106,
+      "summary": "Cette page web estime votre position sans GPS ni base de géolocalisation IP : elle pingue environ 400 serveurs publics en deux passes et convertit les temps d'aller-retour en distances, l'auteur visant 100 à 160 km de précision. Les retours vont de 50 km à plus de 1 000 km d'erreur, le réseau mobile, les VPN et Starlink faussant tout, et un opérateur de miroir bénévole s'est plaint du trafic non sollicité — l'auteur a retiré ces serveurs. Le fil convoque la recherche sur le positionnement par latence (qui viole l'inégalité triangulaire) et débat des usages : antifraude pour les uns, rappel inquiétant pour la vie privée pour les autres."
+    },
+    {
+      "title": "Show HN : des écrans tactiles pour Home Assistant avec ESPHome et LVGL",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "hn": "https://news.ycombinator.com/item?id=51059526",
+      "points": 235,
+      "comments": 64,
+      "summary": "Le projet Tessera transforme des cartes ESP32 tactiles bon marché (notamment l'écran Guition 4 pouces) en tableaux de bord muraux pour Home Assistant, via ESPHome et la bibliothèque graphique LVGL, avec affichage de capteurs, contrôle d'appareils et cadrans d'horloge en plugins. Les commentaires comparent avec les alternatives — tableaux e-ink, vieilles tablettes en mode kiosque, PoE pour l'alimentation murale — et se plaignent de la maintenance au fil des mises à jour. Un débat de fond traverse le fil : la meilleure maison connectée a-t-elle besoin d'écrans, ou l'automatisation doit-elle rester invisible ?"
+    },
+    {
+      "title": "Une mosaïque de galets découverte à l'école où Aristote enseigna à Alexandre le Grand",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "hn": "https://news.ycombinator.com/item?id=51057952",
+      "points": 194,
+      "comments": 50,
+      "summary": "Des fouilles à Miéza, en Grèce, ont mis au jour une mosaïque de galets dans un gymnase proche du Nymphée où Plutarque situait les leçons d'Aristote au jeune Alexandre — un lieu jugé plus plausible pour une école royale. Les commentaires débattent de la solidité des sources, toutes tardives, certains rappelant que l'histoire ancienne repose presque toujours sur de tels témoignages. Le fil dérive ensuite sur la lignée Socrate-Platon-Aristote-Alexandre et sur la question de savoir si les conquérants méritent le qualificatif de « Grand »."
+    },
+    {
+      "title": "Une faille Proxmox VE permet aux utilisateurs de console conteneur d'exécuter des commandes root sur l'hôte",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "hn": "https://news.ycombinator.com/item?id=51063954",
+      "points": 161,
+      "comments": 75,
+      "summary": "La vulnérabilité (CVE-2026-157312) tient au composant spiceterm, qui tourne en root sur l'hôte : un utilisateur authentifié disposant d'un droit de console sur un conteneur peut escalader en root sur le serveur Proxmox lui-même — ce n'est donc pas une évasion de conteneur, et Proxmox a déjà confirmé et corrigé le problème. Les commentaires relativisent (il faut déjà un compte avec droits de console) tout en s'inquiétant qu'un composant de console tourne en root. Le fil rouvre les débats classiques : LXC est-il une frontière de sécurité, faut-il préférer microVM (Firecracker, Kata, Incus), et Proxmox vaut-il mieux qu'un simple Debian ?"
+    },
+    {
+      "title": "Project Skymetal : porter Bazel de Java vers Rust, de façon incrémentale",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "hn": "https://news.ycombinator.com/item?id=51052680",
+      "points": 160,
+      "comments": 27,
+      "summary": "Une issue GitHub officielle annonce le portage progressif de Bazel, l'outil de build de Google, de Java vers Rust — pas de réécriture totale, mais une migration par étapes. Les commentaires y voient la confirmation du précédent Buck2 chez Meta, dont le passage JVM→Rust avait réduit la mémoire résidente et les OOM sur les gros monorepos, Bazel pouvant consommer des dizaines de Go de heap. Les sceptiques rappellent que Rust ne garantit pas une mémoire moindre, et que le JVM réduit ses coûts de démarrage avec le projet Leyden — Valhalla, lui, se fait toujours attendre."
+    },
+    {
+      "title": "Les caméras de reconnaissance faciale de Londres brouillent la frontière entre sécurité et vie privée",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "hn": "https://news.ycombinator.com/item?id=51059804",
+      "points": 151,
+      "comments": 163,
+      "summary": "CNN se penche sur la reconnaissance faciale en direct à Londres — jusqu'à 75 caméras pour 1 000 habitants dans la City, un chiffre que des commentateurs jugent trompeur vu ses 8 600 résidents — et sur un cadre bien plus permissif qu'en UE : un officier supérieur de police suffit à approuver un déploiement, là où l'UE exige en général un juge. Le fil cite un réseau de contrebande ayant exporté jusqu'à 40 000 téléphones volés vers la Chine en 2024-2025, et une caméra ayant signalé un criminel pour environ 330 000 fausses alertes. Le débat oppose efficacité réelle (les goulots seraient la justice et les prisons, pas la détection) et érosion du contrat social, avec en toile de fond la reconnaissance faciale privée des supermarchés britanniques."
+    },
+    {
+      "title": "UK Pirate Radio : une archive des radios pirates britanniques",
+      "url": "https://ukpirateradio.co.uk/",
+      "hn": "https://news.ycombinator.com/item?id=51066416",
+      "points": 150,
+      "comments": 42,
+      "summary": "Le site archive les radios pirates britanniques — cassettes de Kiss FM, navigation par genre (jungle, drum & bass) — et vend au passage hoodies et tote bags. Les commentaires débordent de nostalgie : Radio Caroline, Laser 558, le jeu du chat et de la souris des pirates néerlandais avec les autorités, et des recommandations de films comme The Boat That Rocked. Plus critiques, certains pointent que le site puise dans des archives existantes sans les créditer, soupçonnent une page « générée par IA sans amour » et suggèrent de plutôt donner à l'Internet Archive."
+    }
+  ]
+}

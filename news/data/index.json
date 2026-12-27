@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "title": "« Tout le monde construit, personne n'utilise » : HN face au trop-plein de logiciels, pendant que l'IA frontière tient sur un laptop",
+      "count": 12
+    },
+    {
       "date": "2026-12-26",
       "title": "Freenet 1.0 renaît, une backdoor découverte sur un laptop NixOS, et la confiance envers Anthropic questionnée",
       "count": 12
