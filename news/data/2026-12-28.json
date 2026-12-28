@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-28",
+  "title": "Verrouillage de l'IA, binaire chiffré dans Claude Desktop, SHA-512 qui s'effrite : HN interroge la confiance, pendant que Linux apprivoise les Mac",
+  "intro": "La confiance envers les labos d'IA est le fil rouge du jour : un billet à plus de 1 200 points dénonce le verrouillage progressif de l'IA de pointe par une poignée d'entreprises américaines, tandis qu'un binaire chiffré de vérification d'appareil découvert dans Claude Desktop enflamme les commentaires. Côté technique, une nouvelle attaque par collision entame les marges de SHA-512, et Linux sur Apple Silicon avance sur deux fronts avec le rapport Asahi 7.4 et des mesures d'autonomie spectaculaires du projet Aurora sur M4 Max. En toile de fond, le 40e Chaos Communication Congress bat son plein à Hambourg.",
+  "items": [
+    {
+      "title": "« Retirer l'échelle, verrouiller le futur » : la crainte d'une IA de pointe réservée à quelques-uns",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "hn": "https://news.ycombinator.com/item?id=51074546",
+      "points": 1206,
+      "comments": 543,
+      "summary": "Josh Strange s'inquiète de voir les modèles de frontière se refermer : restrictions d'usage croissantes et recherche qui ne serait bientôt possible qu'en étant salarié du bon département d'une poignée d'entreprises américaines. Le passage le plus discuté défend l'idée qu'une société « sans crime » serait condamnée à la stagnation — comment abolir l'esclavage ou obtenir le droit de vote des femmes sans enfreindre la loi de l'époque ? Les 500 commentaires se partagent entre ceux qui voient les labos retirer l'échelle après avoir bâti sur la recherche ouverte, et ceux qui jugent le vrai enjeu être l'indépendance : pouvoir changer de fournisseur plutôt que rivaliser avec lui."
+    },
+    {
+      "title": "Nouvelles attaques par collision sur SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "hn": "https://news.ycombinator.com/item?id=51072633",
+      "points": 571,
+      "comments": 175,
+      "summary": "Un article sur l'ePrint de l'IACR, cosigné par Hongbo Yu — déjà coauteure des attaques historiques de 2005 contre MD5 et SHA-1 —, pousse les collisions pratiques de SHA-512 à 38 de ses 80 étapes, contre 28 en 2024, le coût d'une collision à 38 étapes chutant de 2^99 à environ 2^53,6 (soit ~1 479 heures de GPU V100). La fonction complète n'est pas cassée, mais la vitesse du grignotage frappe les commentateurs. Le fil débat des marges de sécurité : certains prônent le « cryptomaxxing » (états internes et paramètres plus larges) ou SHAKE256, d'autres rappellent que la marge de 38 à 80 étapes reste énorme."
+    },
+    {
+      "title": "Un binaire chiffré de vérification d'appareil découvert dans Claude Desktop, Anthropic confirme",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "hn": "https://news.ycombinator.com/item?id=51080837",
+      "points": 319,
+      "comments": 99,
+      "summary": "Selon des analyses relayées sur X et GitHub, Claude Desktop pour Windows embarquait un binaire chiffré de 255 Ko (« umber-finch.bin ») sans clé de déchiffrement locale : activable côté serveur, il renvoyait à Anthropic un rapport d'empreinte de la machine lui-même chiffré, donc ininspectable même en observant le trafic réseau. Un ingénieur de l'entreprise aurait confirmé le dispositif, présenté comme une mesure anti-fraude visant les fermes de revente de comptes. Les commentaires se déchirent : télémétrie anti-abus banale comparable aux anti-cheat et aux services type Fingerprint ou Cloudflare pour les uns, code caché indéfendable et juridiquement douteux pour les autres."
+    },
+    {
+      "title": "« JSON Huang » : un algorithme pour parser du JSON sur GPU",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "hn": "https://news.ycombinator.com/item?id=51075712",
+      "points": 502,
+      "comments": 92,
+      "summary": "Derrière le jeu de mots sur le patron de Nvidia, un billet montre comment paralléliser le parsing JSON — réputé séquentiel — sur GPU grâce à des « parallel scans », l'auteur travaillant à dépasser simdjson en débit brut et en efficacité énergétique avec son parseur open source « pleasant ». Les commentateurs saluent la démonstration : une transformation des données peut réduire drastiquement la fraction séquentielle que la loi d'Amdahl semblait rendre indépassable. Le scepticisme porte sur la pratique : la latence des transferts vers le GPU réserverait l'intérêt aux gros documents ou aux lots, au-delà d'une dizaine de kilo-octets."
+    },
+    {
+      "title": "Asahi Linux : rapport de progression 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "hn": "https://news.ycombinator.com/item?id=51072336",
+      "points": 476,
+      "comments": 192,
+      "summary": "Le projet qui porte Linux sur les Mac Apple Silicon détaille notamment son travail sur la virtualisation — les puces Apple prétendent supporter SEIS et PMUv3 sans vraiment le faire, ce qui faisait exploser les VM invitées — et une plongée dans le Taptic Engine du trackpad, dont les vibrations peuvent être synchronisées pour créer des interférences constructives. Les commentaires louent des rapports « mines d'informations », mais pointent la dépendance persistante à une partition macOS et la lenteur du support des puces récentes. La question d'une concurrence émergente de projets alternatifs, parfois largement écrits avec des IA, traverse le fil."
+    },
+    {
+      "title": "M4 Max sous Linux : jusqu'à 2,8 fois l'autonomie, selon le projet Aurora",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "hn": "https://news.ycombinator.com/item?id=51080048",
+      "points": 242,
+      "comments": 108,
+      "summary": "Le projet Aurora revendique sur MacBook M4 Max une consommation au repos de 2,56 W sous Linux contre 4,78 W sous macOS, soit environ 39 heures d'autonomie en veille contre 21, grâce notamment à zéro réveil du GPU sur bureau statique et au cantonnement des tâches de fond aux cœurs efficients. Des commentateurs y voient l'ultime argument pour faire du MacBook sous Linux le meilleur laptop de développeur. Les sceptiques démontent la méthodologie : échantillons de 12 secondes extrapolés, faible luminosité, et un « 2,8× » calculé par rapport à la médiocre autonomie Linux antérieure plutôt que face à macOS."
+    },
+    {
+      "title": "Les puces IA de Nvidia absorbent 6 à 9 % de la capacité mondiale d'EUV, contre 1 % en 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "hn": "https://news.ycombinator.com/item?id=51073598",
+      "points": 376,
+      "comments": 298,
+      "summary": "Selon Epoch AI, la part de la lithographie en ultraviolet extrême — le procédé clé des puces de pointe, fourni par le seul ASML — consommée par les accélérateurs de Nvidia a été multipliée par six à neuf en trois ans. Beaucoup de commentateurs s'attendaient paradoxalement à plus et s'interrogent sur ce qui occupe les 91 % restants, entre smartphones, CPU et autres GPU. Le fil souligne aussi la fragilité d'une chaîne d'approvisionnement mondiale suspendue à une unique entreprise néerlandaise, et spécule sur la marge de progression restante de la demande IA."
+    },
+    {
+      "title": "J'ai passé 4 jours à essayer de simuler une souris humaine",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "hn": "https://news.ycombinator.com/item?id=51035710",
+      "points": 362,
+      "comments": 106,
+      "summary": "Un développeur raconte ses tentatives pour générer des mouvements de souris assez « humains » pour tromper les systèmes anti-bots : même page, même bouton, seul change qui clique. Les commentaires y voient une course aux armements aussi fascinante que vaine, d'autant que des bibliothèques comme OxyMouse industrialisent déjà l'exercice et qu'un praticien affirme que l'empreinte GPU et les polices système pèsent bien plus que la trajectoire du curseur. Savoureux effet de bord : les adeptes de la navigation au clavier comprennent enfin pourquoi les CAPTCHA les harcèlent, et certains prédisent que la question s'évaporera quand les agents parleront aux agents."
+    },
+    {
+      "title": "Un nouveau test de selles détecte 90 % des cancers colorectaux",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "hn": "https://news.ycombinator.com/item?id=51076855",
+      "points": 329,
+      "comments": 127,
+      "summary": "Un test fondé sur le microbiome intestinal afficherait 90 % de sensibilité pour le cancer colorectal, maladie où le dépistage précoce change tout. La discussion tempère fortement l'enthousiasme : un commentateur a recalculé les chiffres depuis le dépôt de données du laboratoire et obtient une spécificité d'environ 33 % — deux personnes saines sur trois testeraient positif —, loin du Cologuard existant (~94 % de sensibilité) et de la coloscopie, quasi parfaite en spécificité. Le fil se transforme en plaidoyer pour le dépistage organisé par courrier et pour ne jamais laisser un médecin balayer des symptômes persistants, « trop jeune » ou pas."
+    },
+    {
+      "title": "Il était l'un des hommes les plus recherchés au monde, alors il s'est acheté un pays d'Afrique de l'Ouest",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "hn": "https://news.ycombinator.com/item?id=51072509",
+      "points": 321,
+      "comments": 170,
+      "summary": "Ce reportage du Pulitzer Center suit Jos Leijdekkers, dit « Bolle Jos », baron néerlandais de la cocaïne réfugié en Sierra Leone, où ses investissements massifs lui ont acheté protection et respectabilité — le président du pays a d'ailleurs récemment reconnu sa présence, et la récompense pour sa capture est montée à deux millions d'euros. Les commentaires s'étonnent de la clémence passée de la justice néerlandaise (six ans pour avoir tiré sur deux hommes, quatre effectués). D'autres renvoient l'Occident à son histoire : Miami bâtie sur l'argent de la cocaïne, l'Empire britannique premier narcotrafiquant de l'histoire avec l'opium."
+    },
+    {
+      "title": "« Model_Citizens » : le 40e Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "hn": "https://news.ycombinator.com/item?id=51074580",
+      "points": 237,
+      "comments": 111,
+      "summary": "Le congrès annuel du Chaos Computer Club fête sa 40e édition à Hambourg, entre Noël et le Nouvel An, sous le thème « Model_Citizens ». Les habitués s'échangent leurs programmes — Max Schrems sur le détricotage du RGPD par l'« Omnibus » européen, dont l'étude d'impact ignorerait la vie privée comme droit fondamental, du fuzzing, de la vérification formelle en Lean. Le fil oscille entre tendresse et frustration : des talks jugés moins denses qu'avant pour certains, toujours excellents pour d'autres, et des billets partis en à peine plus d'une seconde, au grand dam de ceux qui restent aux rediffusions."
+    },
+    {
+      "title": "Tinyapps.org : un catalogue de logiciels de moins de 1,44 Mo pour Windows et Mac",
+      "url": "https://tinyapps.org/",
+      "hn": "https://news.ycombinator.com/item?id=51073734",
+      "points": 350,
+      "comments": 74,
+      "summary": "Ce site recense des logiciels tenant sous la barre symbolique des 1,44 Mo — la capacité d'une disquette 3,5 pouces — à rebours des applications Electron obèses. Le fil déborde de nostalgie : newsletters shareware des années 90 rachetées par CNET, modems 28,8k, et un logiciel d'animation 3D de 1,19 Mo pour Windows 98. Les puristes chipotent sur la mesure — un binaire minuscule lié dynamiquement triche face à un exécutable statique — et beaucoup parient qu'en retirant télémétrie, publicité et analytics, la plupart des programmes modernes maigriraient spectaculairement."
+    }
+  ]
+}
