@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-29",
+  "title": "La fronde anti-Anthropic occupe tout le haut de HN, pendant que les man-pages Linux perdent leur mainteneur et qu'Ansible Galaxy se fait pirater",
+  "intro": "Journée exceptionnelle : quatre des neuf premières places de Hacker News sont occupées par la colère contre Anthropic, entre accusations de bannissements de chercheurs, appels à « DeClaude », outil de détection du binaire caché de Claude Desktop et mea culpa officiel de l'entreprise. En parallèle, deux coups durs pour l'infrastructure du libre : les man-pages Linux ne sont plus maintenues faute de financement, et le registre officiel d'Ansible a subi une compromission majeure. OpenSSH 10.7 accélère de son côté le virage post-quantique, et le 40e Chaos Communication Congress continue de livrer ses pépites, du terminal Starlink désossé aux réflexions d'un ingénieur de DeepSeek.",
+  "items": [
+    {
+      "title": "« Anthropic vole le travail des chercheurs et bannit leurs comptes ? »",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "hn": "https://news.ycombinator.com/item?id=51086611",
+      "points": 1902,
+      "comments": 553,
+      "summary": "Un post X accusant Anthropic de s'approprier le travail de chercheurs et de bannir leurs comptes atteint près de 2 000 points, score rarissime, dans la foulée de l'affaire du binaire caché de Claude Desktop. Le fil de 550 commentaires s'organise autour de la riposte pratique : diversifier les fournisseurs (Mistral, OpenRouter, modèles locaux) et archiver ses traces d'agents — un commentateur affirme que commontraces.org a reçu environ 1,25 milliard de tokens de transcriptions en une semaine. Le débat de fond oppose ceux qui croient à la sincérité du discours sécuritaire d'Anthropic et ceux qui y voient un verrouillage cynique, plusieurs reliant le durcissement au calendrier de l'IPO."
+    },
+    {
+      "title": "« Time to DeClaude » : un site appelle à quitter les produits Anthropic",
+      "url": "https://de-claude.net/",
+      "hn": "https://news.ycombinator.com/item?id=51093837",
+      "points": 1398,
+      "comments": 311,
+      "summary": "Dans la lignée des campagnes « DeGoogle », un site appelle à abandonner Claude et recense des alternatives ; les commentateurs y ajoutent d'autres projets du même type comme AnthropicToZero ou Open Artifacts. La discussion mêle griefs vérifiés et rumeurs sans source (un commentateur évoque des propos prêtés à un employé, sans qu'aucune référence ne soit fournie), et débat des coûts réels de migration : certains jugent les entreprises verrouillées, d'autres rappellent que les couches de routage rendent les modèles interchangeables. Une partie du fil se demande si cette vague de colère est organique ou entretenue, quelques-uns qualifiant le site lui-même de contenu généré par IA."
+    },
+    {
+      "title": "Un outil pour vérifier si le test caché de Claude Desktop a tourné sur votre machine",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "hn": "https://news.ycombinator.com/item?id=51093851",
+      "points": 780,
+      "comments": 276,
+      "summary": "Suite directe de la découverte du binaire chiffré « umber-finch » : un outil open source permet de vérifier si le module de vérification d'appareil s'est exécuté localement. Selon les analyses citées dans le fil, le module remontait notamment des détails matériels et TPM, adresses IP et ports en écoute, noms d'utilisateur, variables d'environnement, logiciels de sécurité et DLL chargées, au plus une fois par 24 heures. Les commentaires s'affrontent sur la qualification — anti-fraude banal comparable aux anti-cheat pour les uns, logiciel espion pour les autres — et sur la légalité : plusieurs notent que les lois américaines exemptent souvent la détection de fraude, même non divulguée."
+    },
+    {
+      "title": "Anthropic répond : « Retrait d'un test de prévention de la fraude de Claude »",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "hn": "https://news.ycombinator.com/item?id=51097445",
+      "points": 134,
+      "comments": 116,
+      "summary": "L'article de support officiel reconnaît un « test de prévention de la fraude » mené du 15 au 27 décembre sur moins de 10 % des comptes Free, Pro, Max et Ultra de Claude Desktop, avec identifiants d'appareil hachés, specs matérielles et infos réseau collectés ; les données seraient en cours de suppression et un test similaire sur iOS et Android a été désactivé. Les commentateurs jugent la réponse évasive : impossible de savoir si son propre compte était concerné, et « moins de 10 % » d'une base de centaines de millions d'utilisateurs peut représenter des millions de machines. L'exclusion des comptes Team et Enterprise est largement lue comme un traitement de seconde classe des particuliers, et beaucoup y voient un « désolés de s'être fait prendre » plutôt que des excuses."
+    },
+    {
+      "title": "Du claymation dans le navigateur avec Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "hn": "https://news.ycombinator.com/item?id=51090336",
+      "points": 707,
+      "comments": 119,
+      "summary": "Un outil web construit sur Three.js permet de modeler de la pâte virtuelle et d'animer image par image, façon stop-motion, sans installation ni téléversement. Le fil déborde de nostalgie pour les cartes d'acquisition et caméscopes des années 90, mais vire au débat esthétique : pour beaucoup, l'effort artisanal est précisément ce qui fait la valeur du claymation, et le rendu « trop parfait », sans traces de doigts, trahit l'époque. D'autres défendent un jouet inoffensif et bien conçu, apprécié des enfants, et refusent le procès en « slop »."
+    },
+    {
+      "title": "Les man-pages Linux ne sont plus maintenues, faute de financement",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "hn": "https://news.ycombinator.com/item?id=51093501",
+      "points": 687,
+      "comments": 333,
+      "summary": "Un message sur la liste de diffusion, relayé par LWN, annonce que le projet des man-pages Linux — la documentation de référence du système — n'est plus maintenu faute de financement. Les 330 commentaires glissent vite vers la question qui fâche : faut-il confier la documentation aux LLM ? Les critiques jugent les docs générées verbeuses et parfois fausses, au point que la relecture coûte autant que l'écriture, tandis que d'autres y voient un problème de méthode. Beaucoup rappellent qu'un humain doit rester responsable du contenu, et que les entreprises d'IA profitent de la documentation libre sans jamais la financer."
+    },
+    {
+      "title": "OpenSSH 10.7 : cap sur le post-quantique",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "hn": "https://news.ycombinator.com/item?id=51087429",
+      "points": 535,
+      "comments": 146,
+      "summary": "La version 10.7 change la clé par défaut de ssh-keygen (ECDSA P-384 au lieu d'Ed25519), ajoute des signatures composites post-quantiques ML-DSA-87/ECDSA, retire la compression du protocole et embarque « plus de commits que durant toute l'année 2025 », en partie grâce à des scanners de bugs à base de LLM. Le projet assume vouloir migrer rapidement vers la cryptographie post-quantique et déprécier d'abord les algorithmes classiques les plus faibles. Les commentaires se divisent entre calculs détaillés du coût réel d'une attaque sur P-256, partisans du « capturer maintenant, déchiffrer plus tard » qui justifie l'urgence, et sceptiques qui flairent le battage entretenu par les vendeurs."
+    },
+    {
+      "title": "Compromission majeure d'Ansible Galaxy, le registre officiel d'Ansible",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "hn": "https://news.ycombinator.com/item?id=51090466",
+      "points": 487,
+      "comments": 121,
+      "summary": "Selon un avis du forum Ansible cité dans le fil, l'attaque remonte au 7 décembre : toute organisation ayant téléchargé des collections Galaxy depuis cette date, directement ou via miroir, est invitée à en vérifier l'intégrité, et le registre a servi des erreurs 503 pendant l'incident. Les commentateurs reprochent à Red Hat de ne publier ni périmètre, ni liste de paquets touchés, ni hashes, rendant l'exposition impossible à évaluer. La discussion élargit au risque systémique des registres de paquets — lockfiles avec checksums, vendoring, miroirs internes, délais de carence avant mise à jour — et débat du rôle de l'IA comme multiplicateur d'attaques existantes plutôt que créatrice de nouvelles."
+    },
+    {
+      "title": "« Fraude » : un mur de la honte consacré à Anthropic",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "hn": "https://news.ycombinator.com/item?id=51093899",
+      "points": 458,
+      "comments": 93,
+      "summary": "Une page statique hébergée sur GitHub compile posts et tweets à charge contre Anthropic et Claude — d'après les commentateurs, un instantané de quelques éléments datés du 20 décembre plutôt qu'un flux vivant, visiblement « vibe-codé » et bogué sur mobile. Une partie du fil s'étonne qu'un site aussi sommaire atteigne le sommet de HN, quand d'autres répondent que HN lui-même déborde déjà de couverture négative. À la question « pourquoi Anthropic et pas OpenAI ou Google ? », les réponses invoquent son statut de leader perçu et ses décisions récentes, certains réclamant des murs équivalents pour chaque laboratoire."
+    },
+    {
+      "title": "Dans la tête d'un ingénieur de DeepSeek",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "hn": "https://news.ycombinator.com/item?id=51093131",
+      "points": 365,
+      "comments": 198,
+      "summary": "Une réflexion personnelle de fin d'année d'un ingénieur de DeepSeek, traduite du chinois, où l'auteur confie son anxiété face au rythme de l'IA et explique rester parce que les idéaux du laboratoire — une IA qui améliore la vie des gens ordinaires — sont les plus proches des siens ; un commentateur note que la traduction adoucit l'original, qui qualifie l'« âge d'or » d'illusion. Le fil compare ces idéaux affichés à la rhétorique d'Anthropic, les sceptiques rappelant les accusations de distillation visant les laboratoires chinois. Les autres gros débats : modèles ouverts en local contre centres de données, et censure, avec des tests contradictoires de la question de Tiananmen selon les versions de DeepSeek."
+    },
+    {
+      "title": "Qu'est-ce qui entre dans le domaine public en 2027 ?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "hn": "https://news.ycombinator.com/item?id=51092981",
+      "points": 349,
+      "comments": 113,
+      "summary": "Le panorama annuel de la Public Domain Review : Agatha Christie se libère en 2027 dans les pays à « vie + 50 ans » (il faudra attendre 2047 ailleurs), une douzaine de cartoons de Mickey supplémentaires tombent aux États-Unis — dont le premier avec Pluto — et les commentateurs guettent les Dracula et Frankenstein de 1931. Le fil s'attarde sur le casse-tête des polices de caractères : les États-Unis ne protègent pas les dessins de lettres mais bien les fichiers de fontes comme logiciels, l'UE protège davantage les formes. Beaucoup jugent les durées actuelles excessives et proposent des extensions payantes à tarif croissant, sur le modèle des annuités de brevets."
+    },
+    {
+      "title": "40C3 : une odyssée SpaceX — pirater le terminal utilisateur Starlink",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "hn": "https://news.ycombinator.com/item?id=51086990",
+      "points": 293,
+      "comments": 70,
+      "summary": "Au Chaos Communication Congress, des chercheurs présentent une chaîne d'exploitation complète contre le terminal utilisateur Starlink, signalée à SpaceX — qui aurait corrigé la faille du démon TFTP le jour même du rapport. Selon les commentateurs, l'entreprise aurait versé 100 000 dollars de prime et invité deux étudiants à Redmond pour durcir le reste de la pile (PAC, MDWE, seccomp), même si le noyau, lui, n'a pas été mis à jour. Le fil salue une réactivité rare face aux vendeurs d'IoT habituels, avant de dériver en débat polarisé sur Musk et ses entreprises."
+    }
+  ]
+}

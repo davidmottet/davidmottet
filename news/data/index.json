@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "title": "La fronde anti-Anthropic occupe tout le haut de HN, pendant que les man-pages Linux perdent leur mainteneur et qu'Ansible Galaxy se fait pirater",
+      "count": 12
+    },
+    {
       "date": "2026-12-28",
       "title": "Verrouillage de l'IA, binaire chiffré dans Claude Desktop, SHA-512 qui s'effrite : HN interroge la confiance, pendant que Linux apprivoise les Mac",
       "count": 12
