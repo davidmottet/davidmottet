@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "title": "Noël agité : code de Gemini exfiltré chez Google, root via un bug glibc de 26 ans, et des maths millénaires en Lean",
+      "count": 12
+    },
+    {
       "date": "2026-12-29",
       "title": "La fronde anti-Anthropic occupe tout le haut de HN, pendant que les man-pages Linux perdent leur mainteneur et qu'Ansible Galaxy se fait pirater",
       "count": 12

@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-30",
+  "title": "Noël agité : code de Gemini exfiltré chez Google, root via un bug glibc de 26 ans, et des maths millénaires en Lean",
+  "intro": "La sécurité domine cette fin d'année : Google révèle qu'un intrus a copié du code de deux modèles Gemini pendant les fêtes, pendant qu'une faille vieille de 26 ans dans la glibc offre root en local et qu'une corruption mémoire à distance frappe le noyau Linux. En parallèle, un dépôt anonyme en Lean prétend formaliser la réciprocité de Langlands et la Grande Hypothèse de Riemann, et les petits modèles de langage locaux continuent de progresser. Côté culture, HN débat des jeux « vibe-codés » qui se ressemblent tous et redécouvre 1 700 cassettes de raves sur Internet Archive.",
+  "items": [
+    {
+      "title": "Google : exfiltration non autorisée depuis un environnement de test",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn": "https://news.ycombinator.com/item?id=51104011",
+      "points": 1575,
+      "comments": 793,
+      "summary": "Alphabet a déclaré à la SEC qu'un attaquant a copié du code lié aux modèles Gemini 4 « Hydrogen » et « Carbon » les 24 et 25 décembre, en exploitant un identifiant d'employé pour accéder à un environnement de test cloud isolé. Google affirme qu'aucune donnée client ou utilisateur n'a été touchée, mais ne dit ni qui est derrière l'intrusion ni quel volume de code est parti. Les commentaires saluent une transparence rare pour un incident sans fuite de données personnelles, s'amusent de ce « passage en open source forcé », et notent que la perte de code propriétaire reste un coup dur même si les poids des modèles ne semblent pas concernés."
+    },
+    {
+      "title": "Un bug de 26 ans dans la glibc donne root sans mot de passe",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "hn": "https://news.ycombinator.com/item?id=51109070",
+      "points": 862,
+      "comments": 348,
+      "summary": "La CVE-2026-136270 (CVSS 7.8), présente depuis glibc 2.2 (novembre 2000) jusqu'à 2.44, vient du fait que la variable d'environnement OUTPUT_CHARSET n'est pas purgée en mode « secure execution » : un utilisateur local peut la manipuler pour détourner la conversion de caractères des binaires setuid et obtenir root. Le correctif est prévu pour glibc 2.45 et des paquets corrigés sont déjà disponibles chez Debian et Ubuntu (redémarrage conseillé). Les commentaires y voient l'archétype des « opérations sur chaînes maléfiques » (liste noire incomplète, options de charset programmables) et débattent de la découverte de vulnérabilités assistée par IA dans les vieilles bases de code C."
+    },
+    {
+      "title": "L'électricité européenne en direct",
+      "url": "https://380kv.eu/",
+      "hn": "https://news.ycombinator.com/item?id=51106419",
+      "points": 625,
+      "comments": 252,
+      "summary": "Une carte interactive montre en temps réel le mix électrique de chaque pays européen, les flux transfrontaliers et les prix : on y voit la France à ~65 % de nucléaire exporter des gigawatts vers ses voisins, l'Allemagne dominée par l'éolien ou l'Italie par le gaz. Les commentaires soulignent des détails savoureux : la Suisse qui achète du courant français à 30 €/MWh pour en vendre à l'Italie à 65 €/MWh, ou le Royaume-Uni qui a payé 1,4 million de livres en une journée pour écrêter son éolien. Le débat tourne autour du manque d'interconnexions, notamment entre l'Espagne solaire et le reste du continent."
+    },
+    {
+      "title": "Marlin-4B : un modèle de 2,6 Go qui revendique de battre Mistral 24B et Gemma 12B à 115 tokens/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "hn": "https://news.ycombinator.com/item?id=51105330",
+      "points": 476,
+      "comments": 123,
+      "summary": "Simeron publie sous Apache-2.0 un modèle de 4 milliards de paramètres (2,6 Go quantifié), dérivé de Qwen3.5-4B, avec une mémoire KV récurrente « sans paramètre supplémentaire » qui garde le raisonnement court et interne : 66 % de moyenne sur six benchmarks et ~115 tokens/s sur un Mac M4 Max. Les auteurs sont venus répondre dans le fil. Les commentaires relativisent : les modèles « battus » (Mistral 3 24B, Gemma 3 12B) datent de 2025, et Gemma 4 E4B ferait mieux sur plusieurs benchmarks — mais beaucoup saluent la tendance des petits modèles locaux spécialisés."
+    },
+    {
+      "title": "Réciprocité de Langlands pour GL_n et Grande Hypothèse de Riemann : un dépôt anonyme en Lean",
+      "url": "https://github.com/constantterm/gln",
+      "hn": "https://news.ycombinator.com/item?id=51102377",
+      "points": 306,
+      "comments": 208,
+      "summary": "Un dépôt GitHub anonyme publie une formalisation en Lean qui revendique, entre autres, la réciprocité de Langlands pour GL_n sur les corps de nombres, la Grande Hypothèse de Riemann et la conjecture de Fontaine-Mazur — des résultats parmi les plus convoités des mathématiques. Des limiers de HN attribuent le dépôt à Levent Alpoge ou ses collaborateurs, dont il complèterait une publication antérieure partiellement caviardée. Si la preuve tient, un commentateur estime qu'elle réglerait une demi-douzaine de problèmes ouverts majeurs ; le fil débat aussi de ce que l'IA change à la recherche mathématique, la vérification formelle rendant la validation presque instantanée."
+    },
+    {
+      "title": "Pourquoi tout le monde fabrique le même jeu ?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "hn": "https://news.ycombinator.com/item?id=51110905",
+      "points": 389,
+      "comments": 260,
+      "summary": "Un billet observe la vague de petits jeux quasi identiques produits avec des assistants de code IA, et pointe les incitations des abonnements (quotas à consommer avant le reset des fêtes) qui poussent à produire vite plutôt que différent. Les commentaires relativisent avec l'histoire : les communautés RPG Maker d'il y a vingt ans produisaient déjà les mêmes clones de Final Fantasy, dont 90 % ne dépassaient jamais le stade de la démo. D'autres témoignent que, même avec l'IA, finir un jeu jouable reste long — et demandent où sont les jeux « one-shotés » qui s'améliorent vraiment ensuite."
+    },
+    {
+      "title": "1 700 cassettes de raves mises en ligne sur Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "hn": "https://news.ycombinator.com/item?id=51104263",
+      "points": 405,
+      "comments": 131,
+      "summary": "Environ 1 700 enregistrements de soirées rave numérisés depuis des cassettes ont été versés sur Internet Archive, un trésor pour les amateurs de la scène des années 90. Dans le fil, un lecteur enthousiaste a déjà construit ravetapes.party, une radio en ligne qui pioche dans l'archive. On y débat du choix du MP3 plutôt qu'un format sans perte, on cherche des archives vidéo équivalentes, et on réclame une sélection des meilleures bandes tant la masse est intimidante."
+    },
+    {
+      "title": "Ask HN : les meilleurs livres courts mais denses en information ?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "hn": "https://news.ycombinator.com/item?id=51109767",
+      "points": 390,
+      "comments": 293,
+      "summary": "Un fil de recommandations qui a enflammé HN : reviennent souvent la collection « A Very Short Introduction » d'Oxford, « The C Programming Language » de Kernighan et Ritchie (160 pages qui suffisent à tout un langage), le Tractatus de Wittgenstein ou « Seeing Like a State » de James Scott. Un contrepoint apprécié rappelle qu'il faut optimiser l'information par heure de lecture et non par page : certains livres courts se lisent lentement. Une mine de listes de lecture pour commencer l'année."
+    },
+    {
+      "title": "ConfusedTCP : corruption mémoire à distance du noyau Linux en configuration par défaut",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "hn": "https://news.ycombinator.com/item?id=51109304",
+      "points": 181,
+      "comments": 31,
+      "summary": "Un avis publié sur oss-security décrit une corruption de mémoire noyau déclenchable à distance sur des machines Linux en configuration par défaut, liée au traitement mêlé d'IPv4 et d'IPv6 (sockets à adresses IPv4 mappées). Point noir relevé dans les commentaires : au 29 décembre, les branches stables 6.12, 6.6 et 6.1 n'avaient pas encore de correctif, de quoi gâcher les vacances des admins. Une mitigation temporaire par règle iptables (filtrage de certains paquets ICMP) circule dans le fil — attention, la version de l'archive de la liste est tronquée et un commentaire donne la commande corrigée."
+    },
+    {
+      "title": "Petits, bizarres, attachants : construire des modèles de langage à partir de zéro [vidéo 40C3]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "hn": "https://news.ycombinator.com/item?id=51106023",
+      "points": 248,
+      "comments": 27,
+      "summary": "Au 40e Chaos Communication Congress, la linguiste computationnelle Aurélie Herbelot montre comment entraîner soi-même de minuscules modèles de langage (~10 millions de paramètres) sur quelques centaines de milliers de mots, dont son chatbot « Botchen », par souci d'indépendance vis-à-vis des grands labos. Les commentaires discutent de ce que ces mini-modèles n'arrivent pas à exprimer (négation, quantification, modalité) et de la faisabilité de l'exercice sur un GPU grand public. Un plaidoyer pour comprendre la technologie en la refaisant en petit."
+    },
+    {
+      "title": "L'ingénieur japonais du QR code s'est inspiré des parties de go avec son père",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "hn": "https://news.ycombinator.com/item?id=51106581",
+      "points": 220,
+      "comments": 27,
+      "summary": "Le Mainichi raconte comment Masahiro Hara (Denso Wave) a conçu le QR code en pensant aux grilles de go qu'il pratiquait avec son père. Pour que le code soit repérable au milieu d'une page, son équipe a dépouillé quelque 6 000 pages imprimées pendant trois mois afin de trouver un motif quasi absent de l'imprimé : le ratio noir-blanc 1:1:3:1:1 des carrés de repérage. Les commentaires apprécient l'anecdote du projet demandé, accordé et livré en deux ans, et regrettent en passant que les QR codes ne soient pas déchiffrables par un humain."
+    },
+    {
+      "title": "ChatGPT n'est pas votre ami",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "hn": "https://news.ycombinator.com/item?id=51112813",
+      "points": 125,
+      "comments": 135,
+      "summary": "Un billet invité sur le blog du philosophe Eric Schwitzgebel soutient qu'un LLM ne peut pas être un ami : pas de réciprocité, pas d'attachement réel, une « amitié » qui change du tout au tout selon quelques mots de prompt. Le fil HN est partagé : certains invoquent l'analogie du chien (une relation réelle sans certitude sur ce que ressent l'autre), d'autres rappellent que les liens affectifs avec des machines sont documentés de longue date et profitent surtout à l'humain qui s'attache. Les plus sceptiques jugent la flagornerie des chatbots simplement agaçante."
+    }
+  ]
+}
