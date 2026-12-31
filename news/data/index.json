@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "title": "Ladybird débarque sur Windows, NIST enterre P-256 et Ed25519, et HN fait « triper » ses agents IA",
+      "count": 12
+    },
+    {
       "date": "2026-12-30",
       "title": "Noël agité : code de Gemini exfiltré chez Google, root via un bug glibc de 26 ans, et des maths millénaires en Lean",
       "count": 12

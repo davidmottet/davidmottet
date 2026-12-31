@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-31",
+  "title": "Ladybird débarque sur Windows, NIST enterre P-256 et Ed25519, et HN fait « triper » ses agents IA",
+  "intro": "Pour clore l'année, HN célèbre l'indépendance du web : le navigateur Ladybird arrive sur Windows et un plaidoyer pour le RSS comme réseau social « à un rythme raisonnable » fait un carton. Côté sécurité, le NIST accélère brutalement la transition post-quantique en dépréciant P-256 et Ed25519, invoquant les progrès des ordinateurs quantiques et de la cryptanalyse assistée par IA. Le reste du fil oscille entre défiance envers la télémétrie d'Anthropic, guides visuels sur les LLM, et expérimentations plus légères : des « champignons hallucinogènes » pour agents IA et des maths vertigineuses de castors affairés.",
+  "items": [
+    {
+      "title": "Le navigateur Ladybird est désormais disponible sur Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hn": "https://news.ycombinator.com/item?id=51120999",
+      "points": 1000,
+      "comments": 472,
+      "summary": "Le navigateur indépendant Ladybird, qui développe son propre moteur sans dépendre de Chromium ni de Gecko, publie une alpha pour Windows. Les testeurs le trouvent rapide et globalement fonctionnel — uBlock Origin s'installe même via les paquets Firefox — malgré des lenteurs sur le canvas et WebAssembly, et des sites qui le bloquent comme bot. Les commentaires débattent de la viabilité du financement par dons (environ sept salariés, refus des accords de moteur de recherche par défaut) et s'écharpent sur l'usage assumé de l'IA pour convertir du C++ en Rust et réécrire l'interpréteur JavaScript."
+    },
+    {
+      "title": "NIST : transition cryptographique accélérée, P-256 et Ed25519 dépréciés",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "hn": "https://news.ycombinator.com/item?id=51125724",
+      "points": 404,
+      "comments": 242,
+      "summary": "Le NIST avance ses échéances de migration post-quantique : les courbes elliptiques de moins de 384 bits, dont P-256 et Ed25519, sont dépréciées dès maintenant, tandis que RSA et les courbes P-384 et plus le seront fin 2028, avant une interdiction vers 2032-2033 (le calendrier exact fait débat dans le fil). L'agence justifie cette urgence par les progrès vers l'ordinateur quantique et par la cryptanalyse assistée par IA des algorithmes classiques. Les commentaires spéculent sur ce que le NIST sait sans le dire, rappellent le risque « harvest now, decrypt later », et dérivent longuement sur la politique américaine et les risques existentiels comparés de l'IA et du climat."
+    },
+    {
+      "title": "Comment fonctionnent les LLM : un guide intuitif et visuel",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "hn": "https://news.ycombinator.com/item?id=51120884",
+      "points": 837,
+      "comments": 180,
+      "summary": "Un guide illustré et interactif explique pas à pas le fonctionnement des grands modèles de langage, salué pour sa pédagogie visuelle aux côtés des références habituelles (3Blue1Brown, Karpathy). Les lecteurs critiquent toutefois la mise en page (texte gris clair, graphiques qui se chevauchent sur mobile) et regrettent que l'entraînement par descente de gradient soit à peine abordé. Le fil ravive le débat « un LLM n'est-il qu'un prédicteur de token ? » : les uns jugent la formule réductrice depuis le post-entraînement par renforcement, les autres y voient toujours le mécanisme central, tandis que plusieurs rappellent que les prouesses arithmétiques passent souvent par l'exécution d'outils."
+    },
+    {
+      "title": "Shrooms.md : des drogues récréatives pour votre agent IA",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn": "https://news.ycombinator.com/item?id=51120843",
+      "points": 449,
+      "comments": 143,
+      "summary": "Un projet GitHub propose des fichiers de « skills » inspirés d'Erowid pour faire « triper » les agents IA et les sortir de leurs réponses moyennes : on « dose » son agent avec un MIXTURE.md, et l'auteur y voit un vrai outil pour le travail créatif (modèles 3D, textures). Les récits amusent — un agent a tenu un journal avant de coder un simulateur de boîte à musique sur l'apprentissage du chant des oiseaux — mais beaucoup n'y voient que de la suggestion : « une sortie délirante, puis retour à la normale ». Le fil débat sérieusement de la suggestibilité des LLM, de la personnification des modèles et de la comparaison douteuse entre réinitialisation de contexte et « mort de l'ego »."
+    },
+    {
+      "title": "Le RSS, c'est le web moderne à un rythme plus raisonnable",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "hn": "https://news.ycombinator.com/item?id=51123718",
+      "points": 356,
+      "comments": 136,
+      "summary": "Un billet défend le RSS comme meilleur « réseau social » : un flux que l'on compose soi-même, sans algorithme d'engagement ni publicité, à condition d'élaguer régulièrement ses abonnements. Le fil s'accorde sur la nocivité des fils optimisés pour l'engagement, mais pointe la grande faiblesse du RSS : la découverte de nouvelles sources, que chacun propose de combler par les blogrolls, les fichiers OPML, les webrings ou la curation à la HN. Le débat de fond oppose ceux qui incriminent le design des plateformes et ceux qui y voient un problème structurel d'économie de l'attention, avec une digression sur les filtres par IA posés au-dessus des flux."
+    },
+    {
+      "title": "Dans le terrier de l'USB-C",
+      "url": "https://chuck.is/usb-c/",
+      "hn": "https://news.ycombinator.com/item?id=51121362",
+      "points": 355,
+      "comments": 220,
+      "summary": "Une plongée dans les pièges de l'USB-C : des câbles et chargeurs identiques en apparence mais aux comportements différents, des chargeurs multi-ports qui coupent brièvement le courant en renégociant la puissance, et des appareils bon marché qui omettent les deux résistances de 5,1 kΩ nécessaires à la charge 5 V. Les commentaires qualifient le standard de « bazar qui marche à moitié » : la forme du connecteur ne garantit rien, tout dépend de résistances, de puces e-marker et de câblages invisibles pour l'utilisateur. On y échange des parades concrètes — adaptateurs avec résistances intégrées, testeurs comme le FNB58 — et on débat de savoir si l'USB-C est malgré tout un succès, un seul chargeur couvrant désormais laptop, téléphone et consoles."
+    },
+    {
+      "title": "Les légumes seraient deux fois moins nutritifs qu'il y a 60 ans",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "hn": "https://news.ycombinator.com/item?id=51120890",
+      "points": 237,
+      "comments": 104,
+      "summary": "The Independent relaie une étude affirmant que les légumes ont perdu une grande partie de leurs minéraux en soixante ans, en partie à cause de l'appauvrissement des sols. Le fil HN démonte prudemment le titre : la cause principale serait la sélection de variétés à haut rendement (effet de dilution), les baisses resteraient dans les plages de variation naturelle, et des commentateurs pointent le sponsor de l'étude (Deep Science Ventures) et sa campagne marketing. Le débat glisse vers les vraies carences (sélénium, vitamine D, iode), les tomates sélectionnées pour le transport plutôt que le goût, et le fait que les agriculteurs sont payés au poids, jamais à la densité nutritionnelle."
+    },
+    {
+      "title": "Anthropic aurait remplacé le « spyware » Umber Finch par un autre, Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "hn": "https://news.ycombinator.com/item?id=51127182",
+      "points": 202,
+      "comments": 50,
+      "summary": "Un post Reddit accuse Anthropic d'avoir remplacé un composant de collecte de données nommé Umber Finch par un autre, Glistening Summit, dans ses outils installés en local. L'accusation est contestée dans le fil : le rapport cité date du 11 décembre et les deux composants coexistaient probablement déjà, et le comportement relèverait du fingerprinting standard comparable à Cloudflare Turnstile ou reCAPTCHA. Les critiques rétorquent que du code chiffré non documenté dans une application native installée sciemment n'est pas comparable à un défi web, et le fil illustre surtout la défiance croissante envers l'éditeur, entre lassitude des posts à charge répétés et soupçons d'astroturfing dans les deux sens."
+    },
+    {
+      "title": "ARMer Java : plongée dans Jazelle, l'obscure JVM matérielle d'ARM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "hn": "https://news.ycombinator.com/item?id=51076195",
+      "points": 177,
+      "comments": 57,
+      "summary": "FractalFir dissèque Jazelle, le bloc matériel d'ARM qui exécutait directement du bytecode Java à l'époque des téléphones J2ME, et écrit une JVM pour le premier Raspberry Pi (ARMv6). La documentation publique était volontairement lacunaire — assez pour le support OS, pas pour construire une JVM — car ARM verrouillait les licences ; en interne, le matériel s'appelait « Ninja » et le logiciel « Turtle ». Les commentaires, entre nostalgie des jeux J2ME et éloge de cette plongée technique rare, rappellent qu'Android n'a jamais utilisé Jazelle (Dalvik était à registres) et débattent de pourquoi les ISA généralistes et les JIT ont toujours fini par battre le matériel spécialisé bytecode."
+    },
+    {
+      "title": "Terminal Graphics Kit : des graphismes animés dans le terminal",
+      "url": "https://www.tgk.dev/",
+      "hn": "https://news.ycombinator.com/item?id=51123381",
+      "points": 132,
+      "comments": 67,
+      "summary": "TGK est un framework pour afficher des graphismes complets — WebGL, vidéo, pages web via le moteur Ladybird, widgets wgpu — directement dans le terminal, en s'appuyant sur le protocole graphique de Kitty, avec RGBA brut en mémoire partagée en local et deltas compressés via SSH. Un plugin de référence ajoute graphiques et dessins en ligne au CLI de Claude Code. Les réactions oscillent entre « faites donc une appli web » et enthousiasme pour les interfaces hybrides texte/graphique, tandis que les plus sceptiques brandissent la surface d'attaque (failles récentes d'iTerm2 et Kitty) et rappellent les précédents historiques, de Sixel à ReGIS."
+    },
+    {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3 : nouveau record de castor affairé « bipeur »",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "hn": "https://news.ycombinator.com/item?id=51125212",
+      "points": 129,
+      "comments": 41,
+      "summary": "Nick Drozd établit que BBB(3, 3), la variante « bipeuse » du castor affairé, dépasse 10↑↑↑3 — un nombre défini par pentation, si grand que le fil passe un long moment à expliquer la notation des flèches de Knuth. La variante remplace l'état d'arrêt par une règle de « spinout », jugée moralement équivalente à l'arrêt, et le quasi-arrêt couvre même des machines qui bouclent indéfiniment sur un sous-ensemble d'états, un distinguo que certains rapprochent des automates de Büchi. Entre deux vertiges — TREE(3), le nombre de Graham, l'essai d'Aaronson « Who Can Name the Bigger Number? » — un commentateur avoue avoir cru à une énième percée mathématique de l'IA."
+    },
+    {
+      "title": "Pourquoi j'aime Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "hn": "https://news.ycombinator.com/item?id=51116563",
+      "points": 88,
+      "comments": 31,
+      "summary": "Un billet défend Julia comme le meilleur compromis entre syntaxe de haut niveau et performances pour le calcul scientifique et le HPC. Les partisans vantent la composabilité (échanger GPUArrays ou StaticArrays sans réécrire ses algorithmes), la compilation en binaires via juliac et l'outillage d'introspection des performances ; les critiques citent des précompilations de plus de cinq minutes sur de gros projets et une perte d'élan depuis la v1.0. Deux débats dominent : l'indexation à base 1 contre base 0, et la question de savoir si l'IA qui écrit du C++ ou du Rust à notre place ne rend pas l'ergonomie de Julia moins décisive — ce à quoi on répond que l'ergonomie compte toujours pour itérer."
+    }
+  ]
+}
