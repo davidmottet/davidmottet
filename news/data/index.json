@@ -1,6 +1,11 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "title": "L'année s'ouvre sur une crise de confiance : Codex aspirait le code local, Claude envoyait ses titres de chats à Sift",
+      "count": 12
+    },
+    {
       "date": "2026-12-31",
       "title": "Ladybird débarque sur Windows, NIST enterre P-256 et Ed25519, et HN fait « triper » ses agents IA",
       "count": 12
